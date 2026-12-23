@@ -42,7 +42,7 @@ This backlog is the single persistent place to plan and track Propagation Desk p
 | **Phase 2.2 / 2.2.1 — Final Taxonomy Reconciliation** | `docs/drafts/PHASE_2_2_1_FINAL_TAXONOMY_RECONCILIATION.md`; Catalog header | **Completed approved taxonomy basis (historical proposal retained)** | Catalog identifies this reconciliation as the approved taxonomy basis; historical drafts remain unchanged. |
 | **Phase 2 — Canonical Propagation Catalog v1** | `docs/PROPAGATION_CATALOG.md` | **Existing canonical baseline (v1.0)** | Six dimensions; 139 unique `CON-*` IDs = 129 physical/domain concepts (Family 01 30; 02 24; 03 45; 04 8; 05 9; 06 13) + 7 `CON-PATH-*` classes + 2 cross-cutting properties + 1 application context; 94 unique §12 source keys; 115 rows with `direct`; 110 `Established` rows all with direct support; 15 `pending`/`research_pending` rows. Catalog is a conceptual/taxonomic baseline, not complete scientific validation. |
 | **Phase 2.3 — Catalog remediation, independent audits and closure** | `docs/drafts/PHASE_2_3_2_REMEDIATION_REPORT.md`, `PHASE_2_3_5_INDEPENDENT_FINAL_CATALOG_AUDIT.md`, `PHASE_2_3_6_REMEDIATION_REPORT.md`, `PHASE_2_3_7_FINAL_CATALOG_CLOSURE_AUDIT.md`, Catalog change record | **Completed to accepted-with-minor-findings then cleanup** | Phase 2.3.5 audit identified MAJ-1–MAJ-3 and MIN-1–MIN-8; Phase 2.3.6 remediated; Phase 2.3.7 independent closure audit verdict **ACCEPTED WITH MINOR FINDINGS** (CLOSURE-MIN-1 P.1407-8 source-register wording, CLOSURE-MIN-2 change-control/versioning metadata, CLOSURE-MIN-3 historical report file-list wording); Phase 2.3.8 documentation cleanup closed those three minor items. No further independent re-audit after Phase 2.3.8 is recorded. Product Owner acceptance of the catalog/Phase 2.3 closure is not recorded as a separate sign-off. |
-| **Family Documents (01–07)** | `docs/catalog/01…07` | **Planned — not yet created** | All seven planned family documents are absent; no placeholders exist. Family 01 pilot work has not started. |
+| **Family Documents (01–07)** | `docs/catalog/01…07` | **Planned — not yet created** | All seven planned family documents are absent; no placeholders exist. Family 01 pilot gates `PD-F01-001`/`PD-F01-002` and the five concept work packages `PD-F01-003`–`PD-F01-007` were accepted by the Product Owner on 2026-12-23; `PD-F01-008` (integrated evidence/applicability/reference matrix and QA) completed execution and is in `REVIEW` awaiting Product Owner acceptance. No Family Document or drafting/QA/review task (`PD-F01-009`–`PD-F01-012`) has started. |
 | **Scientific Evidence Framework** | `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` | **Planned — not yet created** | Detailed validation/evidence governance delegated here by Catalog/Product Brief. |
 | **Provider Integration Strategy** | `docs/PROVIDER_INTEGRATION.md` | **Planned — not yet created** | Provider categories, lifecycle, licensing, caching, evaluation and extension; due diligence required before provider claims. |
 | **Technical Discovery, Functional Specification, Architecture/ADRs, Roadmap, Development Backlog** | Planned locations in `docs/README.md` | **Planned — not yet created** | No application code, stack, architecture or MVP selected. |
@@ -61,6 +61,20 @@ This backlog is the single persistent place to plan and track Propagation Desk p
 - `docs/README.md` previously listed Phase 2.3.5/2.3.6 records but did not yet index the existing `docs/drafts/PHASE_2_3_7_FINAL_CATALOG_CLOSURE_AUDIT.md` or mention Phase 2.3.8 cleanup in the Phase 2.3.2 report row. This backlog initialization updates the documentation index to add this backlog and reconcile those existing-file entries; no authoritative content is changed by that index update.
 - `docs/README.md` retains a planned `docs/DEVELOPMENT_BACKLOG.md`; it is explicitly treated as a future subordinate implementation-work breakdown, not a competing project tracker. This relationship is recorded in §A.2 and requires Product Owner confirmation if a different interpretation is intended.
 - Product Brief remains a Draft for Product Owner Approval; Catalog is the existing canonical baseline v1.0. No contradictory current six-dimension/planned-catalog/provider-availability terminology was found in current documentation.
+
+### B.4 Execution and status record
+
+| Date | Event / authorization | Tasks affected | Status transition | Evidence / notes |
+| --- | --- | --- | --- | --- |
+| 2026-12-23 | Product Owner instruction to push and start the immediate Family 01 pilot tasks following the backlog recommendation | `PD-F01-001` | `READY` → `IN_PROGRESS` → `REVIEW` | Execution output: `docs/drafts/PD-F01-001_FAMILY01_VERIFICATION_AND_RESEARCH_PLAN.md`. Product Owner review/acceptance not yet recorded; OpenCode does not accept the task. |
+| 2026-12-23 | Same Product Owner authorization | `PD-F01-002` | `READY` → `IN_PROGRESS` → `REVIEW` | Execution output: `docs/drafts/PD-F01-002_FAMILY01_TEMPLATE_AND_QA_CONVENTIONS.md`. Product Owner review/acceptance initially not recorded; OpenCode does not accept the task. |
+| 2026-12-23 | Product Owner instruction “aceptados, avancemos” accepting both gate deliverables and authorizing progression to the dependent Family 01 concept work packages | `PD-F01-001`, `PD-F01-002` | `REVIEW` → `ACCEPTED` | Product Owner acceptance recorded 2026-12-23 for `docs/drafts/PD-F01-001_FAMILY01_VERIFICATION_AND_RESEARCH_PLAN.md` and `docs/drafts/PD-F01-002_FAMILY01_TEMPLATE_AND_QA_CONVENTIONS.md`. |
+| 2026-12-23 | Same Product Owner instruction “aceptados, avancemos” authorizing the next Family 01 work packages | `PD-F01-003`, `PD-F01-004`, `PD-F01-005`, `PD-F01-006`, `PD-F01-007` | `BACKLOG` → `IN_PROGRESS` | Authorized concept sets from §E.1; working outputs pending. No change to taxonomy/IDs/source roles/statuses; no Family Document creation authorized by this step. |
+| 2026-12-23 | Five authorized Family 01 concept work packages completed execution and submitted working drafts for review | `PD-F01-003`–`PD-F01-007` | `IN_PROGRESS` → `REVIEW` | Working outputs: `docs/drafts/PD-F01-003_FAMILY01_WP01_GEOMETRY_BASELINE.md`; `docs/drafts/PD-F01-004_FAMILY01_WP02_GUIDED_WAVES_MECHANISMS.md`; `docs/drafts/PD-F01-005_FAMILY01_WP03_GROUND_TERRAIN_VEGETATION.md`; `docs/drafts/PD-F01-006_FAMILY01_WP04_BUILT_ENVIRONMENT_SHIELDING.md`; `docs/drafts/PD-F01-007_FAMILY01_WP05_SEA_SURFACE_COUPLING.md`. All 30 Family 01 IDs covered exactly once across WPs; no taxonomy/status/source change; awaiting Product Owner review/acceptance. |
+| 2026-12-23 | Product Owner instruction “adelante” accepting the five WP deliverables and authorizing integration | `PD-F01-003`–`PD-F01-007` | `REVIEW` → `ACCEPTED` | Product Owner acceptance recorded 2026-12-23 for the five WP outputs in `docs/drafts/`. |
+| 2026-12-23 | Same Product Owner instruction “adelante” authorizing `PD-F01-008` and commit/push of accumulated results | `PD-F01-008` | `BACKLOG` → `IN_PROGRESS` → `REVIEW` | Integration output: `docs/drafts/PD-F01-008_FAMILY01_INTEGRATION_MATRIX_AND_QA.md`; all 30 IDs validated; gaps G-01–G-13 recorded; awaiting Product Owner review/acceptance. No Family Document created. |
+
+No status transitions outside those listed above occurred. No Family Document was created; `PD-F01-008`–`PD-F01-012` remain `BACKLOG`.
 
 ---
 
@@ -147,7 +161,7 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 
 #### PD-F01-001 — Family 01 scope, ID/source verification and research-planning gate
 
-- **Epic / Status / Priority:** EPIC-01 | `READY` | P1
+- **Epic / Status / Priority:** EPIC-01 | `ACCEPTED` | P1
 - **Objective:** Verify the complete Family 01 baseline (30 canonical IDs, names, roles, knowledge/source statuses, source-key assignments, pending/provisional gaps) against the current Catalog; produce a research/source-gap plan for authorized Family 01 drafting.
 - **Context and references:** `docs/PROPAGATION_CATALOG.md` §10.2 Family 01 (30 concepts), §10.4 template, §11, §12 source register, §13.2–§13.4; `docs/drafts/PHASE_2_3_7_FINAL_CATALOG_CLOSURE_AUDIT.md` and Phase 2.3.8 cleanup notes for verification limitations; Product Brief §4.3/§4.4.
 - **Dependencies:** None.
@@ -157,10 +171,11 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 - **Acceptance criteria:** All 30 Family 01 IDs checked exactly; source keys/roles/statuses recorded against Catalog; any discrepancy identified with exact reference; research plan and gaps transparent; no files outside authorized scope modified.
 - **Verification/QA:** Cross-check count and IDs against Catalog §10.2; confirm no changes to stable IDs/roles/statuses; cite source limitations explicitly; verify Markdown if any report file is authorized.
 - **Human decision/approval:** Product Owner authorization to execute; Product Owner decides any proposed taxonomy/source/status correction as a separate backlog task.
+- **Execution output:** `docs/drafts/PD-F01-001_FAMILY01_VERIFICATION_AND_RESEARCH_PLAN.md` (completed 2026-12-23; accepted by Product Owner 2026-12-23).
 
 #### PD-F01-002 — Family 01 document skeleton, entry template and evidence/applicability conventions
 
-- **Epic / Status / Priority:** EPIC-01 | `READY` | P1
+- **Epic / Status / Priority:** EPIC-01 | `ACCEPTED` | P1
 - **Objective:** Produce a reviewable Family 01 document skeleton and per-concept entry template that applies Catalog §10.4 and §13.4, distinguishes physical/typical/amateur/model applicability, preserves source-role/status honesty and provides reusable pilot conventions for later families.
 - **Context and references:** Catalog §2.3, §10.1–§10.4, §13.2–§13.4; Product Brief §4.3/§4.4; Phase 2.3.7 audit closure limitations; planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` (not yet created; no duplication of its detailed validation governance).
 - **Dependencies:** None.
@@ -170,10 +185,11 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 - **Acceptance criteria:** Template covers every required concept-entry field, preserves Established/pending/provisional distinctions and source limitations, explicitly separates physical/typical/amateur/model applicability, and does not invent content; Product Owner reviews conventions before Family 01 drafting.
 - **Verification/QA:** Cross-check template fields against Catalog §10.4/§13.4; ensure no taxonomy/ID/source-role changes; verify Markdown structure.
 - **Human decision/approval:** Product Owner approves template conventions/skeleton and authorizes next Family 01 tasks; no Family Document file is created by this task.
+- **Execution output:** `docs/drafts/PD-F01-002_FAMILY01_TEMPLATE_AND_QA_CONVENTIONS.md` (completed 2026-12-23; accepted by Product Owner 2026-12-23).
 
 #### PD-F01-003 — WP-01 research and draft: geometry and propagation baseline
 
-- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Epic / Status / Priority:** EPIC-01 | `ACCEPTED` | P1
 - **Objective:** Research and draft Family 01 entries for `CON-FREE-SPACE`, `CON-LINE-OF-SIGHT`, `CON-FRESNEL-ZONE`, `CON-RADIO-HORIZON`, `CON-EARTH-CURVATURE`, `CON-EFFECTIVE-EARTH-RADIUS` (6 concepts).
 - **Context and references:** Catalog §10.2 Family 01 rows; §2.3 disambiguation; §10.4 template; §12 source register; Phase 2.3.7/2.3.8 source/verification limitations.
 - **Dependencies:** `PD-F01-001`, `PD-F01-002`.
@@ -183,10 +199,10 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 - **Acceptance criteria:** All six IDs covered exactly once; source keys/roles/statuses consistent with Catalog; applicability four-way separation; limitations/pending statuses honest; no unsupported scientific claims; internal links/IDs valid.
 - **Verification/QA:** ID coverage check against §E.1; source-key resolution; terminology/relationship check; Markdown QA; explicit residual gaps.
 - **Human decision/approval:** Product Owner authorizes execution and reviews; any proposed definition/status/source change must be raised as separate backlog item, not silently implemented.
-
+- **Execution output:** `docs/drafts/PD-F01-003_FAMILY01_WP01_GEOMETRY_BASELINE.md` (completed 2026-12-23; accepted by Product Owner 2026-12-23).
 #### PD-F01-004 — WP-02 research and draft: guided waves and fundamental mechanisms
 
-- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Epic / Status / Priority:** EPIC-01 | `ACCEPTED` | P1
 - **Objective:** Research and draft Family 01 entries for `CON-GROUND-WAVE`, `CON-SURFACE-WAVE`, `CON-EARTH-IONOSPHERE-WAVEGUIDE`, `CON-WAVEGUIDE-GUIDED-PROPAGATION`, `CON-WAVE-HOP-PROPAGATION`, `CON-REFLECTION`, `CON-DIFFRACTION`, `CON-SCATTERING`, `CON-ABSORPTION` (9 concepts).
 - **Context and references:** Catalog §10.2 Family 01 rows and §2.3 distinctions; §10.4 template; §12 source register; §11 uncertainties; Phase 2.3.7/2.3.8 limitations.
 - **Dependencies:** `PD-F01-001`, `PD-F01-002`.
@@ -196,10 +212,10 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 - **Acceptance criteria:** All nine IDs covered exactly once; canonical distinctions preserved; source roles/statuses honest; four-way applicability; gaps/limitations visible; valid Markdown/IDs.
 - **Verification/QA:** ID/source/role checks; cross-reference check against disambiguation §2.3; no links outside registry without flag.
 - **Human decision/approval:** Product Owner authorization/review; any taxonomy/definition/status change proposed as separate backlog item.
-
+- **Execution output:** `docs/drafts/PD-F01-004_FAMILY01_WP02_GUIDED_WAVES_MECHANISMS.md` (completed 2026-12-23; accepted by Product Owner 2026-12-23).
 #### PD-F01-005 — WP-03 research and draft: ground, terrain, near-ground and vegetation
 
-- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Epic / Status / Priority:** EPIC-01 | `ACCEPTED` | P1
 - **Objective:** Research and draft Family 01 entries for `CON-GROUND-ELECTRICAL-PROPERTIES`, `CON-TERRAIN`, `CON-TERRAIN-ROUGHNESS`, `CON-NEAR-GROUND-PROPAGATION`, `CON-VEGETATION`, `CON-VEGETATION-ATTENUATION` (6 concepts).
 - **Context and references:** Catalog §10.2 Family 01 rows (including `CON-TERRAIN` topographic-data scope and `CON-NEAR-GROUND-PROPAGATION` research-pending status); §10.4; §12; §11.
 - **Dependencies:** `PD-F01-001`, `PD-F01-002`.
@@ -209,10 +225,10 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 - **Acceptance criteria:** Six IDs covered exactly once; pending/provisional distinctions preserved; no unsupported topographic/vegetation claims; limitations/gaps visible; valid Markdown/IDs.
 - **Verification/QA:** ID/source/status checks; explicit verification of source limitations; cross-reference QA.
 - **Human decision/approval:** Product Owner authorization/review; no taxonomy/status change without separate decision.
-
+- **Execution output:** `docs/drafts/PD-F01-005_FAMILY01_WP03_GROUND_TERRAIN_VEGETATION.md` (completed 2026-12-23; accepted by Product Owner 2026-12-23).
 #### PD-F01-006 — WP-04 research and draft: built environment, shielding and obstacles
 
-- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Epic / Status / Priority:** EPIC-01 | `ACCEPTED` | P1
 - **Objective:** Research and draft Family 01 entries for `CON-BUILT-ENVIRONMENT`, `CON-BUILDING-ENTRY-LOSS`, `CON-CLUTTER-LOSS`, `CON-SITE-SHIELDING`, `CON-OBSTACLE-GAIN` (5 concepts).
 - **Context and references:** Catalog §10.2 Family 01 rows; §10.4; §12 source register; §10.1/§13.2 source-type rules; §11.
 - **Dependencies:** `PD-F01-001`, `PD-F01-002`.
@@ -222,10 +238,10 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 - **Acceptance criteria:** Five IDs covered exactly once; definitions/source scopes accurate; site/statistical limitations explicit; no unsupported validation; valid Markdown/IDs.
 - **Verification/QA:** Source-key/role/status checks; applicability distinction checks; links/Markdown QA.
 - **Human decision/approval:** Product Owner authorization/review; changes requiring taxonomy/source governance via separate backlog item.
-
+- **Execution output:** `docs/drafts/PD-F01-006_FAMILY01_WP04_BUILT_ENVIRONMENT_SHIELDING.md` (completed 2026-12-23; accepted by Product Owner 2026-12-23).
 #### PD-F01-007 — WP-05 research and draft: sea surface, coupling and beam effects
 
-- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Epic / Status / Priority:** EPIC-01 | `ACCEPTED` | P1
 - **Objective:** Research and draft Family 01 entries for `CON-SEA-SURFACE`, `CON-SEA-SURFACE-BISTATIC-SCATTERING`, `CON-BEAM-SPREADING`, `CON-ANTENNA-MEDIUM-COUPLING` (4 concepts).
 - **Context and references:** Catalog §10.2 Family 01 rows (including P.2146-0 scope-limited sea-surface status); §10.4; §12; §11.
 - **Dependencies:** `PD-F01-001`, `PD-F01-002`.
@@ -235,10 +251,10 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 - **Acceptance criteria:** Four IDs covered exactly once; P.2146-0/model limits and antenna-medium vs path-effect distinction accurate; gaps visible; valid Markdown/IDs.
 - **Verification/QA:** Coverage/source/status check; model-scope verification; Markdown QA.
 - **Human decision/approval:** Product Owner authorization/review; taxonomy/status changes require separate decision.
-
+- **Execution output:** `docs/drafts/PD-F01-007_FAMILY01_WP05_SEA_SURFACE_COUPLING.md` (completed 2026-12-23; accepted by Product Owner 2026-12-23).
 #### PD-F01-008 — Integrate Family 01 evidence/applicability matrix and cross-reference QA
 
-- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Epic / Status / Priority:** EPIC-01 | `REVIEW` | P1
 - **Objective:** Consolidate the five WP outputs into one coherent Family 01 evidence/applicability/reference matrix and identify cross-concept inconsistencies before full drafting.
 - **Context and references:** Outputs of `PD-F01-003`–`PD-F01-007`; Catalog §10.2 Family 01, §10.4, §12, §13.2–§13.4.
 - **Dependencies:** `PD-F01-003`, `PD-F01-004`, `PD-F01-005`, `PD-F01-006`, `PD-F01-007`.
@@ -248,7 +264,7 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 - **Acceptance criteria:** All 30 IDs present once; matrix columns complete; contradictions/undefined source keys flagged; known limitations/open questions consolidated; no unapproved changes.
 - **Verification/QA:** Automated/manual 30-ID coverage check; link/key validation; cross-WP terminology check.
 - **Human decision/approval:** Product Owner authorizes execution and reviews integration output; any unresolved gap proposed as task/decision.
-
+- **Execution output:** `docs/drafts/PD-F01-008_FAMILY01_INTEGRATION_MATRIX_AND_QA.md` (completed 2026-12-23; awaiting Product Owner review/acceptance).
 #### PD-F01-009 — Assemble complete Family 01 draft document
 
 - **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
@@ -638,14 +654,14 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 
 | Task ID | Title | Epic | Status | Priority | Direct dependencies |
 | --- | --- | --- | --- | --- | --- |
-| `PD-F01-001` | Family 01 scope, ID/source verification and research-planning gate | EPIC-01 | `READY` | P1 | — |
-| `PD-F01-002` | Family 01 document skeleton, entry template and evidence/applicability conventions | EPIC-01 | `READY` | P1 | — |
-| `PD-F01-003` | WP-01 geometry and propagation baseline | EPIC-01 | `BACKLOG` | P1 | `PD-F01-001`, `PD-F01-002` |
-| `PD-F01-004` | WP-02 guided waves and fundamental mechanisms | EPIC-01 | `BACKLOG` | P1 | `PD-F01-001`, `PD-F01-002` |
-| `PD-F01-005` | WP-03 ground, terrain, near-ground and vegetation | EPIC-01 | `BACKLOG` | P1 | `PD-F01-001`, `PD-F01-002` |
-| `PD-F01-006` | WP-04 built environment, shielding and obstacles | EPIC-01 | `BACKLOG` | P1 | `PD-F01-001`, `PD-F01-002` |
-| `PD-F01-007` | WP-05 sea surface, coupling and beam effects | EPIC-01 | `BACKLOG` | P1 | `PD-F01-001`, `PD-F01-002` |
-| `PD-F01-008` | Integrate Family 01 evidence/applicability matrix and cross-reference QA | EPIC-01 | `BACKLOG` | P1 | `PD-F01-003`–`PD-F01-007` |
+| `PD-F01-001` | Family 01 scope, ID/source verification and research-planning gate | EPIC-01 | `ACCEPTED` | P1 | — |
+| `PD-F01-002` | Family 01 document skeleton, entry template and evidence/applicability conventions | EPIC-01 | `ACCEPTED` | P1 | — |
+| `PD-F01-003` | WP-01 geometry and propagation baseline | EPIC-01 | `ACCEPTED` | P1 | `PD-F01-001`, `PD-F01-002` |
+| `PD-F01-004` | WP-02 guided waves and fundamental mechanisms | EPIC-01 | `ACCEPTED` | P1 | `PD-F01-001`, `PD-F01-002` |
+| `PD-F01-005` | WP-03 ground, terrain, near-ground and vegetation | EPIC-01 | `ACCEPTED` | P1 | `PD-F01-001`, `PD-F01-002` |
+| `PD-F01-006` | WP-04 built environment, shielding and obstacles | EPIC-01 | `ACCEPTED` | P1 | `PD-F01-001`, `PD-F01-002` |
+| `PD-F01-007` | WP-05 sea surface, coupling and beam effects | EPIC-01 | `ACCEPTED` | P1 | `PD-F01-001`, `PD-F01-002` |
+| `PD-F01-008` | Integrate Family 01 evidence/applicability matrix and cross-reference QA | EPIC-01 | `REVIEW` | P1 | `PD-F01-003`–`PD-F01-007` |
 | `PD-F01-009` | Assemble complete Family 01 draft document | EPIC-01 | `BACKLOG` | P1 | `PD-F01-008` |
 | `PD-F01-010` | Family 01 author QA and internal consistency review | EPIC-01 | `BACKLOG` | P1 | `PD-F01-009` |
 | `PD-F01-011` | Independent review of Family 01 document | EPIC-01 | `BACKLOG` | P1 | `PD-F01-010` |
@@ -674,24 +690,26 @@ Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary res
 | `PD-DEV-001` | Delivery specification, architecture and ADR readiness planning | EPIC-05 | `BACKLOG` | P3 | `PD-DISC-003`, `PD-EVID-002`, `PD-PROV-002` |
 | `PD-DEV-002` | Authorized MVP implementation increment | EPIC-05 | `DEFERRED` | P3 | `PD-DEV-001` |
 
-### J.2 Immediate READY tasks
+### J.2 Immediate tasks and review state
 
-1. **`PD-F01-001`** — Family 01 scope/ID/source verification and research-planning gate. Dependencies: none.
-2. **`PD-F01-002`** — Family 01 skeleton/template and conventions. Dependencies: none.
+- **`PD-F01-001`** and **`PD-F01-002`** — Family 01 pilot gates; **`ACCEPTED`** by Product Owner 2026-12-23. Outputs: `docs/drafts/PD-F01-001_FAMILY01_VERIFICATION_AND_RESEARCH_PLAN.md`, `docs/drafts/PD-F01-002_FAMILY01_TEMPLATE_AND_QA_CONVENTIONS.md`.
+- **`PD-F01-003`–`PD-F01-007`** — Five Family 01 concept WPs; **`ACCEPTED`** by Product Owner 2026-12-23. Outputs: `docs/drafts/PD-F01-003_*.md`–`PD-F01-007_*.md` (see §J.1 index and task blocks).
+- **`PD-F01-008`** — Integrate Family 01 evidence/applicability matrix and cross-reference QA. Execution completed; **status `REVIEW`** awaiting Product Owner review/acceptance. Output: `docs/drafts/PD-F01-008_FAMILY01_INTEGRATION_MATRIX_AND_QA.md`.
 
-Both are `READY` for scheduling but remain subject to explicit Product Owner authorization before execution. All dependent Family 01 concept work packages become eligible for refinement/authorization after these two deliverables are reviewed.
+No tasks are currently `READY` or `IN_PROGRESS`. `PD-F01-009` (Family 01 draft document) remains `BACKLOG` pending Product Owner acceptance of `PD-F01-008`, resolution/decision on integration gaps G-01/G-07/G-13 and other §5.2 decisions in the integration report, and explicit authorization. `PD-F01-010`–`PD-F01-012` also remain `BACKLOG`.
+
 
 ### J.3 Dependency observations
 
 - Dependency graph is acyclic: all Family 01 concept work packages depend on `PD-F01-001/002`; integration/drafting/QA/review/acceptance follow in order; Families 02–07 depend on approved Family 01 handoff (`PD-F01-012`); EPIC-02 discovery depends on Family 01 handoff; Family 07 also depends on EPIC-02 discovery; EPIC-04/05 depend on discovery/evidence/provider outcomes.
-- No task is currently `IN_PROGRESS`, `REVIEW`, `BLOCKED`, or `ACCEPTED`; `PD-DEV-002` is deliberately `DEFERRED`.
+- No task is currently `IN_PROGRESS` or `BLOCKED`; `PD-F01-001`–`PD-F01-007` are `ACCEPTED`; `PD-F01-008` is `REVIEW` (execution completed, awaiting Product Owner review/acceptance); `PD-DEV-002` is deliberately `DEFERRED`; remaining 26 tasks are `BACKLOG` (including `PD-F01-009`–`PD-F01-012`, pending review/authorization and gap decisions).
 
 ---
 
 ## K. Assumptions and decisions requiring Product Owner review
 
-1. **Authorization/priority assumptions:** This backlog marks only `PD-F01-001` and `PD-F01-002` `READY`; all later items are `BACKLOG`/`DEFERRED` with proposed priorities P1/P2/P3. Product Owner must authorize execution and may reorder/decline tasks.
-2. **Catalog acceptance status:** The Catalog exists as canonical baseline v1.0; Phase 2.3.7 independent closure audit returned ACCEPTED WITH MINOR FINDINGS and Phase 2.3.8 documentation cleanup closed those minor items, but no separate Product Owner acceptance of Catalog/Phase 2.3 closure is recorded in the repository. Confirm whether Product Owner accepts the Catalog baseline as-is before authorizing Family 01 tasks.
+1. **Authorization/priority assumptions:** `PD-F01-001`–`PD-F01-007` were accepted by the Product Owner on 2026-12-23; `PD-F01-008` integration was executed under the same instruction and is now `REVIEW` awaiting acceptance. All later items, including `PD-F01-009` full Family 01 draft, remain `BACKLOG`/`DEFERRED` with proposed priorities P1/P2/P3; Product Owner must review/accept `PD-F01-008`, decide integration gap items (G-01/G-07/G-13 etc.), and explicitly authorize later tasks.
+2. **Catalog acceptance status:** The Catalog exists as canonical baseline v1.0; Phase 2.3.7 independent closure audit returned ACCEPTED WITH MINOR FINDINGS and Phase 2.3.8 documentation cleanup closed those minor items, but no separate Product Owner acceptance of Catalog/Phase 2.3 closure is recorded in the repository. Confirm whether Product Owner accepts the Catalog baseline as-is; authorization of pilot gates `PD-F01-001`/`PD-F01-002` does not itself record Catalog acceptance.
 3. **Product Brief status:** The Product Brief remains Draft for Product Owner Approval; confirm product decisions/assumptions and whether Family 01 work should treat it as current baseline or await final Product Owner approval.
 4. **Relationship to planned `DEVELOPMENT_BACKLOG.md`:** This backlog is the project work-management source of truth; `DEVELOPMENT_BACKLOG.md` remains planned for future subordinate implementation-work ordering. Confirm that interpretation or direct a different governance relationship.
 5. **Family work sequencing:** Family 01 is prioritized as the pilot; Families 02–07 and EPIC-02–05 are proposed as later rolling-wave work. Confirm sequencing and whether work outside Family 01 should be scheduled earlier.
@@ -702,9 +720,11 @@ Both are `READY` for scheduling but remain subject to explicit Product Owner aut
 
 - **Task IDs:** 35 unique task IDs; prefixes match epics; no duplicate IDs; no ID reuse/renumbering.
 - **Dependencies:** acyclic graph; every dependent task references existing task IDs; no cycles.
-- **Statuses:** only the exact seven statuses used; no task marked `ACCEPTED`/`IN_PROGRESS`/`REVIEW`; only `PD-F01-001` and `PD-F01-002` are `READY`; `PD-DEV-002` is `DEFERRED`; remaining tasks `BACKLOG`.
+- **Statuses:** only the exact seven statuses used; `PD-F01-001`–`PD-F01-007` are `ACCEPTED`; `PD-F01-008` is `REVIEW` (execution completed, awaiting Product Owner); `PD-DEV-002` is `DEFERRED`; remaining 26 tasks are `BACKLOG`; no task is `IN_PROGRESS`, `READY`, or `BLOCKED`. No task is accepted except those explicitly accepted by the Product Owner.
 - **Priorities:** only P0–P3 used; no P0/false critical blocker; priority does not override dependencies/approval.
 - **Family 01 coverage:** 30 canonical IDs from Catalog §10.2 partition exactly once across `PD-F01-003`–`PD-F01-007` (6 + 9 + 6 + 5 + 4 = 30); no duplicates/omissions (verified by independent count against Catalog).
 - **Remaining families:** Family 02–06 task scopes reference Catalog §10.2 counts (24/45/8/9/13) and planned `docs/catalog/` documents; Family 07 references Catalog §13.3 planned scope and EPIC-02 coordination; no invented scientific content.
 - **Authority:** backlog does not modify Product Brief/Catalog/Family Documents; no product/architecture/stack/MVP decisions invented; planned documents not represented as existing.
+- **Family 01 WP outputs:** all 30 canonical IDs are partitioned exactly once across `PD-F01-003`–`PD-F01-007` outputs (6 + 9 + 6 + 5 + 4); each entry carries the template sections, four-way applicability, source-key/role lines consistent with Catalog, and explicit limitations/pending statuses; all capability cells `EVIDENCE-NOT-ASSESSED`; no new scientific sources or validation claims.
+- **Family 01 integration:** `PD-F01-008` matrix/QA passed 30/30 ID coverage, exact name/role/status/source consistency, 26/26 source-key resolution, no cross-WP contradictions; gaps G-01–G-13 visible; still no Family Document created.
 - **Markdown:** headings/lists/tables valid; no internal links to nonexistent present files.
