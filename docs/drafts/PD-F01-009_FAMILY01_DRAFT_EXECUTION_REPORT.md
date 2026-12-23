@@ -2,9 +2,10 @@
 
 > **Task:** `PD-F01-009` — Assemble complete Family 01 draft document  
 > **Epic:** EPIC-01 — Propagation Family Documents  
-> **Status:** Execution completed — awaiting Product Owner review (`REVIEW`); OpenCode does not accept the task.  
+> **Status:** Execution completed 2026-12-23 — **ACCEPTED by Product Owner 2026-12-23** (recorded in `docs/PROJECT_BACKLOG.md`; OpenCode did not self-accept).  
 > **Date:** 2026-12-23  
 > **Authorization:** Product Owner instruction “adelante” following acceptance of the five WP outputs and `PD-F01-008` integration matrix authorizes accepting `PD-F01-008` and executing `PD-F01-009`.  
+> **Acceptance note:** Statements below describing review/remaining work reflect execution-time status; subsequent Product Owner acceptance and authorization for `PD-F01-010` (author QA) are recorded in `docs/PROJECT_BACKLOG.md` §B.4. Draft v0.1 was later corrected to v0.2 under `PD-F01-010` (see `docs/drafts/PD-F01-010_FAMILY01_AUTHOR_QA_REPORT.md`).  
 > **Basis:** `docs/PROPAGATION_CATALOG.md` v1.0 (§2.3, §6.2, §10.1–§10.4, §11, §12, §13.2–§13.4), `docs/PRODUCT_BRIEF.md`, approved template `PD-F01-002`, accepted WPs `PD-F01-003`–`PD-F01-007`, integrated matrix/gap register `PD-F01-008`.  
 > **Document class:** Authorized task execution report; not the Family 01 document and not authoritative over the Catalog.
 

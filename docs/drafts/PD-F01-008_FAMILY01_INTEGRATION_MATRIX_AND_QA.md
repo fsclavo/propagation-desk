@@ -2,9 +2,11 @@
 
 > **Task:** `PD-F01-008` — Integrate Family 01 evidence/applicability matrix and cross-reference QA  
 > **Epic:** EPIC-01 — Propagation Family Documents  
-> **Status:** Execution completed — awaiting Product Owner review (`REVIEW`); OpenCode does not accept the task.  
+> **Status:** Execution completed 2026-12-23 — **ACCEPTED by Product Owner 2026-12-23** (recorded in `docs/PROJECT_BACKLOG.md`; OpenCode did not self-accept).  
 > **Date:** 2026-12-23  
 > **Authorization:** Product Owner instruction “adelante” following the five WP deliverables authorizes accepting `PD-F01-003`–`PD-F01-007` and executing `PD-F01-008`.  
+> **Acceptance note:** Statements below describing review/remaining work reflect execution-time status; subsequent Product Owner acceptance and authorization for `PD-F01-009`/`PD-F01-010` are recorded in `docs/PROJECT_BACKLOG.md` §B.4.  
+> **Author QA correction note (`PD-F01-010`, 2026-12-23):** The G-07 row in §4 states that no IARU/national band-plan source is registered in Catalog §12. That sentence is inaccurate: Catalog §12.4 registers `IARU-BAND-PLANS` (IARU *Band Plans*, global/R1/R2/R3; operating guidance, not a propagation model; national regulations take precedence). The Family 01 draft v0.2 carries corrected wording in §7.1/§8; G-07 remains open because band-plan applicability was not reviewed/verified for Family 01 rows. Original G-07 text is retained here for traceability.  
 > **Basis:** `docs/PROPAGATION_CATALOG.md` v1.0 (§2.3, §6.2, §10.1–§10.4, §11, §12, §13.2–§13.4), `docs/PRODUCT_BRIEF.md`, `PD-F01-001`, `PD-F01-002`, and five WP outputs `docs/drafts/PD-F01-003_*.md`–`PD-F01-007_*.md`.  
 > **Document class:** Authorized working integration/QA deliverable for review. It is **not** the Family 01 Family Document, is not authoritative over the Catalog, and does not change taxonomy, IDs, roles, statuses, sources or linked-entity records.
 
