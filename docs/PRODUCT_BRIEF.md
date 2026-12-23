@@ -5,7 +5,7 @@
 > **License:** GPL-3.0 [Confirmed; exact “only” vs “or-later” wording Open]  
 > **Source:** Canonicalized from [`docs/drafts/PRODUCT_BRIEF_PROPOSAL.md`](drafts/PRODUCT_BRIEF_PROPOSAL.md), which is retained unchanged as historical discovery material.  
 > **Documentation index:** `docs/README.md`  
-> **Revision:** Incorporates the Phase 1 review refinements: multi-dimensional scientific catalog, complex propagation paths, full-domain coverage with independent capability statuses, MVP as an open decision, and separation of detailed companion documents.
+> **Revision:** Incorporates the Phase 1 review refinements and the approved Phase 2.2.1/2.3 taxonomy: six conceptual dimensions (including channel effects and impairments), `MET` linked entity, `CAP-*` capability identifiers, Provider Integration Status terminology, five value-origin/evidence provenance classes, complex propagation paths, full-domain coverage, MVP as an open decision, canonical catalog authority, and planned companion/family documents.
 
 **Labels used throughout**
 
@@ -16,11 +16,11 @@
 
 **Revision summary**
 
-1. The propagation catalog is now explicitly **multi-dimensional** and does not equate mechanisms, phenomena, modes/geometries, path types and environmental factors.
+1. The propagation catalog is now explicitly **multi-dimensional** with **six conceptual dimensions** (mechanisms; named phenomena; modes and path geometries; communication path architectures; media, environmental and reception context; channel effects and impairments) and does not equate them.
 2. The product must conceptually support **complex, time-dependent and multi-segment paths** involving moving objects, scattering/reflection volumes and astronomical bodies.
-3. Full propagation-domain coverage is preserved, with six **independent status facets** per catalog concept: catalogued, explained, observable, detectable, predictable and scientifically validated.
+3. Full propagation-domain coverage is preserved, with six **independent status facets** per catalog concept: catalogued, explained, observable, detectable, predictable and scientifically validated; linked `MET` metrics and observation provenance classes remain separate from the six dimensions.
 4. **HF Skywave Path Workbench remains a candidate MVP, not a confirmed decision.** Alternative candidates and selection criteria are retained.
-5. The Product Brief remains authoritative for vision and scope; detailed content moves to four named companion documents to avoid duplication.
+5. The Product Brief remains authoritative for vision, scope, principles and requirements; `docs/PROPAGATION_CATALOG.md` is the canonical existing catalog baseline for taxonomy, stable identifiers, linked entities, capability methodology, status vocabularies and source/version governance, while planned detailed family and companion documents extend it without contradiction.
 
 ---
 
@@ -43,18 +43,19 @@ It is **not** the implementation specification. It must not select a technology 
 
 ### 0.2 Companion documents [Recommendation]
 
-The companion documents below are **planned and have not been created yet**. Their filenames are reserved in the documentation index (`docs/README.md`).
+`docs/PROPAGATION_CATALOG.md` is the **existing canonical Propagation Catalog v1** (baseline; detailed family research is developed progressively). The planned Functional Specification, Provider Integration Strategy and Scientific Evidence and Validation Framework have **not been created yet**; their filenames are reserved in the documentation index (`docs/README.md`). The planned catalog family documents under `docs/catalog/` are also not yet created.
 
 | Document                                         | Authoritative for                                                                                                                                                                                               | Not duplicated in the Product Brief                                                                                             |
 | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Propagation Catalog** (`PROPAGATION_CATALOG.md`, planned) | Complete multi-dimensional catalog of propagation concepts, definitions, relationships, applicability, assumptions, source references, coverage matrix and independent capability statuses.                     | Full concept lists, per-concept definitions, frequency/region applicability matrices, scientific references, review status.     |
+| **Propagation Catalog** (`docs/PROPAGATION_CATALOG.md`) — **existing baseline** | Six conceptual dimensions and classification boundaries; stable concept identifiers (`CON-*`); linked entities (`SIG`, `OBS`, `MOD`, `EVD`, `MET`); capability identifiers (`CAP-*`); typed relationships; communication path architectures; five observation provenance categories; capability assessment methodology; independent status vocabularies; cross-family concept index; scientific uncertainties; source/version register; governance; planned family-document scopes. | Full per-family concept entries, applicability matrices and educational detail belong to the planned family documents; the Brief retains vision, scope and product requirements. |
+| **Catalog family documents** (`docs/catalog/01…07`, **planned**) | Detailed per-family scientific concept research, applicability, evidence, capability assessment cells and educational notes within the catalog taxonomy/IDs/rules. | Detailed per-concept definitions, frequency/region applicability matrices, source-by-source scientific detail and review status. |
 | **Functional Specification** (`FUNCTIONAL_SPECIFICATION.md`, planned) | Detailed capability behavior, user flows, views, states, empty/error/degraded behavior, accessibility requirements, export/report behaviors and acceptance criteria.                                            | Detailed screen flows, field behavior, validation rules, UI states and capability acceptance criteria.                          |
 | **Provider Integration Strategy** (`PROVIDER_INTEGRATION.md`, planned) | Provider categories, product-level contract expectations, lifecycle, capability declaration, provenance, licensing/attribution, caching/offline policy, health/error semantics, evaluation and extension model. | Detailed provider contract, candidate provider dossier, provider-by-provider terms/coverage assessment, integration evaluation. |
-| **Scientific Evidence and Validation Framework** (`SCIENTIFIC_EVIDENCE_FRAMEWORK.md`, planned) | Evidence vocabulary, validation scope, method/data quality rules, uncertainty/confidence semantics, comparison criteria, scientific review and citation policy.                                                 | Detailed validation procedures, evidence levels, metric definitions, review workflow and claim-approval rules.                  |
+| **Scientific Evidence and Validation Framework** (`SCIENTIFIC_EVIDENCE_FRAMEWORK.md`, planned) | Evidence vocabulary, validation scope, method/data quality rules, uncertainty/confidence semantics, comparison criteria, scientific review and citation policy, detailed validation procedures, evidence levels, validation metric definitions (distinct from the Catalog's `MET` metric definitions), review workflow and claim-approval rules. | Detailed validation procedures, evidence levels, validation metric definitions, review workflow and claim-approval rules. |
 
 Additional planned planning and technical documents — `TECHNICAL_DISCOVERY.md`, `ARCHITECTURE.md`, `ROADMAP.md`, `DEVELOPMENT_BACKLOG.md` and ADRs (`docs/adr/`) — are indexed in `docs/README.md`; none has been created yet.
 
-**Rule:** The Product Brief states *what* the product is and *why*; companion documents define *which concepts and details* and *how they are presented or governed*. Cross-reference stable identifiers rather than copying definitions between documents. [Recommendation]
+**Authority relationship:** The Product Brief owns *what* the product is, *why* it exists and its approved product scope/principles/requirements. `docs/PROPAGATION_CATALOG.md` owns the approved propagation taxonomy, stable identifiers, linked entity definitions, capability assessment methodology, independent status vocabularies, cross-family concept index and source/version governance; it is authoritative for those topics and must not contradict the Product Brief. Planned `docs/catalog/` family documents own detailed per-family concept entries within that taxonomy and must reference catalog IDs rather than redefining them. Planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` owns detailed evidence/validation governance; the catalog records minimal `EVD`/evidence-status methodology and source references and must not pre-empt that framework. The Catalog owns `MET` metric definitions/boundaries; the framework owns validation metric definitions and procedures. Cross-reference stable identifiers rather than copying definitions between documents. [Recommendation]
 
 ---
 
@@ -153,40 +154,44 @@ It is neither a prediction calculator alone nor a live spot map alone. It must a
 
 ### 4.1 Core requirement [Confirmed]
 
-The catalog must **not** flatten propagation into one list where physical mechanisms, phenomena, modes, path types and environmental factors appear equivalent. These are distinct conceptual dimensions. Concepts may belong to multiple dimensions where appropriate. No concept is discarded because it is not a “physical mechanism.”
+The catalog must **not** flatten propagation into one list where physical mechanisms, named phenomena, modes/geometries, path architectures, media/environmental/reception context and channel effects/impairments appear equivalent. These are distinct conceptual dimensions. Concepts may belong to multiple dimensions where appropriate. No concept is discarded because it is not a “physical mechanism.”
 
 The catalog is a **controlled, multi-faceted body of knowledge** with stable concept identities and explicit relationships. It is not a single hierarchy and not a single “mechanism” list. [Recommendation]
 
-### 4.2 Dimensions [Initial reference Confirmed; contents Recommendation / Research]
+**Linked knowledge entities (separate from the six dimensions):** Observables and Signatures (`SIG`), Observation Methods and Sources (`OBS`), Models and Prediction Methods (`MOD`), Scientific Evidence and Validation Claims (`EVD`) and Derived Link and Reception Metrics (`MET`). `MET` defines link/reception metric concepts and boundaries that depend on system/reception context (for example SNR, C/N, SINAD, BER, received signal level, RSSI, S-meter reading, reliability/availability, system/transmission loss, fade margin and polarization mismatch loss). `MET` values carry a provenance category and source/method; objective electric field strength is an observation/model field quantity rather than a `MET` receiver metric, and RST reports/QSO logs are reported operational observations, not `MET` metrics. Capability identifiers (`CAP-*`) are assessment questions distinct from entity namespaces. Detailed definitions and rules are owned by `docs/PROPAGATION_CATALOG.md`.
+
+### 4.2 Dimensions [Approved six-dimension taxonomy; detailed contents in Catalog]
 
 | Dimension                                            | What it answers                                                                        | Illustrative concepts — non-exhaustive                                                                                                                                                                                                                                                                                                                      | Relationship examples                                                                                                                   |
 | ---------------------------------------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Propagation mechanisms**                           | What physical process transfers or alters the wave?                                    | Refraction, diffraction, reflection, scattering, surface wave, absorption, trapping/guiding where supported, and other processes accepted by scientific review.                                                                                                                                                                                             | Mechanism entries describe physical processes and link to phenomena, modes and environments where they occur.                           |
-| **Propagation phenomena**                            | What recognizable, named propagation condition or event occurs?                        | Sporadic E, TEP, auroral propagation, meteor scatter, tropospheric ducting, tropospheric scatter, rain/hydrometeor scatter, ionospheric disturbance phenomena such as sudden ionospheric disturbances/polar cap absorption/scintillation, and other validated phenomena.                                                                                    | A phenomenon links to underlying mechanisms, applicable modes/geometries, path types, environmental drivers and observable signatures.  |
-| **Propagation modes and path geometries**            | What path form or geometric configuration describes how the signal travels?            | Ground wave, direct/line-of-sight, single-hop, multi-hop, chordal hop, NVIS, short path, long path, greyline path, ducted path, scatter-volume path, backscatter/sidescatter, skip-zone concepts, mixed-mode paths.                                                                                                                                         | Modes/geometries link mechanisms and phenomena to path types and environmental conditions.                                              |
-| **Communication path types (topology/architecture)** | What is connected to what, through which intermediate actor or medium?                 | Direct terrestrial link, multi-segment/relay terrestrial link, Earth-space direct link, satellite relay, aircraft/object-assisted path, scatter/reflection-volume path, EME, mixed/hybrid path.                                                                                                                                                             | Path types link to segments, moving/fixed endpoints, intermediate objects, volumes, astronomical bodies, modes, mechanisms and factors. |
-| **Environmental and reception factors**              | What conditions and link-end factors influence whether a path is usable or observable? | Solar activity and space weather, geomagnetic conditions, ionospheric state, atmospheric conditions (temperature, pressure, humidity, precipitation, cloud/fog/inversions), terrain/surface/ground properties, obstacles/clutter, absorption/attenuation drivers, natural and man-made noise/interference, antenna/station/receiver/mode/bandwidth factors. | Factors influence mechanisms and phenomena in time and space and define the context of observations and predictions.                    |
+| **D1 — Propagation mechanisms**                      | What physical process transfers or alters the wave?                                    | Refraction, diffraction, reflection, scattering, surface wave, absorption, magneto-ionic propagation, and other processes accepted by scientific review.                                                                                                                                                                                                    | Mechanism entries describe physical processes and link to phenomena, modes and environments where they occur.                           |
+| **D2 — Named propagation phenomena**                 | What recognizable, named propagation condition or event occurs?                        | Sporadic E, TEP, auroral ionization, meteor scatter, ionospheric storms, sudden ionospheric disturbances/polar cap absorption/auroral absorption, equatorial spread F/plasma bubbles, long-delayed echoes, and other scientifically supported phenomena.                                                                                                      | A phenomenon links to underlying mechanisms, applicable modes/geometries, path types, environmental drivers and observable signatures.  |
+| **D3 — Propagation modes and path geometries**       | What path form or geometric configuration describes how the signal travels?            | Ground wave, free-space/line-of-sight, single-hop/multi-hop skywave, high-angle/NVIS, chordal hop, long/short/round-the-world path, greyline geometry, ducted propagation, trans-horizon/troposcatter, scatter-volume path, backscatter/sidescatter, skip-zone and Fresnel/radio-horizon geometry.                                                          | Modes/geometries link mechanisms and phenomena to path types and environmental conditions.                                              |
+| **D4 — Communication path architectures**            | What is connected to what, through which intermediate actor or volume?                 | Direct path, generic multi-segment parent, active relay (e.g., satellite/terrestrial repeater), passive object-assisted path (identifiable discrete objects such as aircraft), distributed volume-scatter path, astronomical-body path (EME), mixed/hybrid composition. Moving endpoints/time-dependent geometry are cross-cutting properties, not architecture classes. | Path architectures link to segments, endpoints, intermediate actors/volumes, astronomical bodies, modes, mechanisms and factors. |
+| **D5 — Media, environmental and reception context** | What media, structures, drivers or link-end factors influence propagation?             | Physical media/structures (`MED`): ionospheric regions, neutral atmosphere, tropospheric radio-ducts, hydrometeors, terrain/sea/vegetation/built structures, meteor trails, Moon/regolith. Environmental/reception factors (`ENV`): solar/geomagnetic drivers, weather-state variables, site/station/receiver/antenna context, noise sources and time context. | Media and drivers influence mechanisms/phenomena in time and space and define the context of observations and predictions.               |
+| **D6 — Channel effects and impairments**             | What measurable channel outcome or impairment results?                                  | Basic transmission loss, multipath, multipath/delay/Doppler spread, fading/enhancement, gas/cloud/rain/vegetation/building/clutter attenuation, ionospheric absorption loss, Faraday rotation, depolarization, noise environment, interference. | Effects link to causal mechanisms/environment; receiver/link-specific performance metrics belong to linked `MET`, not D6 itself.          |
 
 **Notes on membership**
 
-- “Absorption” can be a mechanism and an effect driven by environmental factors; the catalog records both relationships.
-- Names such as “meteor scatter” or “tropospheric ducting” contain mechanism language; the catalog links them to the underlying scattering/refraction/trapping mechanisms rather than duplicating definitions.
-- “Satellite relay” is a communication path type, not a propagation mechanism; its segments use line-of-sight/free-space propagation and atmospheric/ionospheric factors.
-- “EME” is a path type involving an astronomical body; it links to reflection/scattering at the Moon, Earth-space segments, geometry and noise factors.
+- “Absorption” is a physical mechanism; “attenuation” is an effect/outcome. Both relationships are recorded rather than conflated.
+- Names such as “meteor scatter” or “tropospheric rain scatter” contain mechanism language; the catalog links them to underlying scattering/refraction mechanisms rather than duplicating definitions. Rain scatter and rain attenuation are distinct effects/outcomes.
+- “Satellite relay” is a communication path architecture (active relay), not a propagation mechanism; its segments use Earth-space/free-space modes and atmospheric/ionospheric factors.
+- “EME” is an astronomical-body path architecture involving the Moon; it is not a propagation mechanism and is distinct from lunar-surface/near-lunar propagation (ITU-R P.2170-0).
 - “Greyline” is a time-dependent path geometry/condition, not a physical mechanism.
-- Concepts that span dimensions must keep one stable identity and explicit multi-dimensional links. [Recommendation]
+- Terrain, buildings, ridges, vegetation, ground and sea surface are normally media/environment plus geometry and mechanisms; they are not automatically passive object-assisted path architectures. Only identifiable discrete passive objects (e.g., aircraft) use that architecture.
+- Concepts that span dimensions must keep one stable `CON-*` identity and explicit multi-dimensional links. [Recommendation]
 
 ### 4.3 Catalog entries and scientific refinement [Recommendation / Research]
 
-Each catalog concept should eventually record at least:
+Each catalog concept entry in the planned family documents should record at least:
 
-- Stable identifier, preferred term, aliases and plain-language summary.
-- Dimension membership and explicit relationships to other concepts.
-- Scientific definition and physical basis (where applicable).
-- Applicability: frequency/band ranges, path types, region/geomagnetic context, time/season conditions and inputs required.
-- Typical observables/signatures and typical limitations or misconceptions.
-- Source references, review status, reviewer and last review date.
-- Links to capability status facets (section 4.4).
+- Stable `CON-*` identifier, preferred term, aliases and plain-language summary; role(s) and explicit relationships to other concepts/entities.
+- Scientific definition and physical basis (where applicable); distinction from confusable concepts.
+- Applicability separated explicitly into: physical frequency applicability; typical operating frequency ranges; amateur allocations and band plans including regional/national differences; and model validity/applicability ranges and limitations. Geographic, geomagnetic, temporal and environmental conditions are recorded separately.
+- Typical observables/signatures, observation methods/sources and typical limitations or misconceptions.
+- Source references using canonical catalog source keys with role (direct scientific support, contextual/background, model applicability) or an explicit research/evidence-pending status where adequate support is unavailable.
+- Capability assessment cells (`CAP-*`) with independent evidence status (section 4.4) and `EVIDENCE-NOT-ASSESSED` where not reviewed.
+- Review status, reviewer and last review date; links to capability/status facets.
 
 **Scientific basis [Research]:** The taxonomy and definitions must be refined against scientifically credible references, including as appropriate:
 
@@ -214,9 +219,11 @@ For every concept and its applicability scope, track these six facets **independ
 
 **Additional statuses that must remain separate [Recommendation]:**
 
-- Implementation maturity: Catalog-only / Experimental / Supported / Deprecated.
-- Provider availability: none / candidate / integrated / multiple providers.
-- Freshness/availability at runtime: live / cached / stale / partial / failed / unavailable.
+- Implementation maturity: Catalog-only / Experimental / Supported / Deprecated (plus not assessed/not applicable).
+- **Provider Integration Status:** none / candidate / integrated / not assessed / not applicable. Provider multiplicity, provider coverage and overlapping capabilities are **separate attributes**, not integration-status values (there is no “multiple providers” status).
+- Runtime availability/freshness: live / cached / stale / partial / failed / unavailable (plus not assessed/not applicable).
+
+Capability assessment uses the catalog's `CAP-*` identifiers (`CAP-GEOMETRY`, `CAP-PHYSICAL`, `CAP-STATISTICAL`, `CAP-NOWCAST`, `CAP-DETECTION`, `CAP-OBSERVATION`, `CAP-VALIDATION`, `CAP-EDUCATION`) and an independent evidence/assessment status vocabulary (`EVIDENCE-*`), distinct from implementation maturity, Provider Integration Status, provider coverage/multiplicity and runtime state. Observation/model values use the catalog's five **value-origin/evidence classes** (not mandatory sequential processing stages): direct measurement; scaled or interpreted measurement parameter; derived quantity; model-generated estimate; reported/decoded operational observation. Reported/decoded operational observations (WSPR/RBN/PSK Reporter spots, operator reports, RST, QSO logs) are not calibrated measurements. Detailed definitions and rules live in `docs/PROPAGATION_CATALOG.md`.
 
 **Non-equivalence rules [Confirmed]**
 
@@ -279,7 +286,7 @@ A **path scenario** is the product-level object or concept that describes a comm
 
 - Propagation Desk must support **all propagation mechanisms relevant to amateur radio communications across amateur frequency ranges**, not only HF or ionospheric propagation.
 - The implementation is progressive; the **conceptual catalog and domain model must not be limited by the initial MVP**.
-- The scope includes all relevant concepts across the five dimensions, including LF/MF through VHF/UHF/SHF and higher amateur allocations, subject to regional band plans and scientific maturity.
+- The scope includes all relevant concepts across the **six dimensions**, including LF/MF through VHF/UHF/SHF/EHF and higher amateur allocations, subject to regional band plans and scientific maturity.
 - The product must distinguish catalog inclusion, explanation, observation capability, event-detection capability, prediction capability and scientific validation for every concept and scope. [Confirmed]
 
 ### 6.2 Domain breadth [Recommendation]
@@ -443,7 +450,7 @@ Education is not an optional tutorial section; it is woven into the product’s 
 - Each MVP or later slice must exercise the core loop — explore → predict/observe → detect/compare → understand — and make provenance, uncertainty, limitations, provider behavior and education real. [Recommendation]
 - Every release slice is usable on its own with tests, documentation, limitations and education for what it adds. [Recommendation]
 - Do not scaffold the whole roadmap or build empty capability shells. [Recommendation]
-- Implementation maturity, provider availability and scientific validation remain separate and visible. [Confirmed]
+- Implementation maturity, Provider Integration Status (with provider multiplicity/coverage as separate attributes), runtime availability/freshness and scientific validation remain separate and visible. [Confirmed]
 - **No MVP is confirmed in this brief.** MVP selection happens after the Propagation Catalog and technical/provider discovery provide sufficient evidence. [Confirmed decision process]
 
 ### 12.2 Candidate MVP directions [Open — none confirmed]
@@ -517,7 +524,7 @@ Each slice requires a **Definition of Done**: product outcome, catalog updates, 
 5. **Distinguish predictions, actual observations, detections, comparisons and educational explanations** everywhere.
 6. **Education is a core capability**, using accessible language, scientific principles, diagrams and contextual visualizations.
 7. **Design for the complete propagation domain** with progressive implementation.
-8. **Multi-dimensional catalog** distinguishing mechanisms, phenomena, modes/geometries, path types and environmental/reception factors; concepts may span dimensions.
+8. **Multi-dimensional catalog** distinguishing mechanisms, named phenomena, modes/geometries, communication path architectures, media/environmental/reception context and channel effects/impairments; concepts may span dimensions and keep stable identities.
 9. **Conceptually accommodate complex, moving, multi-segment, volume-based, astronomical-body, time-dependent and mixed-mechanism paths**.
 10. **Never imply equivalence** between catalog inclusion, explanation, observation, detection, prediction and scientific validation.
 11. **Open-source desktop application under GPL-3.0**, MVP is not a scope limit, and no final stack or premature architecture decision is made in this phase.
@@ -544,7 +551,7 @@ Each slice requires a **Definition of Done**: product outcome, catalog updates, 
 - Scientific maturity is uneven across mechanisms, phenomena, bands and regions; parity is not promised.
 - Observations are biased and sparse in places; they are not ground truth.
 - Predictions are model- and scope-dependent; they are not guarantees.
-- Real-time/historical provider availability may change; offline data is inherently dated.
+- Real-time/historical data availability and freshness may change; offline data is inherently dated.
 - Desktop product definition; platforms not selected.
 - Educational content needs scientific review and ongoing maintenance.
 - The application must not be used as the sole basis for safety-critical or regulatory decisions.
@@ -594,7 +601,7 @@ Each slice requires a **Definition of Done**: product outcome, catalog updates, 
 
 | ID  | Research topic                              | Needed output                                                                                                                          |
 | --- | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| R1  | **Scientific taxonomy validation**          | Reviewed multi-dimensional catalog v1 with definitions, relationships, applicability and citations; resolve terminology disagreements. |
+| R1  | **Scientific taxonomy validation**          | Family-level scientific review and validation of Catalog v1 concepts with definitions, relationships, applicability and citations; resolve terminology disagreements. |
 | R2  | **Scientific reference baseline**           | Traceable source policy and reference list per concept; evidence requirements for validation claims.                                   |
 | R3  | **Provider/source due diligence**           | Verified access, licensing/terms, caching/redistribution, coverage, latency, history, stability and costs; provider dossiers.          |
 | R4  | **Complex-path coverage assessment**        | Concept-level coverage of moving objects, volumes, astronomical bodies, time dependence and mixed mechanisms; identify gaps.           |
@@ -607,4 +614,4 @@ Each slice requires a **Definition of Done**: product outcome, catalog updates, 
 
 ---
 
-**End of Product Brief.** This document is a draft pending Product Owner approval. Companion documents referenced here are planned and have not been created; the reviewed proposal remains available unchanged at `docs/drafts/PRODUCT_BRIEF_PROPOSAL.md` as historical discovery material.
+**End of Product Brief.** This document is a draft pending Product Owner approval. `docs/PROPAGATION_CATALOG.md` exists as the canonical catalog v1 baseline; the planned catalog family documents and other companion documents referenced here have not been created. The reviewed proposal remains available unchanged at `docs/drafts/PRODUCT_BRIEF_PROPOSAL.md` as historical discovery material.

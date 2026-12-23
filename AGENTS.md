@@ -12,6 +12,11 @@ confirmed MVP or approved software architecture.
   candidates, product-level open decisions and research topics). It is
   currently a Draft for Product Owner Approval; status labels inside it define
   what is confirmed.
+- `docs/PROPAGATION_CATALOG.md` — existing canonical Propagation Catalog v1
+  baseline: six conceptual dimensions, stable `CON-*` identifiers, linked
+  entities, capability methodology, status vocabularies, cross-family concept
+  index, scientific uncertainties and source/version governance. Detailed
+  `docs/catalog/` family documents remain planned and are not yet created.
 - `docs/README.md` — documentation index and single source of truth for each
   topic. It distinguishes existing documents from planned ones.
 - `AGENTS.md` — these instructions.
@@ -51,16 +56,20 @@ bodies, across time and across mixed propagation mechanisms and amateur
 frequency bands — with provenance, uncertainty and scientific honesty visible
 at the point of use.
 
-- **Full propagation domain:** cover all mechanisms, phenomena, modes/path
-  geometries, communication path types and environmental/reception factors
+- **Full propagation domain:** cover all propagation mechanisms, named
+  phenomena, modes/path geometries, communication path architectures, media,
+  environmental and reception context, and channel effects and impairments
   relevant to amateur radio across LF/MF through HF, VHF, UHF, SHF and
   microwave/EHF allocations, subject to regional band plans and scientific
   maturity. The conceptual catalog and domain model must not be limited by any
   MVP; implementation is progressive.
-- **Multi-dimensional catalog:** never flatten mechanisms, phenomena,
-  modes/geometries, path types and environmental/reception factors into one
-  equivalent list. Concepts may belong to several dimensions; keep stable
-  identities and explicit relationships rather than duplicating definitions.
+- **Multi-dimensional catalog:** never flatten mechanisms, named phenomena,
+  modes/geometries, path architectures, media/environmental/reception context
+  and channel effects/impairments into one equivalent list. Concepts may
+  belong to several dimensions; keep stable identities and explicit
+  relationships rather than duplicating definitions. Linked knowledge entities
+  (`SIG`, `OBS`, `MOD`, `EVD`, `MET`) and capability identifiers (`CAP-*`) are
+  separate from the six dimensions.
 - **Complex paths are first-class:** never assume two fixed terrestrial
   endpoints. Conceptually support direct and multi-segment paths, fixed and
   moving endpoints, intermediate moving objects (e.g. satellites, aircraft),
@@ -139,7 +148,8 @@ approved** — do not restate them as confirmed requirements.
 - Track catalog status facets independently for each concept and applicability
   scope: catalog inclusion, explanation availability, observation capability,
   event-detection capability, prediction capability and scientific validation.
-  Keep implementation maturity, provider availability and runtime freshness
+  Keep implementation maturity, Provider Integration Status (with provider
+  multiplicity/coverage as separate attributes) and runtime freshness
   separate as well. Respect the non-equivalence and visibility rules in Product
   Brief §4.4.
 
@@ -186,7 +196,9 @@ approved** — do not restate them as confirmed requirements.
 - `docs/README.md` is the index and single source of truth for which document
   owns each topic. Never duplicate authoritative content across documents;
   cross-reference stable identifiers (O1–O12, S1–S12, F1–F19, M1–M14, A1–A4,
-  OD1–OD14, R1–R10 and future catalog IDs) instead of copying definitions.
+  OD1–OD14, R1–R10 and catalog concept IDs (`CON-*`), linked entity IDs
+  (`SIG`, `OBS`, `MOD`, `EVD`, `MET`) and capability IDs (`CAP-*`) instead of
+  copying definitions.
 - Respect the Product Brief labels: **[Confirmed]**, **[Recommendation]**,
   **[Open]** and **[Research]**. Never promote a recommendation, assumption or
   open question to a confirmed requirement without explicit Product Owner
@@ -239,7 +251,7 @@ approved** — do not restate them as confirmed requirements.
   status updates, provider contract conformance, provenance/limitations,
   tests/fixtures, education content, documentation, evidence status,
   accessibility and explicit exclusions.
-- Keep implementation maturity, provider availability and scientific
+- Keep implementation maturity, Provider Integration Status and scientific
   validation separate and visible.
 - Add dependencies only with justified cost, license and benefit in the
   relevant phase.

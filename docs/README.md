@@ -12,7 +12,9 @@ available.
 
 Propagation Desk is currently in product definition and discovery. No
 application code exists, and no technology stack, architecture or MVP has been
-selected.
+selected. The canonical taxonomy and cross-family concept index exist as
+documentation in `docs/PROPAGATION_CATALOG.md`; detailed family documents are
+planned and not yet created.
 
 ## Document status labels
 
@@ -23,6 +25,15 @@ selected.
   content from recommendations, open questions and research topics.
 - **Planned — not yet created** — reserved document with a defined intended
   scope; it must not be treated as available.
+- **Historical** — discovery/research material retained unchanged for
+  provenance; not current guidance and not authoritative for new decisions.
+- **Remediation record** — documentation of an audit remediation; records
+  decisions and changes but is not authoritative over the canonical catalog or
+  product documents.
+- **Project work-management source of truth** — authoritative project work
+  plan and tracker (epics, stable task IDs, statuses, priorities, dependencies,
+  acceptance criteria and execution governance); tracks work, not product
+  requirements, taxonomy or scientific definitions.
 
 Product-level content labels used in the Product Brief: **[Confirmed]** (part
 of the required product definition), **[Recommendation]** (proposed for
@@ -40,13 +51,22 @@ provider, legal or user evidence).
 | **Agent Instructions** | `AGENTS.md` | Project-wide instructions for OpenCode agents: current-stage rules, confirmed principles, evidence-class separation, provider isolation, scientific integrity, documentation governance, research requirements and workflow. | Existing |
 | **License** | `LICENSE` | GNU General Public License v3.0 license text. Legal source for project licensing. Do not modify. | Existing |
 
-### Product documentation
+### Product and catalog documentation
 
 | Document | Location | Authoritative for | Status |
 | --- | --- | --- | --- |
 | **Product Brief** | `docs/PRODUCT_BRIEF.md` | Product vision, objectives, scope, target users and needs, usage scenarios, conceptual foundations of the propagation domain, high-level functional capabilities and product modules, product principles, constraints and non-goals, MVP philosophy and candidate directions, non-functional product requirements, and product-level open decisions and research topics. Not an implementation specification. | Existing — **Draft for Product Owner Approval** |
 | **Documentation Index** | `docs/README.md` | Documentation map, source-of-truth ownership per topic, existing-vs-planned status, and documentation governance rules. | Existing |
+| **Propagation Catalog v1** | `docs/PROPAGATION_CATALOG.md` | Six conceptual dimensions and classification boundaries; stable concept identifiers (`CON-*`); linked entities (`SIG`, `OBS`, `MOD`, `EVD`, `MET`); capability identifiers (`CAP-*`); typed relationships; communication path architectures; five observation provenance categories; capability assessment methodology; independent status vocabularies; cross-family concept index; scientific uncertainties; bibliography/source-version register; review/governance rules; planned family-document scopes. | Existing — **Canonical catalog baseline (v1.0)** |
+| **Project Backlog** | `docs/PROJECT_BACKLOG.md` | Authoritative project work-management source of truth: epics, stable task IDs, statuses, priorities, dependencies, deliverables, acceptance criteria and execution governance. Tracks work, not product requirements, taxonomy or scientific definitions. | Existing — **Project work-management source of truth** |
 | **Product Brief Proposal** | `docs/drafts/PRODUCT_BRIEF_PROPOSAL.md` | Historical discovery record: the reviewed Phase 1 Product Brief proposal used as the authoritative input for the canonical Product Brief. Retained unchanged. Not current guidance and not authoritative for new decisions. | Existing — **Historical** |
+| **Phase 2.1 Taxonomy Discovery** | `docs/drafts/PHASE_2_1_TAXONOMY_DISCOVERY.md` | Historical research record: broad propagation taxonomy discovery, concept inventory, preliminary capability exploration, bibliography and uncertainties that informed the approved taxonomy. Retained unchanged; not current catalog authority. | Existing — **Historical research** |
+| **Phase 2.2.1 Final Taxonomy Reconciliation** | `docs/drafts/PHASE_2_2_1_FINAL_TAXONOMY_RECONCILIATION.md` | Historical research record: approved consolidated taxonomy reconciliation preserving the substantive findings of Phases 2.1 and 2.2. Retained unchanged; used as the approved basis for `PROPAGATION_CATALOG.md`. | Existing — **Historical research** |
+| **Phase 2.3.2 Remediation Report** | `docs/drafts/PHASE_2_3_2_REMEDIATION_REPORT.md` | Audit remediation record for Catalog v1, updated by the Phase 2.3.4 and Phase 2.3.6 remediations and Phase 2.3.8 documentation cleanup: findings addressed, final concept/property/context identifier decisions, source-role normalization and gaps, scientific corrections, deferred items and remaining ambiguities; includes correction of earlier direct-support overstatement and cumulative file-list annotation. Not authoritative over the catalog. | Existing — **Remediation record** |
+| **Phase 2.3.5 Independent Final Catalog Audit** | `docs/drafts/PHASE_2_3_5_INDEPENDENT_FINAL_CATALOG_AUDIT.md` | Independent audit record of the post-Phase 2.3.4 catalog: counts, source metadata verification, 129-row evidence matrix, MAJ-1–MAJ-3 and MIN-1–MIN-8 findings, verification limitations and open uncertainties. Retained unchanged as historical audit evidence; not authoritative over the catalog. | Existing — **Independent audit record** |
+| **Phase 2.3.6 Remediation Report** | `docs/drafts/PHASE_2_3_6_REMEDIATION_REPORT.md` | Final evidence and taxonomy remediation record: finding-by-finding disposition of MAJ-1–MAJ-3 and MIN-1–MIN-8 (MIN-8 sequence corrected for Phase 2.3.8), affected concept status/source-role changes, source verification limitations, open questions and QA results. Not authoritative over the catalog. | Existing — **Remediation record** |
+| **Phase 2.3.7 Final Catalog Closure Audit** | `docs/drafts/PHASE_2_3_7_FINAL_CATALOG_CLOSURE_AUDIT.md` | Independent final closure audit of the post-Phase 2.3.6 catalog: MAJ-1–MAJ-3 closure, prior MIN statuses, P.1407-8/P.531-16/change-control/historical-report assessments, structural QA and final verdict ACCEPTED WITH MINOR FINDINGS. Retained unchanged as historical audit evidence; not authoritative over the catalog. | Existing — **Independent audit record** |
+| **Research source pack note** | `docs/drafts/README.md` | Note describing the two required research source reports for Phase 2.3. | Existing — **Historical research** |
 
 ## Source of truth by topic
 
@@ -54,15 +74,17 @@ provider, legal or user evidence).
 | --- | --- | --- |
 | Product vision, objectives, scope, users, scenarios, principles, constraints, non-goals, NFRs | `docs/PRODUCT_BRIEF.md` | Existing (Draft for Product Owner Approval) |
 | Product-level open decisions, assumptions and research questions | `docs/PRODUCT_BRIEF.md` §15 | Existing (Draft for Product Owner Approval) |
-| Multi-dimensional propagation catalog: concepts, definitions, relationships, applicability, source references, coverage matrix, independent capability/evidence statuses | `docs/PROPAGATION_CATALOG.md` | Planned — not yet created |
+| Propagation taxonomy: six dimensions, classification rules, `CON-*` identifiers, linked entity definitions, `CAP-*` capability IDs, relationships, path architecture model, observation provenance, capability assessment methodology, independent status vocabularies, cross-family concept index, scientific uncertainties, source/version register, governance | `docs/PROPAGATION_CATALOG.md` | Existing (Canonical catalog baseline v1.0) |
+| Project work planning and tracking: epics, task IDs, statuses, priorities, dependencies, deliverables, acceptance criteria, execution governance | `docs/PROJECT_BACKLOG.md` | Existing (project work-management source of truth) |
+| Detailed per-concept scientific research, applicability, evidence, capability assessment cells and educational notes for each propagation family | Planned `docs/catalog/` family documents (see below) | Planned — not yet created |
 | Detailed capability behavior, user flows, views, states, error/degraded behavior, accessibility, export/report behavior, acceptance criteria | `docs/FUNCTIONAL_SPECIFICATION.md` | Planned — not yet created |
 | Provider categories, contract expectations, lifecycle, capability declaration, provenance, licensing/attribution, caching/offline policy, health/error semantics, evaluation, extension model | `docs/PROVIDER_INTEGRATION.md` | Planned — not yet created |
-| Scientific evidence vocabulary, validation scope, method/data quality rules, uncertainty/confidence semantics, comparison criteria, review and citation policy | `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` | Planned — not yet created |
+| Scientific evidence vocabulary, validation scope, method/data quality rules, uncertainty/confidence semantics, comparison criteria, review and citation policy, detailed validation procedures, validation metric definitions and claim-approval governance | `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` | Planned — not yet created |
 | Technical and provider discovery findings, feasibility analysis and evidence supporting MVP/architecture decisions | `docs/TECHNICAL_DISCOVERY.md` | Planned — not yet created |
 | Software architecture once decided | `docs/ARCHITECTURE.md` and `docs/adr/` | Planned — not yet created |
 | Significant architecture and technology decisions | `docs/adr/` (ADRs) | Planned — not yet created |
 | Product/release roadmap and implementation sequencing | `docs/ROADMAP.md` | Planned — not yet created |
-| Ordered implementation work | `docs/DEVELOPMENT_BACKLOG.md` | Planned — not yet created |
+| Planned detailed implementation-work breakdown, subordinate to `docs/PROJECT_BACKLOG.md` once approved specs/architecture/roadmap exist | `docs/DEVELOPMENT_BACKLOG.md` | Planned — not yet created |
 | Agent working rules and workflow | `AGENTS.md` | Existing |
 | Repository overview | `README.md` | Existing |
 | Project licensing text | `LICENSE` | Existing (GPL-3.0) |
@@ -74,18 +96,24 @@ None of the documents in this section has been created. Do not create empty
 placeholder files for them; each should be written when its phase and evidence
 are ready.
 
-### `docs/PROPAGATION_CATALOG.md` — Propagation Catalog (planned)
+### Planned catalog family documents
 
-Authoritative for the complete multi-dimensional catalog of propagation
-concepts across mechanisms, phenomena, modes/path geometries, communication
-path types and environmental/reception factors. Includes definitions,
-explicit relationships, applicability (bands, regions, path types, time/season
-conditions, required inputs), assumptions, typical observables and
-limitations, source references, review metadata, coverage matrix and the six
-independent capability/evidence status facets per concept and applicability
-scope. Must preserve the distinction between catalog inclusion and
-implementation/validation, and record scientific disagreement rather than
-forcing consensus.
+These family-specific documents are planned under `docs/catalog/`. They will
+own detailed concept entries (definitions, applicability, observations,
+models, capability assessments, evidence and education) within the taxonomy,
+IDs and rules defined by `docs/PROPAGATION_CATALOG.md`. They must not duplicate
+or contradict the main catalog; detailed validation governance remains the
+future authority of planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
+
+| Planned document | Intended scope | Status |
+| --- | --- | --- |
+| `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` | Free-space/LOS/Fresnel/radio-horizon geometry; ground wave/surface wave; Earth–ionosphere waveguide/wave-hop; diffraction/reflection/scattering basics; ground electrical properties, terrain/topography/roughness/near-ground; vegetation; built/indoor/clutter; sea surface/bistatic scattering; site shielding/obstacle gain/beam/coupling terms. | Planned — not yet created |
+| `docs/catalog/02-troposphere-and-atmosphere.md` | Atmospheric refractivity/refraction; sub/super-refraction; tropospheric radio-ducts/ducting/layer reflection; trans-horizon/troposcatter; atmosphere/water vapour/hydrometeors/rain/cloud/fog/solid precipitation research; hydrometeor/precipitation/rain scattering vs rain attenuation; gas/cloud/fog/rain attenuation; tropospheric scintillation; weather-state drivers. | Planned — not yet created |
+| `docs/catalog/03-ionosphere.md` | Ionosphere/regions/topside/plasmasphere; solar/geomagnetic drivers/activity; ionospheric refraction/absorption; skywave single/multi-hop, high-angle/NVIS, chordal, ionospheric ducting; short/long/round-the-world path, greyline, skip zone; Es, TEP, aurora scatter/absorption, SID, PCA, storms, TID, ESF/EPB, FAI, ionospheric scatter/backscatter/scintillation; equatorial HF scattering; magneto-ionic/Faraday/group delay/Doppler; horizontal gradients; LDE. | Planned — not yet created |
+| `docs/catalog/04-transient-and-object-assisted.md` | Meteor scatter/trail/flux/forward-backscatter; meteor-burst application context (not propagation architecture); aircraft passive object-assisted paths and RCS/tracking caveats; rain/precipitation scatter cross-links; explicit terrain/building exclusion from passive-object architecture; scatter geometry. | Planned — not yet created |
+| `docs/catalog/05-space-and-astronomical-paths.md` | Path architecture classes; direct Earth-space; satellite relay/active relay; airborne/HAPS; EME/astronomical-body; lunar-surface propagation and P.2170-0 method limits; Moon/lunar regolith/lunar reflection; orbital objects/geometry/moving/time-dependent properties; mixed/hybrid path composition. | Planned — not yet created |
+| `docs/catalog/06-effects-impairments-and-metrics.md` | `EFF` concepts (basic transmission loss, multipath, Doppler shift and Doppler spread, fading/enhancement, depolarization, noise, interference, beam spreading/coupling, clutter/building/vegetation attenuation) and `MET` metric catalog (transmission/system loss, received signal level, SNR/C/N/SINAD/BER, RSSI/S-meter, reliability/availability, fade margin, polarization mismatch loss); field-strength boundary; category-5 operational reports vs metrics. | Planned — not yet created |
+| `docs/catalog/07-observations-models-and-evidence.md` | `SIG`, `OBS`, `MOD`, `EVD`, `MET` and `CAP-*` records; five provenance categories; ionogram/processing lineage; GOES vs L1/SOLAR-1/ACE/DSCOVR history; observation network bias; model scope/validity; source versions and scoped validation claims; coordinate with planned `SCIENTIFIC_EVIDENCE_FRAMEWORK.md`. | Planned — not yet created |
 
 ### `docs/FUNCTIONAL_SPECIFICATION.md` — Functional Specification (planned)
 
@@ -104,16 +132,20 @@ attribution; caching/offline policy; health and error semantics; credential
 and privacy handling; conformance testing; evaluation; and the extension
 model. Includes candidate provider dossiers and provider-by-provider
 terms/coverage assessment once researched. Must not declare a provider
-supported before due diligence.
+supported before due diligence. Provider integration status is separate from
+provider multiplicity/coverage and from runtime availability/freshness.
 
 ### `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` — Scientific Evidence and Validation Framework (planned)
 
 Authoritative for evidence vocabulary, validation scope, method and data
 quality rules, uncertainty/confidence semantics, comparison criteria,
 scientific review and citation policy, detailed validation procedures,
-evidence levels, metric definitions, review workflow and claim-approval rules.
+evidence levels, validation metric definitions, review workflow and
+claim-approval rules. Validation metric definitions here are distinct from the
+`MET` metric definitions/boundaries owned by `docs/PROPAGATION_CATALOG.md`.
 Validation claims must be scoped to a specified claim, method/provider, scope
-and date.
+and date. The main catalog defines `EVD` records and minimal status
+methodology; this framework owns detailed validation governance.
 
 ### `docs/TECHNICAL_DISCOVERY.md` — Technical Discovery (planned)
 
@@ -149,15 +181,20 @@ approved; the roadmap must not limit the conceptual propagation domain.
 
 ### `docs/DEVELOPMENT_BACKLOG.md` — Development Backlog (planned)
 
-Authoritative for the ordered, actionable implementation work derived from
-approved specifications, architecture and roadmap. Does not replace the
-Product Brief, Functional Specification or ADRs.
+Subordinate to `docs/PROJECT_BACKLOG.md` (the project work-management source of truth). Authoritative for the ordered, detailed implementation-work breakdown derived from approved specifications, architecture and roadmap once those exist. Does not replace the Product Brief, Functional Specification, ADRs or `docs/PROJECT_BACKLOG.md`.
 
 ## Documentation governance rules
 
 - **One source of truth per topic.** Each topic has exactly one authoritative
   document as listed above. Other documents cross-reference stable identifiers
   instead of copying definitions or decisions.
+- **Catalog authority and delegation.** `docs/PROPAGATION_CATALOG.md` owns the
+  taxonomy, identifiers, linked entity definitions (including `MET` metric
+  definitions/boundaries), capability methodology, status vocabularies,
+  cross-family index and source/version register. Planned family documents own
+  detailed per-family concept entries once created; detailed validation
+  governance, including validation metric definitions, belongs to planned
+  `SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
 - **Distinguish existing from planned.** Never present a planned document or
   its content as available. Never create empty placeholder documents.
 - **Update this index** whenever a document is created, moved or changes
@@ -167,15 +204,24 @@ Product Brief, Functional Specification or ADRs.
   recommendations, assumptions or open questions into confirmed requirements;
   changes to confirmed scope require Product Owner approval.
 - **Historical material is not guidance.** `docs/drafts/PRODUCT_BRIEF_PROPOSAL.md`
-  is retained unchanged for provenance. Do not edit it to reflect later
-  decisions.
+  and the Phase 2.1/2.2.1 research reports under `docs/drafts/` are retained
+  unchanged for provenance. Do not edit them to reflect later decisions.
 - **Track open work explicitly.** Product-level decisions (OD1–OD14),
   assumptions (A1–A4) and research topics (R1–R10) stay tracked in the Product
   Brief §15 until resolved and recorded in the appropriate authoritative
   document or ADR.
 - **Stable identifiers.** Reference objectives (O1–O12), scenarios (S1–S12),
-  capabilities (F1–F19), modules (M1–M14), decisions, research topics and
-  future catalog concept IDs rather than duplicating their text.
+  capabilities (F1–F19), modules (M1–M14), decisions, research topics, catalog
+  concept IDs (`CON-*`), linked entity IDs (`SIG`, `OBS`, `MOD`, `EVD`, `MET`)
+  and capability IDs (`CAP-*`) rather than duplicating their text.
+- **Project work management.** `docs/PROJECT_BACKLOG.md` is the project
+  work-management source of truth for epics, task IDs, statuses, priorities,
+  dependencies, acceptance criteria and execution governance. OpenCode
+  executes only explicitly Product Owner-authorized tasks and never marks a
+  task `ACCEPTED`; only the Product Owner accepts deliverables. Do not create
+  competing roadmaps, trackers or status documents. Planned
+  `docs/DEVELOPMENT_BACKLOG.md` is a future subordinate implementation-work
+  breakdown once approved specs/architecture/roadmap exist.
 - **Documented decisions.** Significant architecture and technology decisions
   belong in ADRs once that phase begins; unresolved matters must not be
   recorded as accepted.

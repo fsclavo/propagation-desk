@@ -39,7 +39,9 @@ between two fixed terrestrial stations.
 
 The canonical product definition is
 [`docs/PRODUCT_BRIEF.md`](docs/PRODUCT_BRIEF.md), currently a **Draft for
-Product Owner Approval**.
+Product Owner Approval**. The existing canonical taxonomy baseline is
+[`docs/PROPAGATION_CATALOG.md`](docs/PROPAGATION_CATALOG.md); detailed catalog
+family documents remain planned and not yet created.
 
 ## Main objectives
 
@@ -106,32 +108,40 @@ context. The conceptual catalog and domain model must cover the full domain
 from the start; implementation is progressive and is not limited to any
 initial MVP.
 
-The catalog is explicitly multi-dimensional and keeps these distinct:
+The catalog is explicitly multi-dimensional and keeps these six dimensions
+distinct:
 
-- **Propagation mechanisms** — physical processes that transfer or alter the
-  wave.
-- **Propagation phenomena** — recognizable, named propagation conditions or
-  events.
-- **Propagation modes and path geometries** — path forms and geometric
-  configurations.
-- **Communication path types** — what is connected to what, through which
-  intermediate actor or medium.
-- **Environmental and reception factors** — conditions and link-end factors
-  that influence usability or observability.
+- **D1 — Propagation mechanisms** — physical processes that transfer, redirect,
+  absorb or alter the wave.
+- **D2 — Named propagation phenomena** — recognizable, named propagation
+  conditions, events or regimes.
+- **D3 — Propagation modes and path geometries** — segment-level propagation
+  forms and geometric/clearance concepts.
+- **D4 — Communication path architectures** — what is connected to what,
+  through which intermediate actor or volume.
+- **D5 — Media, environmental and reception context** — physical media and
+  structures, external drivers, ambient conditions and station/reception
+  context.
+- **D6 — Channel effects and impairments** — intrinsic channel outcomes such as
+  basic transmission loss, multipath, fading/enhancement, attenuation,
+  depolarization, noise environment and interference.
 
-Concepts may span dimensions and keep a stable identity with explicit
-relationships. The conceptual path model accommodates direct and multi-segment
-paths, moving objects such as satellites or aircraft, scattering/reflection
-volumes, astronomical bodies such as the Moon, moving endpoints,
-time-dependent geometry and mixed propagation mechanisms.
+Linked knowledge entities (`SIG`, `OBS`, `MOD`, `EVD`, `MET`) and capability
+identifiers (`CAP-*`) are separate from the six dimensions; `MET` defines
+link/reception metric concepts and boundaries rather than propagation
+dimensions. Concepts may span dimensions and keep a stable identity with
+explicit relationships. The conceptual path model accommodates direct and
+multi-segment paths, moving objects such as satellites or aircraft,
+scattering/reflection volumes, astronomical bodies such as the Moon, moving
+endpoints, time-dependent geometry and mixed propagation mechanisms.
 
 For every concept and applicability scope, six status facets remain
 independent: **catalog inclusion, explanation availability, observation
 capability, event-detection capability, prediction capability and scientific
-validation**. Implementation maturity, provider availability and runtime
-freshness are tracked separately. Catalog inclusion never implies that a
-capability exists, is available from a provider, or has been scientifically
-validated.
+validation**. Implementation maturity, Provider Integration Status (with
+provider multiplicity/coverage as separate attributes) and runtime freshness
+are tracked separately. Catalog inclusion never implies that a capability
+exists, is available from a provider, or has been scientifically validated.
 
 ## Education and visualization
 
@@ -173,13 +183,19 @@ stability, accuracy and fitness.
 
 ## Current development status
 
-**Completed:** the first Product Discovery iteration and the initial
-documentation baseline.
+**Completed:** the first Product Discovery iteration, the initial documentation
+baseline, and the canonical Propagation Catalog v1 baseline (taxonomy, stable
+concept identifiers, linked entities, capability methodology and cross-family
+concept index). Detailed family documents and other companion documents remain
+planned.
 
 **Existing documentation:**
 
 - [Product Brief](docs/PRODUCT_BRIEF.md) — canonical product definition,
   currently **Draft for Product Owner Approval**.
+- [Propagation Catalog v1](docs/PROPAGATION_CATALOG.md) — existing canonical
+  taxonomy and cross-family concept index baseline (v1.0); detailed
+  `docs/catalog/` family documents are planned and not yet created.
 - [Documentation index](docs/README.md) — authoritative source of truth for
   each topic, with planned documents marked as not yet created.
 - [AGENTS.md](AGENTS.md) — project-wide instructions for future OpenCode
@@ -190,7 +206,8 @@ documentation baseline.
 
 **Not started:**
 
-- Propagation Catalog v1 and the other planned companion documents.
+- Detailed `docs/catalog/` family documents and the other planned companion
+  documents.
 - User research, technical discovery, provider due diligence and scientific
   validation research.
 - MVP selection — candidate directions MVP-A to MVP-D remain open in the
@@ -208,12 +225,15 @@ Start with the [documentation index](docs/README.md). It identifies the
 authoritative document for each topic and distinguishes existing documents
 from planned ones.
 
-The following documents are **planned and not yet created**:
-`FUNCTIONAL_SPECIFICATION.md`, `PROPAGATION_CATALOG.md`,
-`PROVIDER_INTEGRATION.md`, `SCIENTIFIC_EVIDENCE_FRAMEWORK.md`,
-`TECHNICAL_DISCOVERY.md`, `ARCHITECTURE.md`, `ROADMAP.md`,
-`DEVELOPMENT_BACKLOG.md` and ADRs (`docs/adr/`). Their intended scope is
-described in the documentation index; no placeholder files exist.
+The canonical [Propagation Catalog v1](docs/PROPAGATION_CATALOG.md) already
+exists as the taxonomy and cross-family concept index baseline. The following
+documents are **planned and not yet created**:
+`FUNCTIONAL_SPECIFICATION.md`, `PROVIDER_INTEGRATION.md`,
+`SCIENTIFIC_EVIDENCE_FRAMEWORK.md`, `TECHNICAL_DISCOVERY.md`,
+`ARCHITECTURE.md`, `ROADMAP.md`, `DEVELOPMENT_BACKLOG.md`, ADRs
+(`docs/adr/`), and the detailed catalog family documents under `docs/catalog/`.
+Their intended scope is described in the documentation index; no placeholder
+files exist.
 
 ## Related project
 

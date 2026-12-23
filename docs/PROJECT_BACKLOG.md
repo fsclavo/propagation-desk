@@ -1,0 +1,710 @@
+# Propagation Desk — Project Backlog
+
+> **Status:** Authoritative project work-management source of truth (initial backlog).  
+> **Date:** 2026-12-23  
+> **Owner/authority:** Product Owner controls scope, priorities, authorization, acceptance and product decisions. OpenCode executes only explicitly authorized tasks and records results; it does not accept its own work.  
+> **Relationship to other documents:** This backlog tracks *work*. It is not a product requirement specification, scientific definition, taxonomy, status evidence record or architecture document. Existing authoritative documents remain authoritative.
+
+---
+
+## A. Project overview
+
+### A.1 Purpose
+
+This backlog is the single persistent place to plan and track Propagation Desk project work: epics, tasks, statuses, priorities, dependencies, deliverables, acceptance criteria and execution governance. It supports rolling-wave planning: detailed tasks for the immediate next work, high-level tasks for later work that will be refined as dependencies and decisions become clear.
+
+### A.2 Authority relationships
+
+- **`docs/PRODUCT_BRIEF.md` (Product Brief, Draft for Product Owner Approval)** owns product vision, objectives, scope, target users, scenarios, principles, constraints, non-goals, MVP philosophy/candidates, non-functional requirements and product-level open decisions/research topics. This backlog must not invent, narrow or override product scope or product decisions.
+- **`docs/PROPAGATION_CATALOG.md` (Propagation Catalog v1, canonical baseline v1.0)** owns the six approved taxonomy dimensions, stable concept identifiers (`CON-*`), linked entity definitions (`SIG`, `OBS`, `MOD`, `EVD`, `MET`), capability identifiers (`CAP-*`), relationships, path architecture model, status/evidence vocabularies, scientific uncertainties and source/version governance. This backlog must not change taxonomy, IDs, definitions, source roles, statuses or relationships except through a separately authorized task and the Catalog's governance (§13.1/§13.2).
+- **Family Documents (`docs/catalog/01…07`, planned and not yet created)** will own detailed per-family concept entries, applicability, evidence/capability assessment cells and educational content within the Catalog taxonomy/IDs/rules. Creating or drafting them requires an explicitly authorized backlog task; this backlog initialization task does not start them.
+- **`docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` (planned)** will own detailed evidence vocabulary, validation scope, method/data quality rules, uncertainty/confidence semantics, comparison criteria, citation/review policy, validation metric definitions, review workflow and claim-approval rules. The Catalog retains minimal `EVD`/status methodology; the framework is distinct from Catalog `MET` metric definitions.
+- **`docs/PROVIDER_INTEGRATION.md` (planned)** will own provider categories, contracts, lifecycle, capability declaration, provenance, licensing/attribution, caching/offline policy, health/error semantics, credential/privacy handling, conformance, evaluation and extension. Provider Integration Status remains distinct from provider multiplicity/coverage and runtime freshness; no provider is declared supported without due diligence.
+- **Technical discovery, functional specification, architecture, ADRs, roadmap and implementation work** are future areas governed by the Product Brief and documentation index; no technology stack, architecture, MVP selection or application code is authorized by this backlog.
+- **`docs/DEVELOPMENT_BACKLOG.md` (planned)** remains a future detailed implementation-work breakdown derived from approved specifications/architecture/roadmap, subordinate to and consistent with this project backlog; it must not compete with or replace this document as the project work-management source of truth.
+
+### A.3 Backlog scope and anti-goals
+
+- This backlog records work, not scientific conclusions or product requirements.
+- Backlog tasks may **propose** changes, research, documents or decisions, but only explicitly authorized tasks are executed; only the Product Owner accepts deliverables.
+- Planned documents remain planned/not existing until created, reviewed, accepted and indexed. No planned capability, provider, integration or document is represented as existing.
+
+---
+
+## B. Project baseline and repository state
+
+### B.1 Baseline status
+
+| Area / phase | Repository evidence | Status | Notes |
+| --- | --- | --- | --- |
+| **Phase 1 — Product Discovery** | `docs/PRODUCT_BRIEF.md`; historical `docs/drafts/PRODUCT_BRIEF_PROPOSAL.md`; root `README.md` | **Artifact completed; Product Owner approval pending** | Product Brief is explicitly **Draft for Product Owner Approval**; it is authoritative for product definition but not recorded as finally approved. Historical proposal remains unchanged historical material. |
+| **Phase 2.1 — Taxonomy Discovery** | `docs/drafts/PHASE_2_1_TAXONOMY_DISCOVERY.md` | **Completed historical research** | Historical research record retained unchanged; not current catalog authority. |
+| **Phase 2.2 / 2.2.1 — Final Taxonomy Reconciliation** | `docs/drafts/PHASE_2_2_1_FINAL_TAXONOMY_RECONCILIATION.md`; Catalog header | **Completed approved taxonomy basis (historical proposal retained)** | Catalog identifies this reconciliation as the approved taxonomy basis; historical drafts remain unchanged. |
+| **Phase 2 — Canonical Propagation Catalog v1** | `docs/PROPAGATION_CATALOG.md` | **Existing canonical baseline (v1.0)** | Six dimensions; 139 unique `CON-*` IDs = 129 physical/domain concepts (Family 01 30; 02 24; 03 45; 04 8; 05 9; 06 13) + 7 `CON-PATH-*` classes + 2 cross-cutting properties + 1 application context; 94 unique §12 source keys; 115 rows with `direct`; 110 `Established` rows all with direct support; 15 `pending`/`research_pending` rows. Catalog is a conceptual/taxonomic baseline, not complete scientific validation. |
+| **Phase 2.3 — Catalog remediation, independent audits and closure** | `docs/drafts/PHASE_2_3_2_REMEDIATION_REPORT.md`, `PHASE_2_3_5_INDEPENDENT_FINAL_CATALOG_AUDIT.md`, `PHASE_2_3_6_REMEDIATION_REPORT.md`, `PHASE_2_3_7_FINAL_CATALOG_CLOSURE_AUDIT.md`, Catalog change record | **Completed to accepted-with-minor-findings then cleanup** | Phase 2.3.5 audit identified MAJ-1–MAJ-3 and MIN-1–MIN-8; Phase 2.3.6 remediated; Phase 2.3.7 independent closure audit verdict **ACCEPTED WITH MINOR FINDINGS** (CLOSURE-MIN-1 P.1407-8 source-register wording, CLOSURE-MIN-2 change-control/versioning metadata, CLOSURE-MIN-3 historical report file-list wording); Phase 2.3.8 documentation cleanup closed those three minor items. No further independent re-audit after Phase 2.3.8 is recorded. Product Owner acceptance of the catalog/Phase 2.3 closure is not recorded as a separate sign-off. |
+| **Family Documents (01–07)** | `docs/catalog/01…07` | **Planned — not yet created** | All seven planned family documents are absent; no placeholders exist. Family 01 pilot work has not started. |
+| **Scientific Evidence Framework** | `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` | **Planned — not yet created** | Detailed validation/evidence governance delegated here by Catalog/Product Brief. |
+| **Provider Integration Strategy** | `docs/PROVIDER_INTEGRATION.md` | **Planned — not yet created** | Provider categories, lifecycle, licensing, caching, evaluation and extension; due diligence required before provider claims. |
+| **Technical Discovery, Functional Specification, Architecture/ADRs, Roadmap, Development Backlog** | Planned locations in `docs/README.md` | **Planned — not yet created** | No application code, stack, architecture or MVP selected. |
+| **Project Backlog** | `docs/PROJECT_BACKLOG.md` (this document) | **Existing — project work-management source of truth** | Authoritative for task IDs, statuses, priorities, dependencies, acceptance criteria and execution governance. |
+
+### B.2 Current accepted decisions and constraints
+
+- Six approved conceptual dimensions, linked entities (`SIG`, `OBS`, `MOD`, `EVD`, `MET`), `CAP-*` capability identifiers, typed relationships, path architecture model, five provenance value-origin classes, independent status vocabularies and Provider Integration Status terminology are established in the Catalog/Product Brief.
+- No MVP is selected; candidates MVP-A–MVP-D remain open in Product Brief §12.2; selection requires the criteria and process in §12.3.
+- Provider independence, provenance preservation, evidence-class separation, full-domain conceptual scope, complex-path first-class treatment, education as a core capability and GPL-3.0 licensing are confirmed product principles.
+- Assumptions A2/A3 remain unvalidated; license exact wording (`only` vs `or-later`, OD8) remains open; other OD1–OD14 and R1–R10 remain tracked in Product Brief §15.
+- Full-text source verification limitations from Phase 2.3.5–2.3.8 remain explicit in the Catalog; this backlog does not convert partial source access into validation.
+
+### B.3 Discrepancies noted during repository inspection
+
+- `docs/README.md` previously listed Phase 2.3.5/2.3.6 records but did not yet index the existing `docs/drafts/PHASE_2_3_7_FINAL_CATALOG_CLOSURE_AUDIT.md` or mention Phase 2.3.8 cleanup in the Phase 2.3.2 report row. This backlog initialization updates the documentation index to add this backlog and reconcile those existing-file entries; no authoritative content is changed by that index update.
+- `docs/README.md` retains a planned `docs/DEVELOPMENT_BACKLOG.md`; it is explicitly treated as a future subordinate implementation-work breakdown, not a competing project tracker. This relationship is recorded in §A.2 and requires Product Owner confirmation if a different interpretation is intended.
+- Product Brief remains a Draft for Product Owner Approval; Catalog is the existing canonical baseline v1.0. No contradictory current six-dimension/planned-catalog/provider-availability terminology was found in current documentation.
+
+---
+
+## C. Epics
+
+| Epic | Objective | Scope | Key dependencies | Completion outcome |
+| --- | --- | --- | --- | --- |
+| **EPIC-01 — Propagation Family Documents** | Produce and independently review the seven planned `docs/catalog/` family documents within the canonical Catalog taxonomy/IDs, starting with the Family 01 pilot. | Per-family detailed concept entries, applicability/applicability matrices, source references/limitations, capability/evidence statuses, education notes and review; Family 01 pilot establishes reusable conventions. | Catalog v1.0; Product Owner authorization; Family 01 pilot/template acceptance for later families; coordination with EPIC-02 for evidence governance; Family 07 coordination with EPIC-02. | Seven family documents drafted, independently reviewed and accepted by Product Owner; all assigned canonical concepts covered without contradiction; limitations/open questions visible; documentation index updated. |
+| **EPIC-02 — Scientific Evidence Framework** | Establish the authoritative planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` for evidence vocabulary, validation scope, method/data quality, uncertainty/confidence, comparison criteria, citation/review policy, validation metric definitions and claim-approval governance. | Framework discovery/outline, drafting, independent review and Product Owner acceptance; coordination with Catalog minimal methodology and Family Documents. | Catalog v1.0; Family 01 pilot learnings/template; Product Owner authorization; Product Brief §4.4/§8/§15; no invention of validation results. | Accepted Scientific Evidence Framework indexed; Catalog/Family Documents align without duplicating or contradicting its governance; validation claims remain scoped and honestly limited. |
+| **EPIC-03 — Provider Integration** | Establish the planned Provider Integration Strategy and due-diligence baseline before any provider claim or integration work. | Provider categories, contracts/lifecycle, capability declaration, provenance, licensing/attribution, caching/offline policy, health/error semantics, credential/privacy, conformance, evaluation, extension model and candidate/provider due diligence. | Product Brief provider principles/R3/R7; Catalog linked entities/status vocabularies; Product Owner authorization; no provider selected without due diligence. | Accepted `docs/PROVIDER_INTEGRATION.md` and traceable due-diligence records; no provider declared supported without verified access/licensing/coverage; integration status remains independent of multiplicity/coverage/runtime state. |
+| **EPIC-04 — Product and Technical Discovery** | Gather user, technical and provider feasibility evidence and evaluate MVP candidates without prematurely selecting a stack, architecture or MVP. | User research, technical/provider feasibility discovery, MVP candidate evaluation against Product Brief criteria; feeds Product Owner MVP decision. | Product Brief §12/§15; Catalog baseline; EPIC-03 provider discovery; Product Owner authorization and decisions. | Evidence-backed discovery findings and MVP recommendation recorded for Product Owner decision; no unapproved MVP/stack/architecture selection. |
+| **EPIC-05 — Application Development** | Prepare and, only after explicit authorization and decisions, deliver implementation increments. | Future functional specification/architecture/ADR readiness planning and authorized implementation slices; no code/stack/architecture decision until authorized. | EPIC-01/02/03/04 outcomes; Product Owner MVP selection/approvals; future Functional Spec/Architecture/ADRs/Roadmap; explicit authorization. | Authorized implementation increments delivered with tests, docs, provenance/limitations, accessibility/evidence gates and Product Owner acceptance; no scope beyond approved decisions. |
+
+---
+
+## D. Task model, statuses, priorities and governance
+
+### D.1 Task model
+
+- **Stable task IDs:** `PD-F01-###` … `PD-F07-###` for Family Documents; `PD-EVID-###` for EPIC-02; `PD-PROV-###` for EPIC-03; `PD-DISC-###` for EPIC-04; `PD-DEV-###` for EPIC-05. IDs are never reused or renumbered; changes preserve historical traceability.
+- **Each task records:** ID; Title; Epic; Status; Priority; Objective; Context and relevant references; Dependencies; Scope; Explicit out-of-scope items; Deliverables; Acceptance criteria; Verification/QA expectations; Human decision or approval requirements (if any).
+- **Rolling-wave rule:** Detailed tasks are defined for immediate next work; later tasks remain high-level and are refined when prerequisites/decisions are clear. Do not invent scientific content, implementation details or product decisions merely to fill a task.
+
+### D.2 Task statuses (exact vocabulary)
+
+| Status | Meaning |
+| --- | --- |
+| `BACKLOG` | Identified but not ready; may have unfinished prerequisites or needs refinement/authorization. |
+| `READY` | Sufficiently defined and authorized for scheduling; execution still requires explicit Product Owner authorization per §D.4. |
+| `IN_PROGRESS` | Currently being executed under explicit authorization. |
+| `REVIEW` | Execution completed, deliverable awaiting independent/human review; OpenCode may move a task here after execution. |
+| `ACCEPTED` | Reviewed and approved by the Product Owner. Only the Product Owner may mark a task `ACCEPTED`; OpenCode never self-accepts. |
+| `BLOCKED` | Execution cannot proceed due to an unresolved dependency or issue; blocker must be stated and tracked. |
+| `DEFERRED` | Deliberately postponed by Product Owner/backlog decision. |
+
+### D.3 Priority model (exact vocabulary)
+
+- `P0` — critical blocker.
+- `P1` — next priority.
+- `P2` — planned.
+- `P3` — future or optional.
+
+Priority does **not** override dependencies, authority hierarchy, evidence constraints or Product Owner authorization/acceptance. A P0 item is still not executable without Product Owner authorization; a P1 item waiting on a dependency remains not ready.
+
+### D.4 Execution governance
+
+1. OpenCode executes only the task explicitly authorized by the Product Owner.
+2. A task's scope and acceptance criteria are its execution contract.
+3. No unapproved scope expansion.
+4. Newly discovered work is proposed as a backlog item, not automatically executed.
+5. Product, taxonomy and scientific decisions must not be invented.
+6. Any blocking uncertainty must be reported transparently.
+7. Existing authoritative documents must be respected.
+8. Changes outside the authorized task must be avoided.
+9. No commits or pushes without explicit authorization.
+10. Execution reports must identify modified files, tests/QA, results, limitations and remaining work.
+11. Tasks remain in `REVIEW` until explicitly accepted by the Product Owner.
+12. Backlog changes must preserve stable task IDs and historical traceability (append/status history rather than silently erasing prior decisions).
+
+### D.5 Backlog maintenance
+
+- Update task status/priority/dependencies and record Product Owner authorization/acceptance decisions in this file; do not create a competing tracker or status document.
+- When a task is refined, preserve its ID and record changed scope/acceptance criteria and rationale; if a task is split, retain the parent ID and assign new unique child IDs with explicit mapping.
+- Only Product Owner approval advances a task to `ACCEPTED` or authorizes `IN_PROGRESS` execution.
+
+---
+
+## E. Initial backlog — EPIC-01 Propagation Family Documents
+
+### E.1 Family 01 pilot: canonical concept coverage
+
+Family 01 owns the 30 canonical concepts in Catalog §10.2. The five primary research/drafting work packages below partition all 30 IDs exactly once; cross-cutting tasks (PD-F01-001/002/008–012) do not re-assign concept ownership.
+
+| Work package task | Canonical concept IDs (exact) | Count |
+| --- | --- | --- |
+| `PD-F01-003` — WP-01 Geometry and propagation baseline | `CON-FREE-SPACE`, `CON-LINE-OF-SIGHT`, `CON-FRESNEL-ZONE`, `CON-RADIO-HORIZON`, `CON-EARTH-CURVATURE`, `CON-EFFECTIVE-EARTH-RADIUS` | 6 |
+| `PD-F01-004` — WP-02 Terrestrial guided waves and fundamental mechanisms | `CON-GROUND-WAVE`, `CON-SURFACE-WAVE`, `CON-EARTH-IONOSPHERE-WAVEGUIDE`, `CON-WAVEGUIDE-GUIDED-PROPAGATION`, `CON-WAVE-HOP-PROPAGATION`, `CON-REFLECTION`, `CON-DIFFRACTION`, `CON-SCATTERING`, `CON-ABSORPTION` | 9 |
+| `PD-F01-005` — WP-03 Ground, terrain, near-ground and vegetation | `CON-GROUND-ELECTRICAL-PROPERTIES`, `CON-TERRAIN`, `CON-TERRAIN-ROUGHNESS`, `CON-NEAR-GROUND-PROPAGATION`, `CON-VEGETATION`, `CON-VEGETATION-ATTENUATION` | 6 |
+| `PD-F01-006` — WP-04 Built environment, shielding and obstacles | `CON-BUILT-ENVIRONMENT`, `CON-BUILDING-ENTRY-LOSS`, `CON-CLUTTER-LOSS`, `CON-SITE-SHIELDING`, `CON-OBSTACLE-GAIN` | 5 |
+| `PD-F01-007` — WP-05 Sea surface, coupling and beam effects | `CON-SEA-SURFACE`, `CON-SEA-SURFACE-BISTATIC-SCATTERING`, `CON-BEAM-SPREADING`, `CON-ANTENNA-MEDIUM-COUPLING` | 4 |
+| **Total** | All Family 01 canonical concepts | **30** |
+
+### E.2 Family 01 tasks
+
+#### PD-F01-001 — Family 01 scope, ID/source verification and research-planning gate
+
+- **Epic / Status / Priority:** EPIC-01 | `READY` | P1
+- **Objective:** Verify the complete Family 01 baseline (30 canonical IDs, names, roles, knowledge/source statuses, source-key assignments, pending/provisional gaps) against the current Catalog; produce a research/source-gap plan for authorized Family 01 drafting.
+- **Context and references:** `docs/PROPAGATION_CATALOG.md` §10.2 Family 01 (30 concepts), §10.4 template, §11, §12 source register, §13.2–§13.4; `docs/drafts/PHASE_2_3_7_FINAL_CATALOG_CLOSURE_AUDIT.md` and Phase 2.3.8 cleanup notes for verification limitations; Product Brief §4.3/§4.4.
+- **Dependencies:** None.
+- **Scope:** Read-only verification of Family 01 IDs/sources/statuses; identify gaps, pending rows, source-access/verification limitations and research questions; propose research sequencing within Family 01.
+- **Out of scope:** Drafting Family 01 content; creating or editing `docs/catalog/` files; changing IDs, taxonomy, definitions, source roles, statuses or relationships; introducing new sources/citations as confirmed without verification; other families.
+- **Deliverables:** Family 01 verification/research-gap checklist (attached to execution report; no authoritative catalog change); explicit list of unresolved gaps and source-access limitations.
+- **Acceptance criteria:** All 30 Family 01 IDs checked exactly; source keys/roles/statuses recorded against Catalog; any discrepancy identified with exact reference; research plan and gaps transparent; no files outside authorized scope modified.
+- **Verification/QA:** Cross-check count and IDs against Catalog §10.2; confirm no changes to stable IDs/roles/statuses; cite source limitations explicitly; verify Markdown if any report file is authorized.
+- **Human decision/approval:** Product Owner authorization to execute; Product Owner decides any proposed taxonomy/source/status correction as a separate backlog task.
+
+#### PD-F01-002 — Family 01 document skeleton, entry template and evidence/applicability conventions
+
+- **Epic / Status / Priority:** EPIC-01 | `READY` | P1
+- **Objective:** Produce a reviewable Family 01 document skeleton and per-concept entry template that applies Catalog §10.4 and §13.4, distinguishes physical/typical/amateur/model applicability, preserves source-role/status honesty and provides reusable pilot conventions for later families.
+- **Context and references:** Catalog §2.3, §10.1–§10.4, §13.2–§13.4; Product Brief §4.3/§4.4; Phase 2.3.7 audit closure limitations; planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` (not yet created; no duplication of its detailed validation governance).
+- **Dependencies:** None.
+- **Scope:** Template/skeleton structure, field definitions, source-role and uncertainty conventions, four-way applicability separation, education-section outline, review/QA checklist for Family 01. No scientific concept content.
+- **Out of scope:** Creating the Family 01 document or any Family Document; drafting definitions/applicability facts/citations; selecting new sources; changing Catalog rules/taxonomy/IDs; creating Scientific Evidence Framework or implementation artifacts.
+- **Deliverables:** Reviewable skeleton/template proposal and Family 01 QA checklist (in authorized task output; no unapproved placeholder catalog document).
+- **Acceptance criteria:** Template covers every required concept-entry field, preserves Established/pending/provisional distinctions and source limitations, explicitly separates physical/typical/amateur/model applicability, and does not invent content; Product Owner reviews conventions before Family 01 drafting.
+- **Verification/QA:** Cross-check template fields against Catalog §10.4/§13.4; ensure no taxonomy/ID/source-role changes; verify Markdown structure.
+- **Human decision/approval:** Product Owner approves template conventions/skeleton and authorizes next Family 01 tasks; no Family Document file is created by this task.
+
+#### PD-F01-003 — WP-01 research and draft: geometry and propagation baseline
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Objective:** Research and draft Family 01 entries for `CON-FREE-SPACE`, `CON-LINE-OF-SIGHT`, `CON-FRESNEL-ZONE`, `CON-RADIO-HORIZON`, `CON-EARTH-CURVATURE`, `CON-EFFECTIVE-EARTH-RADIUS` (6 concepts).
+- **Context and references:** Catalog §10.2 Family 01 rows; §2.3 disambiguation; §10.4 template; §12 source register; Phase 2.3.7/2.3.8 source/verification limitations.
+- **Dependencies:** `PD-F01-001`, `PD-F01-002`.
+- **Scope:** Structured research notes and draft concept entries for the six assigned IDs, including definitions within existing Catalog scope, relationships, applicability, source references/limitations, education outline and open questions.
+- **Out of scope:** Other 24 Family 01 concepts; new taxonomy/IDs/relationships; changing established roles/statuses; unsupported source claims or invented validation; creating other family docs.
+- **Deliverables:** Draft entries for the six IDs and supporting source/applicability notes in the authorized Family 01 working deliverable.
+- **Acceptance criteria:** All six IDs covered exactly once; source keys/roles/statuses consistent with Catalog; applicability four-way separation; limitations/pending statuses honest; no unsupported scientific claims; internal links/IDs valid.
+- **Verification/QA:** ID coverage check against §E.1; source-key resolution; terminology/relationship check; Markdown QA; explicit residual gaps.
+- **Human decision/approval:** Product Owner authorizes execution and reviews; any proposed definition/status/source change must be raised as separate backlog item, not silently implemented.
+
+#### PD-F01-004 — WP-02 research and draft: guided waves and fundamental mechanisms
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Objective:** Research and draft Family 01 entries for `CON-GROUND-WAVE`, `CON-SURFACE-WAVE`, `CON-EARTH-IONOSPHERE-WAVEGUIDE`, `CON-WAVEGUIDE-GUIDED-PROPAGATION`, `CON-WAVE-HOP-PROPAGATION`, `CON-REFLECTION`, `CON-DIFFRACTION`, `CON-SCATTERING`, `CON-ABSORPTION` (9 concepts).
+- **Context and references:** Catalog §10.2 Family 01 rows and §2.3 distinctions; §10.4 template; §12 source register; §11 uncertainties; Phase 2.3.7/2.3.8 limitations.
+- **Dependencies:** `PD-F01-001`, `PD-F01-002`.
+- **Scope:** Structured research notes and draft entries for the nine assigned IDs, preserving boundary distinctions (e.g., ground/surface wave, reflection/diffraction/scattering/absorption) and source limits.
+- **Out of scope:** Other 21 Family 01 concepts; taxonomy/ID/definition reclassification; unsupported new citations/validation; implementation or education product design.
+- **Deliverables:** Draft entries for the nine IDs and supporting notes.
+- **Acceptance criteria:** All nine IDs covered exactly once; canonical distinctions preserved; source roles/statuses honest; four-way applicability; gaps/limitations visible; valid Markdown/IDs.
+- **Verification/QA:** ID/source/role checks; cross-reference check against disambiguation §2.3; no links outside registry without flag.
+- **Human decision/approval:** Product Owner authorization/review; any taxonomy/definition/status change proposed as separate backlog item.
+
+#### PD-F01-005 — WP-03 research and draft: ground, terrain, near-ground and vegetation
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Objective:** Research and draft Family 01 entries for `CON-GROUND-ELECTRICAL-PROPERTIES`, `CON-TERRAIN`, `CON-TERRAIN-ROUGHNESS`, `CON-NEAR-GROUND-PROPAGATION`, `CON-VEGETATION`, `CON-VEGETATION-ATTENUATION` (6 concepts).
+- **Context and references:** Catalog §10.2 Family 01 rows (including `CON-TERRAIN` topographic-data scope and `CON-NEAR-GROUND-PROPAGATION` research-pending status); §10.4; §12; §11.
+- **Dependencies:** `PD-F01-001`, `PD-F01-002`.
+- **Scope:** Structured research notes and draft entries for six assigned IDs, explicitly preserving model/context vs direct support, pending gaps and regional/site limitations.
+- **Out of scope:** Other 24 concepts; new source claims without verification; changing statuses/taxonomy; implementation/UI.
+- **Deliverables:** Draft entries for six IDs and supporting source/applicability notes.
+- **Acceptance criteria:** Six IDs covered exactly once; pending/provisional distinctions preserved; no unsupported topographic/vegetation claims; limitations/gaps visible; valid Markdown/IDs.
+- **Verification/QA:** ID/source/status checks; explicit verification of source limitations; cross-reference QA.
+- **Human decision/approval:** Product Owner authorization/review; no taxonomy/status change without separate decision.
+
+#### PD-F01-006 — WP-04 research and draft: built environment, shielding and obstacles
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Objective:** Research and draft Family 01 entries for `CON-BUILT-ENVIRONMENT`, `CON-BUILDING-ENTRY-LOSS`, `CON-CLUTTER-LOSS`, `CON-SITE-SHIELDING`, `CON-OBSTACLE-GAIN` (5 concepts).
+- **Context and references:** Catalog §10.2 Family 01 rows; §10.4; §12 source register; §10.1/§13.2 source-type rules; §11.
+- **Dependencies:** `PD-F01-001`, `PD-F01-002`.
+- **Scope:** Structured research notes and draft entries for five IDs; distinguish built/urban/clutter material and site-specific geometry claims; preserve statistical/model limitations.
+- **Out of scope:** Other 25 concepts; inventing field data/site measurements; new citations without verification; taxonomy/ID changes.
+- **Deliverables:** Draft entries for five IDs and supporting notes.
+- **Acceptance criteria:** Five IDs covered exactly once; definitions/source scopes accurate; site/statistical limitations explicit; no unsupported validation; valid Markdown/IDs.
+- **Verification/QA:** Source-key/role/status checks; applicability distinction checks; links/Markdown QA.
+- **Human decision/approval:** Product Owner authorization/review; changes requiring taxonomy/source governance via separate backlog item.
+
+#### PD-F01-007 — WP-05 research and draft: sea surface, coupling and beam effects
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Objective:** Research and draft Family 01 entries for `CON-SEA-SURFACE`, `CON-SEA-SURFACE-BISTATIC-SCATTERING`, `CON-BEAM-SPREADING`, `CON-ANTENNA-MEDIUM-COUPLING` (4 concepts).
+- **Context and references:** Catalog §10.2 Family 01 rows (including P.2146-0 scope-limited sea-surface status); §10.4; §12; §11.
+- **Dependencies:** `PD-F01-001`, `PD-F01-002`.
+- **Scope:** Structured research notes and draft entries for four IDs; preserve sea-surface model scope and channel/medium boundary distinctions.
+- **Out of scope:** Other 26 concepts; overgeneralizing P.2146-0 scope; new source/citation invention; taxonomy/role/status changes.
+- **Deliverables:** Draft entries for four IDs and supporting notes.
+- **Acceptance criteria:** Four IDs covered exactly once; P.2146-0/model limits and antenna-medium vs path-effect distinction accurate; gaps visible; valid Markdown/IDs.
+- **Verification/QA:** Coverage/source/status check; model-scope verification; Markdown QA.
+- **Human decision/approval:** Product Owner authorization/review; taxonomy/status changes require separate decision.
+
+#### PD-F01-008 — Integrate Family 01 evidence/applicability matrix and cross-reference QA
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Objective:** Consolidate the five WP outputs into one coherent Family 01 evidence/applicability/reference matrix and identify cross-concept inconsistencies before full drafting.
+- **Context and references:** Outputs of `PD-F01-003`–`PD-F01-007`; Catalog §10.2 Family 01, §10.4, §12, §13.2–§13.4.
+- **Dependencies:** `PD-F01-003`, `PD-F01-004`, `PD-F01-005`, `PD-F01-006`, `PD-F01-007`.
+- **Scope:** Integration matrix, gap register, cross-reference consistency check, remediation list for drafting; no new research topic expansion.
+- **Out of scope:** Rewriting concept definitions beyond authorized correction; new scientific research outside assigned WPs; changing IDs/roles/statuses; other families.
+- **Deliverables:** Consolidated Family 01 matrix/gap register and integration QA report.
+- **Acceptance criteria:** All 30 IDs present once; matrix columns complete; contradictions/undefined source keys flagged; known limitations/open questions consolidated; no unapproved changes.
+- **Verification/QA:** Automated/manual 30-ID coverage check; link/key validation; cross-WP terminology check.
+- **Human decision/approval:** Product Owner authorizes execution and reviews integration output; any unresolved gap proposed as task/decision.
+
+#### PD-F01-009 — Assemble complete Family 01 draft document
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Objective:** Draft the complete planned Family 01 document at `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` using the approved template and integrated WP outputs.
+- **Context and references:** Catalog §13.3 Family 01 scope, §10.2 Family 01 (30 IDs), §10.4, §13.4; Phase 2.3.7/2.3.8 limitations; approved template from `PD-F01-002`; integrated matrix from `PD-F01-008`.
+- **Dependencies:** `PD-F01-008`.
+- **Scope:** Create the one authorized Family 01 document with entries for all 30 concepts, references, applicability, capability/evidence statuses, educational notes and open questions; update only authorized docs.
+- **Out of scope:** Creating other family documents; changing Catalog taxonomy/IDs/definitions; inventing validation/results; implementation or product specification; necessarily changing Product Brief/catalog.
+- **Deliverables:** `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` draft and execution report with traceability to the 30 IDs/matrix.
+- **Acceptance criteria:** All 30 canonical IDs covered exactly once; no contradictions with Catalog; template fields complete; source/status limitations honest; EVIDENCE-NOT-ASSESSED preserved; links/tables valid; no out-of-scope changes.
+- **Verification/QA:** Full ID/coverage audit; link/table/Markdown QA; source-key/status consistency; diff review confirms only authorized files changed.
+- **Human decision/approval:** Product Owner authorization required before creating the document; Product Owner owns acceptance (task moves to REVIEW after execution).
+
+#### PD-F01-010 — Family 01 author QA and internal consistency review
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Objective:** Perform author-side QA of the Family 01 draft against Catalog IDs, evidence/source rules, template, applicability separation and Markdown/accessibility conventions; fix authorized defects and record residuals.
+- **Context and references:** Draft from `PD-F01-009`; Catalog §10.1–§10.4, §13.2–§13.4; Phase 2.3.7 closure QA checklist.
+- **Dependencies:** `PD-F01-009`.
+- **Scope:** QA checklist, defect log, authorized corrections within Family 01 draft; no independent-review verdict or taxonomy changes.
+- **Out of scope:** Independent review/acceptance; changing Catalog/Product Brief/source register; adding unverified claims; other families.
+- **Deliverables:** QA report/checklist with pass/fail evidence and corrected draft (if defects found).
+- **Acceptance criteria:** All checklist items pass or documented residual accepted for independent review; no unresolved ID/source/template inconsistency; no unauthorized files changed.
+- **Verification/QA:** ID coverage, source/key/role/status consistency, links/tables, terminology, required sections; reproducible checks recorded.
+- **Human decision/approval:** Product Owner authorization/review; residual defects proposed/tracked rather than hidden.
+
+#### PD-F01-011 — Independent review of Family 01 document
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Objective:** Conduct an independent review (reviewer not author) of the Family 01 draft against Catalog authority, source traceability, scope/applicability, education and governance; report findings by severity.
+- **Context and references:** Family 01 draft and QA report; Catalog; Product Brief; Phase 2.3.7/2.3.8 source-verification limitations; template from `PD-F01-002`.
+- **Dependencies:** `PD-F01-010`.
+- **Scope:** Independent read-only review and review report; no authoring/remediation of draft by reviewer.
+- **Out of scope:** Modifying source documents or Catalog; authoring content; accepting the document (Product Owner only); changing taxonomy.
+- **Deliverables:** Independent review report with Critical/Major/Minor findings, evidence, limitations and acceptance recommendation.
+- **Acceptance criteria:** All 30 IDs checked; Catalog consistency/source traceability verified; findings prioritized/evidence-based; unresolved source-access limitations separated from defects; reviewer independence recorded.
+- **Verification/QA:** Coverage/ID/source/link/table checks; traceability spot checks; report completeness.
+- **Human decision/approval:** Product Owner commissions/reviews independent review; Product Owner decides resolution/acceptance of findings.
+
+#### PD-F01-012 — Product Owner Family 01 acceptance and pilot template handoff
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P1
+- **Objective:** Obtain explicit Product Owner review/acceptance of Family 01 and approved pilot learnings/template for Families 02–07; record any required follow-up.
+- **Context and references:** Family 01 draft, QA and independent review reports; Phase 2.3.8 catalog; future Family 02–07 tasks.
+- **Dependencies:** `PD-F01-011`.
+- **Scope:** Product Owner acceptance decision, documented remediation conditions (if any) and approved template/handoff checklist for later families; update backlog statuses only.
+- **Out of scope:** Drafting Family 02–07; changing taxonomy/IDs; Product Owner decision substitution by OpenCode.
+- **Deliverables:** Recorded Product Owner acceptance/conditional-acceptance/rejection decision, final Family 01 status, and approved template handoff notes.
+- **Acceptance criteria:** Explicit Product Owner decision recorded; any Critical/Major findings resolved or explicitly accepted with rationale; approved template/dependencies made available for other families.
+- **Verification/QA:** Confirm documentation index updated if Family 01 exists; confirm no unauthorized changes; verify backlog traceability.
+- **Human decision/approval:** **Product Owner acceptance is mandatory**; only Product Owner moves Family 01 task to `ACCEPTED`.
+
+### E.3 Family 02 — Troposphere and atmosphere (24 concepts)
+
+#### PD-F02-001 — Family 02 document development
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** After Family 01 pilot handoff, plan, research and draft `docs/catalog/02-troposphere-and-atmosphere.md` for all 24 Family 02 canonical concepts in Catalog §10.2, within the approved taxonomy/template.
+- **Context and references:** Catalog §10.2 Family 02 (24 concepts), §13.3 planned scope; §10.4/§13.4; Family 01 approved template from `PD-F01-012`; Product Brief; Phase 2.3.8 limitations.
+- **Dependencies:** `PD-F01-012`.
+- **Scope:** Family 02 concept entries, applicability, evidence/capability statuses, source references/limitations and education outline; coordinated with EPIC-02 governance as applicable.
+- **Out of scope:** Other family documents; taxonomy/ID/definition changes; unsupported atmosphere/precipitation claims; implementation/stack.
+- **Deliverables:** Complete Family 02 draft document and supporting traceability/QA record.
+- **Acceptance criteria:** All 24 canonical IDs covered exactly once; template/source/status rules followed; limitations and open questions honest; no contradiction with Catalog; Markdown valid.
+- **Verification/QA:** ID/source/status coverage, link/table/Markdown QA, template compliance, scope diff review.
+- **Human decision/approval:** Product Owner authorizes execution and owns acceptance; any taxonomy/source/status change requires separate decision.
+
+#### PD-F02-002 — Independent review of Family 02 document
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** Independently review Family 02 draft against Catalog, template, source traceability and governance; report severity-classified findings and recommendation.
+- **Context and references:** Family 02 draft and QA output; Catalog; Family 01 pilot conventions; Phase 2.3.8 limitations.
+- **Dependencies:** `PD-F02-001`.
+- **Scope:** Independent read-only review report; no authoring/remediation.
+- **Out of scope:** Editing family draft/Catalog; acceptance decision (Product Owner only); other families.
+- **Deliverables:** Independent review report with findings/evidence/limitations.
+- **Acceptance criteria:** All Family 02 IDs and template/source rules checked; findings traceable; Critical/Major resolved or escalated; reviewer independence recorded.
+- **Verification/QA:** Coverage and traceability checks; Markdown/link validation; report completeness.
+- **Human decision/approval:** Product Owner commissions review and decides acceptance/remediation.
+
+### E.4 Family 03 — Ionosphere (45 concepts)
+
+#### PD-F03-001 — Family 03 document development
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** After Family 01 pilot handoff, plan/research/draft `docs/catalog/03-ionosphere.md` for all 45 Family 03 concepts in Catalog §10.2, preserving provisional/pending statuses and ionospheric source limitations.
+- **Context and references:** Catalog §10.2 Family 03 (45 concepts), §11 scientific uncertainties, §13.3 planned scope; §10.4/§13.4; Family 01 template; Phase 2.3.7/2.3.8 Doppler/P.531 limitations.
+- **Dependencies:** `PD-F01-012`.
+- **Scope:** Family 03 entries/applicability/evidence/status/education for 45 IDs, including explicit provisional/pending treatments.
+- **Out of scope:** Other families; taxonomy/ID/definition changes; unsupported propagation/validation claims; implementation.
+- **Deliverables:** Complete Family 03 draft and traceability/QA record.
+- **Acceptance criteria:** All 45 IDs covered exactly once; pending/provisional and open uncertainties preserved; source/template rules followed; no Catalog contradictions; Markdown valid.
+- **Verification/QA:** ID/source/status coverage; link/table/Markdown QA; scope diff check; explicit handling of Doppler/P.531/P.534/EME-related caveats.
+- **Human decision/approval:** Product Owner authorizes execution and owns acceptance; changes requiring taxonomy/source governance separate.
+
+#### PD-F03-002 — Independent review of Family 03 document
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** Independently review Family 03 draft for Catalog consistency, source traceability, uncertainty honesty and template compliance.
+- **Context and references:** Family 03 draft/QA; Catalog; Family 01 conventions; Phase 2.3.8 limitations.
+- **Dependencies:** `PD-F03-001`.
+- **Scope:** Independent review report only.
+- **Out of scope:** Authoring/remediation; Catalog changes; acceptance decision.
+- **Deliverables:** Independent review report with severity findings and recommendation.
+- **Acceptance criteria:** All 45 IDs checked; source/status/template compliance verified; findings traceable/prioritized; reviewer independence recorded.
+- **Verification/QA:** Coverage/link/table/source checks; report completeness.
+- **Human decision/approval:** Product Owner commissions review and decides acceptance.
+
+### E.5 Family 04 — Transient and object-assisted paths (8 concepts)
+
+#### PD-F04-001 — Family 04 document development
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** After Family 01 pilot handoff, plan/research/draft `docs/catalog/04-transient-and-object-assisted.md` for all 8 Family 04 concepts, including pending aircraft/scatter evidence and meteor/object-assisted boundaries.
+- **Context and references:** Catalog §10.2 Family 04 (8 concepts), §6 path architecture model, §13.3 planned scope; Family 01 template; Phase 2.3.8 limitations.
+- **Dependencies:** `PD-F01-012`.
+- **Scope:** Family 04 entries/applicability/evidence/status/education for 8 IDs, preserving pending/provisional states and path architecture boundaries.
+- **Out of scope:** Other families; taxonomy/ID changes; inventing aircraft RCS/lunar/meteor validation; implementation.
+- **Deliverables:** Complete Family 04 draft and traceability/QA record.
+- **Acceptance criteria:** All 8 IDs covered exactly once; pending rows preserved; path architecture/passive-object distinctions accurate; template/source rules followed; Markdown valid.
+- **Verification/QA:** ID/source/status/link/table QA; cross-reference to Catalog §6; diff check.
+- **Human decision/approval:** Product Owner authorizes execution/accepts; taxonomy/source changes separate.
+
+#### PD-F04-002 — Independent review of Family 04 document
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** Independently review Family 04 draft for Catalog/path-architecture consistency, source traceability and pending-evidence honesty.
+- **Context and references:** Family 04 draft/QA; Catalog; Family 01 conventions.
+- **Dependencies:** `PD-F04-001`.
+- **Scope:** Independent review report only.
+- **Out of scope:** Authoring/remediation; Catalog changes; acceptance.
+- **Deliverables:** Independent review report with severity findings/recommendation.
+- **Acceptance criteria:** All 8 IDs and path-architecture references checked; findings traceable; Critical/Major resolved/escalated; reviewer independence recorded.
+- **Verification/QA:** Coverage/link/table/source checks.
+- **Human decision/approval:** Product Owner commissions review and decides acceptance.
+
+### E.6 Family 05 — Space and astronomical paths (9 concepts)
+
+#### PD-F05-001 — Family 05 document development
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** After Family 01 pilot handoff, plan/research/draft `docs/catalog/05-space-and-astronomical-paths.md` for all 9 Family 05 concepts, preserving ephemeris/geometry vs RF mechanism distinctions and P.2170-0 scope.
+- **Context and references:** Catalog §10.2 Family 05 (9 concepts), §6/§13.3 planned scope; Family 01 template; Phase 2.3.8 EME/ephemeris/P.2170-0 limitations.
+- **Dependencies:** `PD-F01-012`.
+- **Scope:** Family 05 entries/applicability/evidence/status/education for 9 IDs; explicit pending/mixed-scope states.
+- **Out of scope:** Other families; taxonomy/ID changes; EME/lunar validation claims; implementation.
+- **Deliverables:** Complete Family 05 draft and traceability/QA record.
+- **Acceptance criteria:** All 9 IDs covered exactly once; EME geometry vs RF mechanism, lunar-surface scope and pending states preserved; template/source rules followed; Markdown valid.
+- **Verification/QA:** ID/source/status/link/table QA; cross-check §2.3/§6 EME rules; diff check.
+- **Human decision/approval:** Product Owner authorizes execution/accepts; taxonomy/source changes separate.
+
+#### PD-F05-002 — Independent review of Family 05 document
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** Independently review Family 05 draft for Catalog/path-architecture consistency, ephemeris/mechanism distinctions and source traceability.
+- **Context and references:** Family 05 draft/QA; Catalog; Family 01 conventions.
+- **Dependencies:** `PD-F05-001`.
+- **Scope:** Independent review report only.
+- **Out of scope:** Authoring/remediation; Catalog changes; acceptance.
+- **Deliverables:** Independent review report with severity findings/recommendation.
+- **Acceptance criteria:** All 9 IDs and EME/lunar rules checked; findings traceable; Critical/Major resolved/escalated; reviewer independence recorded.
+- **Verification/QA:** Coverage/link/table/source checks.
+- **Human decision/approval:** Product Owner commissions review and decides acceptance.
+
+### E.7 Family 06 — Effects, impairments and metrics (13 concepts)
+
+#### PD-F06-001 — Family 06 document development
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** After Family 01 pilot handoff, plan/research/draft `docs/catalog/06-effects-impairments-and-metrics.md` for all 13 Family 06 concepts and `MET` metric catalog boundaries, preserving shift/spread, noise/station and metric distinctions.
+- **Context and references:** Catalog §10.2 Family 06 (13 concepts), §4.2 `MET`, §13.3 planned scope; Family 01 template; Phase 2.3.8 Doppler/source limitations.
+- **Dependencies:** `PD-F01-012`.
+- **Scope:** Family 06 entries/applicability/evidence/status/education for 13 IDs and metric-boundary notes within Catalog ownership.
+- **Out of scope:** Other families; changing `MET` definitions/taxonomy/IDs; receiver-metric conflation; implementation.
+- **Deliverables:** Complete Family 06 draft and traceability/QA record.
+- **Acceptance criteria:** All 13 IDs covered exactly once; Doppler shift/spread, noise/receiver and effect/metric boundaries preserved; pending/research statuses honest; template/source rules; Markdown valid.
+- **Verification/QA:** ID/source/status/link/table QA; Doppler/noise boundary checks; diff check.
+- **Human decision/approval:** Product Owner authorizes execution/accepts; taxonomy/source changes separate.
+
+#### PD-F06-002 — Independent review of Family 06 document
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** Independently review Family 06 draft for Catalog/metric boundary consistency, Doppler/noise distinctions and source traceability.
+- **Context and references:** Family 06 draft/QA; Catalog §4.2/§10.2; Family 01 conventions.
+- **Dependencies:** `PD-F06-001`.
+- **Scope:** Independent review report only.
+- **Out of scope:** Authoring/remediation; Catalog changes; acceptance.
+- **Deliverables:** Independent review report with severity findings/recommendation.
+- **Acceptance criteria:** All 13 IDs and metric/Doppler/noise boundaries checked; findings traceable; Critical/Major resolved/escalated; reviewer independence recorded.
+- **Verification/QA:** Coverage/link/table/source checks.
+- **Human decision/approval:** Product Owner commissions review and decides acceptance.
+
+### E.8 Family 07 — Observations, models and evidence (linked entities/evidence; planned document)
+
+*Family 07 is the planned observations/models/evidence document in Catalog §13.3; it has no separate §10.2 physical/domain concept count and coordinates with EPIC-02.*
+
+#### PD-F07-001 — Family 07 document development
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** After Family 01 pilot handoff and EPIC-02 discovery, plan/research/draft `docs/catalog/07-observations-models-and-evidence.md` covering linked `SIG`, `OBS`, `MOD`, `EVD`, `MET`/`CAP-*` seed records, provenance categories, observation bias, model/source versions and scoped validation claims without creating unsupported instance records.
+- **Context and references:** Catalog §4, §7, §10.3, §13.3 planned Family 07 scope; §12 source register; Product Brief §4.4/§8; planned Scientific Evidence Framework; EPIC-02 `PD-EVID-001`.
+- **Dependencies:** `PD-F01-012`, `PD-EVID-001`.
+- **Scope:** Family 07 document plan/draft for linked-entity/evidence coverage, provenance categories and validation/capability boundaries; coordinate with framework.
+- **Out of scope:** Creating unsupported `MOD-*`/`EVD-*`/`CAP-*`/`MET` instance records; changing Catalog definitions/status vocabularies; implementation or data feeds; validation claims without evidence.
+- **Deliverables:** Complete Family 07 draft and traceability/QA record.
+- **Acceptance criteria:** Planned scope in Catalog §13.3 covered; linked entity/status/provenance distinctions preserved; no invented records/validation; source-key/limitation discipline; coordination with Scientific Evidence Framework explicit; Markdown valid.
+- **Verification/QA:** Scope checklist against §13.3; link/table/source QA; cross-check with EPIC-02 framework decisions; diff review.
+- **Human decision/approval:** Product Owner authorizes execution/accepts; framework taxonomy/validation decisions remain with EPIC-02/Product Owner.
+
+#### PD-F07-002 — Independent review of Family 07 document
+
+- **Epic / Status / Priority:** EPIC-01 | `BACKLOG` | P2
+- **Objective:** Independently review Family 07 draft for coverage of planned observations/models/evidence scope, linked-entity boundaries, provenance honesty and coordination with Scientific Evidence Framework.
+- **Context and references:** Family 07 draft/QA; Catalog §13.3/§4/§7; EPIC-02 outputs; Family 01 conventions.
+- **Dependencies:** `PD-F07-001`.
+- **Scope:** Independent review report only.
+- **Out of scope:** Authoring/remediation; Catalog/framework changes; acceptance.
+- **Deliverables:** Independent review report with severity findings/recommendation.
+- **Acceptance criteria:** Planned Family 07 scope fully checked; entity/provenance/validation distinctions preserved; findings traceable; Critical/Major resolved/escalated; reviewer independence recorded.
+- **Verification/QA:** Scope/source/link/table checks.
+- **Human decision/approval:** Product Owner commissions review and decides acceptance.
+
+---
+
+## F. EPIC-02 — Scientific Evidence Framework tasks
+
+#### PD-EVID-001 — Evidence framework discovery and outline
+
+- **Epic / Status / Priority:** EPIC-02 | `BACKLOG` | P2
+- **Objective:** Review the Catalog's minimal evidence/status methodology, Product Brief requirements and Family 01 pilot learnings; produce a planned outline/scope for `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
+- **Context and references:** Product Brief §4.4/§8/§15; Catalog §4.4/§8/§9/§13.2; Family 01 template from `PD-F01-012`; Phase 2.3.7/2.3.8 source limitations.
+- **Dependencies:** `PD-F01-012`.
+- **Scope:** Discovery/outline for evidence vocabulary, validation scope, quality/uncertainty/comparison/review/citation/validation-metric governance; no final framework content.
+- **Out of scope:** Creating the framework document; modifying Catalog `MET` definitions; creating `EVD`/`MOD` instance records; choosing implementation.
+- **Deliverables:** Reviewable framework outline/gap analysis and drafting plan.
+- **Acceptance criteria:** Outline covers all planned Product Brief/README scope, distinguishes Catalog minimal methodology vs framework governance, avoids invented validation rules; limitations/open questions recorded.
+- **Verification/QA:** Cross-check references/scope; no changes to authoritative docs; Markdown QA if report file authorized.
+- **Human decision/approval:** Product Owner authorizes execution and approves outline before drafting.
+
+#### PD-EVID-002 — Draft Scientific Evidence Framework
+
+- **Epic / Status / Priority:** EPIC-02 | `BACKLOG` | P2
+- **Objective:** Draft the authoritative planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` within approved scope.
+- **Context and references:** Approved outline from `PD-EVID-001`; Product Brief; Catalog; Phase 2.3.7/2.3.8 limitations.
+- **Dependencies:** `PD-EVID-001`.
+- **Scope:** Evidence vocabulary, validation scope, method/data quality, uncertainty/confidence semantics, comparison criteria, scientific review/citation policy, detailed validation procedures, evidence levels, validation metric definitions (distinct from Catalog `MET`), review workflow and claim-approval rules.
+- **Out of scope:** Changing Catalog taxonomy/IDs/MET definitions; inventing validation results/source claims; creating application code/provider integrations; Family Documents authoring.
+- **Deliverables:** Draft `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` and execution/QA report.
+- **Acceptance criteria:** Required scope complete; distinctions from Catalog/Family docs explicit; validation claims scoped; no unsupported evidence/claims; links/tables valid; no unauthorized files.
+- **Verification/QA:** Scope/reference checks; cross-document link/terminology checks; Markdown QA; review limitations.
+- **Human decision/approval:** Product Owner authorizes and reviews; only Product Owner accepts.
+
+#### PD-EVID-003 — Independent review and Product Owner acceptance of Scientific Evidence Framework
+
+- **Epic / Status / Priority:** EPIC-02 | `BACKLOG` | P2
+- **Objective:** Independently review the framework draft and obtain explicit Product Owner acceptance/remediation decision.
+- **Context and references:** Framework draft/QA; Product Brief; Catalog; governance rules.
+- **Dependencies:** `PD-EVID-002`.
+- **Scope:** Independent review report and recorded Product Owner decision; no authoring/remediation.
+- **Out of scope:** Modifying framework/catalog; accepting on behalf of Product Owner; implementation.
+- **Deliverables:** Independent review report and recorded Product Owner acceptance/conditions.
+- **Acceptance criteria:** Scope/consistency/evidence honesty checked; Critical/Major findings resolved or explicitly accepted; Product Owner decision recorded.
+- **Verification/QA:** Review coverage/links/tables; verify no unauthorized changes.
+- **Human decision/approval:** Product Owner commissions review and owns acceptance.
+
+---
+
+## G. EPIC-03 — Provider Integration tasks
+
+#### PD-PROV-001 — Provider integration discovery and due-diligence plan
+
+- **Epic / Status / Priority:** EPIC-03 | `BACKLOG` | P2
+- **Objective:** Plan provider categories, evaluation criteria and due-diligence process for `docs/PROVIDER_INTEGRATION.md`, respecting provider independence, licensing/terms and no provider-support claims before due diligence.
+- **Context and references:** Product Brief §9, §14, §15 R3/R7; Catalog §4, §9 status vocabularies and linked entities; `docs/README.md` Provider Integration planned scope.
+- **Dependencies:** None.
+- **Scope:** Discovery/planning: provider categories, capability declaration expectations, due-diligence checklist (access, licensing, caching/redistribution, coverage, latency, history, stability, costs), evaluation approach.
+- **Out of scope:** Declaring any provider supported/selected; creating provider dossiers with unverified claims; modifying Catalog/Product Brief; implementation/provider code.
+- **Deliverables:** Reviewable provider discovery/due-diligence plan and checklist.
+- **Acceptance criteria:** Plan covers required due-diligence dimensions and separates Provider Integration Status from multiplicity/coverage/runtime state; no provider endorsement/selection; limitations/open questions clear.
+- **Verification/QA:** Cross-reference Product Brief/Catalog requirements; check no unsupported provider claims; Markdown QA if report file authorized.
+- **Human decision/approval:** Product Owner authorizes execution and approves plan approach.
+
+#### PD-PROV-002 — Draft Provider Integration Strategy
+
+- **Epic / Status / Priority:** EPIC-03 | `BACKLOG` | P2
+- **Objective:** Draft authoritative planned `docs/PROVIDER_INTEGRATION.md` according to approved scope.
+- **Context and references:** `PD-PROV-001` plan; Product Brief §9/§14; Catalog linked entities/status vocabularies; planned Technical Discovery; GPL-3.0/licensing constraints.
+- **Dependencies:** `PD-PROV-001`.
+- **Scope:** Provider categories; contract/lifecycle; capability declaration; provenance; licensing/attribution; caching/offline policy; health/error/degraded semantics; credentials/privacy; conformance/evaluation; extension model; due-diligence/evidence expectations.
+- **Out of scope:** Selecting/declaring providers supported; choosing technology stack/architecture/dependencies; implementation; changing product/taxonomy governance.
+- **Deliverables:** Draft `docs/PROVIDER_INTEGRATION.md` and QA/traceability report.
+- **Acceptance criteria:** Planned scope complete; status/multiplicity/coverage/freshness distinctions preserved; no unsupported provider claims; licenses/terms/attribution boundaries explicit; links/tables valid.
+- **Verification/QA:** Requirement cross-check; terminology/status consistency; Markdown/link QA; diff review.
+- **Human decision/approval:** Product Owner authorizes and reviews; acceptance remains Product Owner decision.
+
+#### PD-PROV-003 — Provider due-diligence evaluation and independent review toward acceptance
+
+- **Epic / Status / Priority:** EPIC-03 | `BACKLOG` | P2
+- **Objective:** Review/due-diligence candidate provider evidence and independently review Provider Integration Strategy; prepare recommendation for Product Owner acceptance.
+- **Context and references:** Provider strategy draft; `PD-PROV-001` due-diligence plan; Product Brief R3/R7/OD5; Catalog status vocabularies.
+- **Dependencies:** `PD-PROV-002`.
+- **Scope:** Evaluate candidate provider/source access, licensing/terms, caching/redistribution, coverage, latency, stability, cost and quality using verifiable evidence; independent review report; recommendation only.
+- **Out of scope:** Declaring providers supported/selected; unverified provider claims; implementation/integration code; product/MVP decisions.
+- **Deliverables:** Due-diligence findings matrix with evidence/limitations and independent review report/recommendation.
+- **Acceptance criteria:** Evidence/limitations traceable; providers without verified due diligence not marked supported; independent review findings addressed; Product Owner decision ready.
+- **Verification/QA:** Source/date/terms traceability; consistency with status vocabularies; review completeness.
+- **Human decision/approval:** Product Owner commissions/accepts; provider selection/support remains Product Owner decision.
+
+---
+
+## H. EPIC-04 — Product and Technical Discovery tasks
+
+#### PD-DISC-001 — User research plan and validation of assumptions A2/A3
+
+- **Epic / Status / Priority:** EPIC-04 | `BACKLOG` | P2
+- **Objective:** Plan and execute user/segment research to validate product needs, workflows and assumptions A2/A3 without selecting an MVP/stack.
+- **Context and references:** Product Brief §2, §3, §12.2–§12.3, §15 A2/A3/OD2/R6/R10; `AGENTS.md` research requirements.
+- **Dependencies:** None.
+- **Scope:** Research plan, participant/segment approach, interview/protocol design, evidence synthesis and implications for MVP criteria; truthful limitations/bias recording.
+- **Out of scope:** Selecting MVP or product scope; feature implementation; inventing participant data/results; technical stack/architecture.
+- **Deliverables:** User research plan/protocol and findings report (as separate authorized output; not a Product Brief rewrite).
+- **Acceptance criteria:** Research questions/assumptions explicit; methodology/recruitment/limitations documented; findings distinguish evidence from hypotheses; no unapproved product decision.
+- **Verification/QA:** Traceability to A2/A3/OD2/R6/R10; check no fabricated results/citations; documentation QA.
+- **Human decision/approval:** Product Owner authorizes research and reviews findings; product decisions remain Product Owner's.
+
+#### PD-DISC-002 — Technical and provider feasibility discovery
+
+- **Epic / Status / Priority:** EPIC-04 | `BACKLOG` | P2
+- **Objective:** Assess technical and data/provider feasibility needed for MVP selection and future architecture choices without prematurely choosing stack/architecture.
+- **Context and references:** Product Brief §12.3/§15 R3/R7/R9; `PD-PROV-001` provider plan; Catalog capabilities/status boundaries; User research output where available.
+- **Dependencies:** `PD-DISC-001`, `PD-PROV-001`.
+- **Scope:** Discover candidate data/provider approaches, constraints, feasibility, risks, evaluations against §12.3 criteria; record evidence/limitations.
+- **Out of scope:** Selecting stack, libraries, architecture, providers or MVP; writing implementation code; unverified provider claims.
+- **Deliverables:** `docs/TECHNICAL_DISCOVERY.md` draft or authorized discovery findings report with evidence/limitations.
+- **Acceptance criteria:** Required feasibility areas covered; evidence/limitations traceable; no stack/architecture/MVP finalized; aligns with Product Brief criteria.
+- **Verification/QA:** Source/date traceability; cross-check provider/catalog constraints; no unsupported claims; Markdown QA.
+- **Human decision/approval:** Product Owner authorizes execution and reviews; technical/provider conclusions feed Product Owner decisions.
+
+#### PD-DISC-003 — MVP candidate evaluation and recommendation
+
+- **Epic / Status / Priority:** EPIC-04 | `BACKLOG` | P2
+- **Objective:** Evaluate Product Brief MVP candidates A–D against §12.3 criteria using user, technical and provider evidence and provide a recommendation for Product Owner decision.
+- **Context and references:** Product Brief §12.2–§12.3/§15 R10; `PD-DISC-001`, `PD-DISC-002`, `PD-PROV-003`; Catalog/evidence constraints.
+- **Dependencies:** `PD-DISC-001`, `PD-DISC-002`, `PD-PROV-003`.
+- **Scope:** Structured comparison of candidates, evidence gaps, risks, recommendation and open questions; no MVP selection by OpenCode.
+- **Out of scope:** Selecting/announcing MVP or stack; implementing; overriding Product Owner scope/principles; inventing evidence.
+- **Deliverables:** MVP evaluation matrix and recommendation report.
+- **Acceptance criteria:** All candidates and criteria assessed with evidence/limitations; recommendation clearly marked advisory; unresolved uncertainties visible; Product Owner decision template provided.
+- **Verification/QA:** Criteria traceability to §12.3; evidence/source checks; no unsupported scores/claims; Markdown QA.
+- **Human decision/approval:** Product Owner alone selects/defers MVP; task ends in `REVIEW` pending decision.
+
+---
+
+## I. EPIC-05 — Application Development tasks
+
+#### PD-DEV-001 — Delivery specification, architecture and ADR readiness planning
+
+- **Epic / Status / Priority:** EPIC-05 | `BACKLOG` | P3
+- **Objective:** After MVP selection and relevant discovery/evidence outcomes, coordinate readiness planning for future Functional Specification, Architecture, ADRs, Roadmap and subordinate Development Backlog without choosing technologies prematurely.
+- **Context and references:** Product Brief §7, §11, §12.4, §13, §14; `PD-DISC-003`; `PD-EVID-002`; `PD-PROV-002`; planned docs in `docs/README.md`.
+- **Dependencies:** `PD-DISC-003`, `PD-EVID-002`, `PD-PROV-002`.
+- **Scope:** Readiness assessment, decision-log/backlog of governance decisions needed, identification of required specs/ADRs and acceptance gates; no implementation.
+- **Out of scope:** Selecting technology stack/libraries/architecture without explicit Product Owner phase authorization; writing application code; rewriting Product Brief/Catalog; scaffolding roadmap/capabilities.
+- **Deliverables:** Delivery-readiness assessment and proposed next-phase decision checklist (no code).
+- **Acceptance criteria:** Required approvals/inputs identified; no premature architecture/stack decision; no unsupported implementation scope; links/traceability to Product Brief/backlog.
+- **Verification/QA:** Cross-check Product Brief/AGENTS constraints; confirm no code/files outside scope; Markdown QA.
+- **Human decision/approval:** Product Owner authorizes phase/decisions; architecture/technology choices only through approved ADR/process.
+
+#### PD-DEV-002 — Authorized MVP implementation increment
+
+- **Epic / Status / Priority:** EPIC-05 | `DEFERRED` | P3
+- **Objective:** When explicitly authorized after MVP selection, architecture/specification approval and defined scope, deliver an implementation increment that satisfies approved acceptance criteria.
+- **Context and references:** Approved `PD-DEV-001` outputs; future Functional Specification/Architecture/ADRs/Roadmap/Development Backlog; Product Brief principles/Definition of Done §12.4.
+- **Dependencies:** `PD-DEV-001`.
+- **Scope:** Implement only the explicitly authorized MVP slice/verticals following approved decisions; include tests, documentation, provenance/limitations, education/accessibility/evidence gates as applicable.
+- **Out of scope:** Any work before explicit authorization; unapproved stack/dependencies/scope; provider claims without due diligence; full roadmap scaffolding; unrelated refactors.
+- **Deliverables:** Authorized implementation slice, tests/QA evidence, documentation, execution report with limitations/remaining work.
+- **Acceptance criteria:** Approved scope/acceptance criteria met; tests and accessibility/evidence gates pass; no unauthorized files/scope; Product Owner reviews and accepts.
+- **Verification/QA:** Reproducible tests/fixtures, accessibility/QA checks, provenance/limitations verification, diff review.
+- **Human decision/approval:** Explicit Product Owner authorization and acceptance are mandatory; no code/stack decision from backlog alone.
+
+---
+
+## J. Backlog summary and dependency view
+
+### J.1 Task index
+
+| Task ID | Title | Epic | Status | Priority | Direct dependencies |
+| --- | --- | --- | --- | --- | --- |
+| `PD-F01-001` | Family 01 scope, ID/source verification and research-planning gate | EPIC-01 | `READY` | P1 | — |
+| `PD-F01-002` | Family 01 document skeleton, entry template and evidence/applicability conventions | EPIC-01 | `READY` | P1 | — |
+| `PD-F01-003` | WP-01 geometry and propagation baseline | EPIC-01 | `BACKLOG` | P1 | `PD-F01-001`, `PD-F01-002` |
+| `PD-F01-004` | WP-02 guided waves and fundamental mechanisms | EPIC-01 | `BACKLOG` | P1 | `PD-F01-001`, `PD-F01-002` |
+| `PD-F01-005` | WP-03 ground, terrain, near-ground and vegetation | EPIC-01 | `BACKLOG` | P1 | `PD-F01-001`, `PD-F01-002` |
+| `PD-F01-006` | WP-04 built environment, shielding and obstacles | EPIC-01 | `BACKLOG` | P1 | `PD-F01-001`, `PD-F01-002` |
+| `PD-F01-007` | WP-05 sea surface, coupling and beam effects | EPIC-01 | `BACKLOG` | P1 | `PD-F01-001`, `PD-F01-002` |
+| `PD-F01-008` | Integrate Family 01 evidence/applicability matrix and cross-reference QA | EPIC-01 | `BACKLOG` | P1 | `PD-F01-003`–`PD-F01-007` |
+| `PD-F01-009` | Assemble complete Family 01 draft document | EPIC-01 | `BACKLOG` | P1 | `PD-F01-008` |
+| `PD-F01-010` | Family 01 author QA and internal consistency review | EPIC-01 | `BACKLOG` | P1 | `PD-F01-009` |
+| `PD-F01-011` | Independent review of Family 01 document | EPIC-01 | `BACKLOG` | P1 | `PD-F01-010` |
+| `PD-F01-012` | Product Owner Family 01 acceptance and pilot template handoff | EPIC-01 | `BACKLOG` | P1 | `PD-F01-011` |
+| `PD-F02-001` | Family 02 document development | EPIC-01 | `BACKLOG` | P2 | `PD-F01-012` |
+| `PD-F02-002` | Independent review of Family 02 document | EPIC-01 | `BACKLOG` | P2 | `PD-F02-001` |
+| `PD-F03-001` | Family 03 document development | EPIC-01 | `BACKLOG` | P2 | `PD-F01-012` |
+| `PD-F03-002` | Independent review of Family 03 document | EPIC-01 | `BACKLOG` | P2 | `PD-F03-001` |
+| `PD-F04-001` | Family 04 document development | EPIC-01 | `BACKLOG` | P2 | `PD-F01-012` |
+| `PD-F04-002` | Independent review of Family 04 document | EPIC-01 | `BACKLOG` | P2 | `PD-F04-001` |
+| `PD-F05-001` | Family 05 document development | EPIC-01 | `BACKLOG` | P2 | `PD-F01-012` |
+| `PD-F05-002` | Independent review of Family 05 document | EPIC-01 | `BACKLOG` | P2 | `PD-F05-001` |
+| `PD-F06-001` | Family 06 document development | EPIC-01 | `BACKLOG` | P2 | `PD-F01-012` |
+| `PD-F06-002` | Independent review of Family 06 document | EPIC-01 | `BACKLOG` | P2 | `PD-F06-001` |
+| `PD-F07-001` | Family 07 document development | EPIC-01 | `BACKLOG` | P2 | `PD-F01-012`, `PD-EVID-001` |
+| `PD-F07-002` | Independent review of Family 07 document | EPIC-01 | `BACKLOG` | P2 | `PD-F07-001` |
+| `PD-EVID-001` | Evidence framework discovery and outline | EPIC-02 | `BACKLOG` | P2 | `PD-F01-012` |
+| `PD-EVID-002` | Draft Scientific Evidence Framework | EPIC-02 | `BACKLOG` | P2 | `PD-EVID-001` |
+| `PD-EVID-003` | Independent review and PO acceptance of Scientific Evidence Framework | EPIC-02 | `BACKLOG` | P2 | `PD-EVID-002` |
+| `PD-PROV-001` | Provider integration discovery and due-diligence plan | EPIC-03 | `BACKLOG` | P2 | — |
+| `PD-PROV-002` | Draft Provider Integration Strategy | EPIC-03 | `BACKLOG` | P2 | `PD-PROV-001` |
+| `PD-PROV-003` | Provider due-diligence evaluation and independent review toward acceptance | EPIC-03 | `BACKLOG` | P2 | `PD-PROV-002` |
+| `PD-DISC-001` | User research plan and validation of assumptions A2/A3 | EPIC-04 | `BACKLOG` | P2 | — |
+| `PD-DISC-002` | Technical and provider feasibility discovery | EPIC-04 | `BACKLOG` | P2 | `PD-DISC-001`, `PD-PROV-001` |
+| `PD-DISC-003` | MVP candidate evaluation and recommendation | EPIC-04 | `BACKLOG` | P2 | `PD-DISC-001`, `PD-DISC-002`, `PD-PROV-003` |
+| `PD-DEV-001` | Delivery specification, architecture and ADR readiness planning | EPIC-05 | `BACKLOG` | P3 | `PD-DISC-003`, `PD-EVID-002`, `PD-PROV-002` |
+| `PD-DEV-002` | Authorized MVP implementation increment | EPIC-05 | `DEFERRED` | P3 | `PD-DEV-001` |
+
+### J.2 Immediate READY tasks
+
+1. **`PD-F01-001`** — Family 01 scope/ID/source verification and research-planning gate. Dependencies: none.
+2. **`PD-F01-002`** — Family 01 skeleton/template and conventions. Dependencies: none.
+
+Both are `READY` for scheduling but remain subject to explicit Product Owner authorization before execution. All dependent Family 01 concept work packages become eligible for refinement/authorization after these two deliverables are reviewed.
+
+### J.3 Dependency observations
+
+- Dependency graph is acyclic: all Family 01 concept work packages depend on `PD-F01-001/002`; integration/drafting/QA/review/acceptance follow in order; Families 02–07 depend on approved Family 01 handoff (`PD-F01-012`); EPIC-02 discovery depends on Family 01 handoff; Family 07 also depends on EPIC-02 discovery; EPIC-04/05 depend on discovery/evidence/provider outcomes.
+- No task is currently `IN_PROGRESS`, `REVIEW`, `BLOCKED`, or `ACCEPTED`; `PD-DEV-002` is deliberately `DEFERRED`.
+
+---
+
+## K. Assumptions and decisions requiring Product Owner review
+
+1. **Authorization/priority assumptions:** This backlog marks only `PD-F01-001` and `PD-F01-002` `READY`; all later items are `BACKLOG`/`DEFERRED` with proposed priorities P1/P2/P3. Product Owner must authorize execution and may reorder/decline tasks.
+2. **Catalog acceptance status:** The Catalog exists as canonical baseline v1.0; Phase 2.3.7 independent closure audit returned ACCEPTED WITH MINOR FINDINGS and Phase 2.3.8 documentation cleanup closed those minor items, but no separate Product Owner acceptance of Catalog/Phase 2.3 closure is recorded in the repository. Confirm whether Product Owner accepts the Catalog baseline as-is before authorizing Family 01 tasks.
+3. **Product Brief status:** The Product Brief remains Draft for Product Owner Approval; confirm product decisions/assumptions and whether Family 01 work should treat it as current baseline or await final Product Owner approval.
+4. **Relationship to planned `DEVELOPMENT_BACKLOG.md`:** This backlog is the project work-management source of truth; `DEVELOPMENT_BACKLOG.md` remains planned for future subordinate implementation-work ordering. Confirm that interpretation or direct a different governance relationship.
+5. **Family work sequencing:** Family 01 is prioritized as the pilot; Families 02–07 and EPIC-02–05 are proposed as later rolling-wave work. Confirm sequencing and whether work outside Family 01 should be scheduled earlier.
+
+---
+
+## L. Planning QA record
+
+- **Task IDs:** 35 unique task IDs; prefixes match epics; no duplicate IDs; no ID reuse/renumbering.
+- **Dependencies:** acyclic graph; every dependent task references existing task IDs; no cycles.
+- **Statuses:** only the exact seven statuses used; no task marked `ACCEPTED`/`IN_PROGRESS`/`REVIEW`; only `PD-F01-001` and `PD-F01-002` are `READY`; `PD-DEV-002` is `DEFERRED`; remaining tasks `BACKLOG`.
+- **Priorities:** only P0–P3 used; no P0/false critical blocker; priority does not override dependencies/approval.
+- **Family 01 coverage:** 30 canonical IDs from Catalog §10.2 partition exactly once across `PD-F01-003`–`PD-F01-007` (6 + 9 + 6 + 5 + 4 = 30); no duplicates/omissions (verified by independent count against Catalog).
+- **Remaining families:** Family 02–06 task scopes reference Catalog §10.2 counts (24/45/8/9/13) and planned `docs/catalog/` documents; Family 07 references Catalog §13.3 planned scope and EPIC-02 coordination; no invented scientific content.
+- **Authority:** backlog does not modify Product Brief/Catalog/Family Documents; no product/architecture/stack/MVP decisions invented; planned documents not represented as existing.
+- **Markdown:** headings/lists/tables valid; no internal links to nonexistent present files.
