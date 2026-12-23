@@ -13,8 +13,10 @@ available.
 Propagation Desk is currently in product definition and discovery. No
 application code exists, and no technology stack, architecture or MVP has been
 selected. The canonical taxonomy and cross-family concept index exist as
-documentation in `docs/PROPAGATION_CATALOG.md`; detailed family documents are
-planned and not yet created.
+documentation in `docs/PROPAGATION_CATALOG.md`; the Family 01 catalog draft
+exists for review at
+`docs/catalog/01-fundamentals-terrestrial-and-built-environment.md`, and the
+remaining family documents (Families 02–07) are planned and not yet created.
 
 ## Document status labels
 
@@ -23,6 +25,10 @@ planned and not yet created.
 - **Draft for Product Owner Approval** — canonical content prepared for
   approval; status labels inside the document still distinguish confirmed
   content from recommendations, open questions and research topics.
+- **Family document draft (review)** — detailed per-family draft created under
+  an authorized backlog task; subject to author QA, independent review and
+  Product Owner acceptance, and must remain consistent with the Catalog's
+  taxonomy, IDs and rules.
 - **Planned — not yet created** — reserved document with a defined intended
   scope; it must not be treated as available.
 - **Historical** — discovery/research material retained unchanged for
@@ -62,6 +68,7 @@ provider, legal or user evidence).
 | **Product Brief** | `docs/PRODUCT_BRIEF.md` | Product vision, objectives, scope, target users and needs, usage scenarios, conceptual foundations of the propagation domain, high-level functional capabilities and product modules, product principles, constraints and non-goals, MVP philosophy and candidate directions, non-functional product requirements, and product-level open decisions and research topics. Not an implementation specification. | Existing — **Draft for Product Owner Approval** |
 | **Documentation Index** | `docs/README.md` | Documentation map, source-of-truth ownership per topic, existing-vs-planned status, and documentation governance rules. | Existing |
 | **Propagation Catalog v1** | `docs/PROPAGATION_CATALOG.md` | Six conceptual dimensions and classification boundaries; stable concept identifiers (`CON-*`); linked entities (`SIG`, `OBS`, `MOD`, `EVD`, `MET`); capability identifiers (`CAP-*`); typed relationships; communication path architectures; five observation provenance categories; capability assessment methodology; independent status vocabularies; cross-family concept index; scientific uncertainties; bibliography/source-version register; review/governance rules; planned family-document scopes. | Existing — **Canonical catalog baseline (v1.0)** |
+| **Family 01 Catalog Draft** | `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` | Detailed Family 01 draft for 30 canonical concepts (geometry, guided waves/mechanisms, ground/terrain/vegetation, built environment/shielding/obstacles, sea surface/coupling/beam) with applicability, source references/limitations, capability cells, education notes and open questions. Draft v0.1 for review; G-01–G-13 remain open. | Existing — **Family document draft (review)** |
 | **Project Backlog** | `docs/PROJECT_BACKLOG.md` | Authoritative project work-management source of truth: epics, stable task IDs, statuses, priorities, dependencies, deliverables, acceptance criteria and execution governance. Tracks work, not product requirements, taxonomy or scientific definitions. | Existing — **Project work-management source of truth** |
 | **Product Brief Proposal** | `docs/drafts/PRODUCT_BRIEF_PROPOSAL.md` | Historical discovery record: the reviewed Phase 1 Product Brief proposal used as the authoritative input for the canonical Product Brief. Retained unchanged. Not current guidance and not authoritative for new decisions. | Existing — **Historical** |
 | **Phase 2.1 Taxonomy Discovery** | `docs/drafts/PHASE_2_1_TAXONOMY_DISCOVERY.md` | Historical research record: broad propagation taxonomy discovery, concept inventory, preliminary capability exploration, bibliography and uncertainties that informed the approved taxonomy. Retained unchanged; not current catalog authority. | Existing — **Historical research** |
@@ -77,7 +84,8 @@ provider, legal or user evidence).
 | **PD-F01-005 WP-03 Output** | `docs/drafts/PD-F01-005_FAMILY01_WP03_GROUND_TERRAIN_VEGETATION.md` | Draft research entries and source/applicability notes for six Family 01 ground/terrain/near-ground/vegetation concepts (`CON-GROUND-ELECTRICAL-PROPERTIES`, `CON-TERRAIN`, `CON-TERRAIN-ROUGHNESS`, `CON-NEAR-GROUND-PROPAGATION`, `CON-VEGETATION`, `CON-VEGETATION-ATTENUATION`); pending status preserved; accepted by Product Owner 2026-12-23. Not authoritative over the Catalog. | Existing — **Task execution output (ACCEPTED)** |
 | **PD-F01-006 WP-04 Output** | `docs/drafts/PD-F01-006_FAMILY01_WP04_BUILT_ENVIRONMENT_SHIELDING.md` | Draft research entries and source/applicability notes for five Family 01 built-environment/shielding/obstacle concepts (`CON-BUILT-ENVIRONMENT`, `CON-BUILDING-ENTRY-LOSS`, `CON-CLUTTER-LOSS`, `CON-SITE-SHIELDING`, `CON-OBSTACLE-GAIN`); accepted by Product Owner 2026-12-23. Not authoritative over the Catalog. | Existing — **Task execution output (ACCEPTED)** |
 | **PD-F01-007 WP-05 Output** | `docs/drafts/PD-F01-007_FAMILY01_WP05_SEA_SURFACE_COUPLING.md` | Draft research entries and source/applicability notes for four Family 01 sea-surface/coupling/beam concepts (`CON-SEA-SURFACE`, `CON-SEA-SURFACE-BISTATIC-SCATTERING`, `CON-BEAM-SPREADING`, `CON-ANTENNA-MEDIUM-COUPLING`); accepted by Product Owner 2026-12-23. Not authoritative over the Catalog. | Existing — **Task execution output (ACCEPTED)** |
-| **PD-F01-008 Integration Output** | `docs/drafts/PD-F01-008_FAMILY01_INTEGRATION_MATRIX_AND_QA.md` | Consolidated Family 01 evidence/applicability/reference matrix for all 30 concepts, consolidated gap register G-01–G-13, cross-WP consistency findings and integration QA for backlog task `PD-F01-008`; awaiting Product Owner review. Not authoritative over the Catalog. | Existing — **Task execution output (REVIEW)** |
+| **PD-F01-008 Integration Output** | `docs/drafts/PD-F01-008_FAMILY01_INTEGRATION_MATRIX_AND_QA.md` | Consolidated Family 01 evidence/applicability/reference matrix for all 30 concepts, consolidated gap register G-01–G-13, cross-WP consistency findings and integration QA for backlog task `PD-F01-008`; accepted by Product Owner 2026-12-23. Not authoritative over the Catalog. | Existing — **Task execution output (ACCEPTED)** |
+| **PD-F01-009 Execution Report** | `docs/drafts/PD-F01-009_FAMILY01_DRAFT_EXECUTION_REPORT.md` | Execution report and traceability/QA for complete Family 01 draft v0.1 (`docs/catalog/01-fundamentals-terrestrial-and-built-environment.md`): 30 concept IDs, sources, template completeness, limitations and remaining review tasks for backlog task `PD-F01-009`; awaiting Product Owner review. Not authoritative over the Catalog. | Existing — **Task execution output (REVIEW)** |
 | **Research source pack note** | `docs/drafts/README.md` | Note describing the two required research source reports for Phase 2.3. | Existing — **Historical research** |
 
 ## Source of truth by topic
@@ -88,7 +96,7 @@ provider, legal or user evidence).
 | Product-level open decisions, assumptions and research questions | `docs/PRODUCT_BRIEF.md` §15 | Existing (Draft for Product Owner Approval) |
 | Propagation taxonomy: six dimensions, classification rules, `CON-*` identifiers, linked entity definitions, `CAP-*` capability IDs, relationships, path architecture model, observation provenance, capability assessment methodology, independent status vocabularies, cross-family concept index, scientific uncertainties, source/version register, governance | `docs/PROPAGATION_CATALOG.md` | Existing (Canonical catalog baseline v1.0) |
 | Project work planning and tracking: epics, task IDs, statuses, priorities, dependencies, deliverables, acceptance criteria, execution governance | `docs/PROJECT_BACKLOG.md` | Existing (project work-management source of truth) |
-| Detailed per-concept scientific research, applicability, evidence, capability assessment cells and educational notes for each propagation family | Planned `docs/catalog/` family documents (see below) | Planned — not yet created |
+| Detailed per-concept scientific research, applicability, evidence, capability assessment cells and educational notes for each propagation family | Family 01 draft: `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` (draft for review); remaining planned `docs/catalog/` family documents (Families 02–07, see below) | Existing (Family 01 draft for review); Families 02–07 planned — not yet created |
 | Detailed capability behavior, user flows, views, states, error/degraded behavior, accessibility, export/report behavior, acceptance criteria | `docs/FUNCTIONAL_SPECIFICATION.md` | Planned — not yet created |
 | Provider categories, contract expectations, lifecycle, capability declaration, provenance, licensing/attribution, caching/offline policy, health/error semantics, evaluation, extension model | `docs/PROVIDER_INTEGRATION.md` | Planned — not yet created |
 | Scientific evidence vocabulary, validation scope, method/data quality rules, uncertainty/confidence semantics, comparison criteria, review and citation policy, detailed validation procedures, validation metric definitions and claim-approval governance | `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` | Planned — not yet created |
@@ -108,18 +116,20 @@ None of the documents in this section has been created. Do not create empty
 placeholder files for them; each should be written when its phase and evidence
 are ready.
 
-### Planned catalog family documents
+### Remaining planned catalog family documents (Families 02–07)
 
-These family-specific documents are planned under `docs/catalog/`. They will
-own detailed concept entries (definitions, applicability, observations,
-models, capability assessments, evidence and education) within the taxonomy,
-IDs and rules defined by `docs/PROPAGATION_CATALOG.md`. They must not duplicate
-or contradict the main catalog; detailed validation governance remains the
-future authority of planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
+The Family 01 draft now exists for review at
+`docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` (see
+"Existing documents"). The remaining family-specific documents listed below
+are planned under `docs/catalog/` and are not yet created. They will own
+detailed concept entries (definitions, applicability, observations, models,
+capability assessments, evidence and education) within the taxonomy, IDs and
+rules defined by `docs/PROPAGATION_CATALOG.md`. They must not duplicate or
+contradict the main catalog; detailed validation governance remains the future
+authority of planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
 
 | Planned document | Intended scope | Status |
 | --- | --- | --- |
-| `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` | Free-space/LOS/Fresnel/radio-horizon geometry; ground wave/surface wave; Earth–ionosphere waveguide/wave-hop; diffraction/reflection/scattering basics; ground electrical properties, terrain/topography/roughness/near-ground; vegetation; built/indoor/clutter; sea surface/bistatic scattering; site shielding/obstacle gain/beam/coupling terms. | Planned — not yet created |
 | `docs/catalog/02-troposphere-and-atmosphere.md` | Atmospheric refractivity/refraction; sub/super-refraction; tropospheric radio-ducts/ducting/layer reflection; trans-horizon/troposcatter; atmosphere/water vapour/hydrometeors/rain/cloud/fog/solid precipitation research; hydrometeor/precipitation/rain scattering vs rain attenuation; gas/cloud/fog/rain attenuation; tropospheric scintillation; weather-state drivers. | Planned — not yet created |
 | `docs/catalog/03-ionosphere.md` | Ionosphere/regions/topside/plasmasphere; solar/geomagnetic drivers/activity; ionospheric refraction/absorption; skywave single/multi-hop, high-angle/NVIS, chordal, ionospheric ducting; short/long/round-the-world path, greyline, skip zone; Es, TEP, aurora scatter/absorption, SID, PCA, storms, TID, ESF/EPB, FAI, ionospheric scatter/backscatter/scintillation; equatorial HF scattering; magneto-ionic/Faraday/group delay/Doppler; horizontal gradients; LDE. | Planned — not yet created |
 | `docs/catalog/04-transient-and-object-assisted.md` | Meteor scatter/trail/flux/forward-backscatter; meteor-burst application context (not propagation architecture); aircraft passive object-assisted paths and RCS/tracking caveats; rain/precipitation scatter cross-links; explicit terrain/building exclusion from passive-object architecture; scatter geometry. | Planned — not yet created |
@@ -203,10 +213,10 @@ Subordinate to `docs/PROJECT_BACKLOG.md` (the project work-management source of 
 - **Catalog authority and delegation.** `docs/PROPAGATION_CATALOG.md` owns the
   taxonomy, identifiers, linked entity definitions (including `MET` metric
   definitions/boundaries), capability methodology, status vocabularies,
-  cross-family index and source/version register. Planned family documents own
-  detailed per-family concept entries once created; detailed validation
-  governance, including validation metric definitions, belongs to planned
-  `SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
+  cross-family index and source/version register. Family documents own detailed
+  per-family concept entries once created and accepted; the Family 01 draft is
+  in review. Detailed validation governance, including validation metric
+  definitions, belongs to planned `SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
 - **Distinguish existing from planned.** Never present a planned document or
   its content as available. Never create empty placeholder documents.
 - **Update this index** whenever a document is created, moved or changes
