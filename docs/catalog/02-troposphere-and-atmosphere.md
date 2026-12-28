@@ -1,12 +1,12 @@
 # Propagation Desk — Family 02: Troposphere and Atmosphere
 
-> **Status:** Draft for review (v0.1) — initial Family 02 draft under `PD-F02-001`; not independently reviewed and not accepted.  
+> **Status:** Editorial revision (v0.2) of the accepted Family 02 v0.1 — applies the authorized editorial cleanup (R-01/IN-02/IN-03) to v0.1, which the Product Owner accepted on 2026-12-28 with R-01 recorded as non-blocking; v0.2 submitted for Product Owner acceptance. Open limitations F02-G-01–F02-G-14 remain; no scientific validation or capability assessment is claimed.  
 > **Document scope:** Detailed Family 02 concept entries, applicability, source references/limitations, capability/evidence cells, education notes and open questions for the 24 canonical Family 02 concepts in Catalog §10.2.  
-> **Authority relationship:** [`docs/README.md`](../README.md) is the documentation index; [`docs/PROPAGATION_CATALOG.md`](../PROPAGATION_CATALOG.md) (Catalog v1.0) remains authoritative for taxonomy, dimensions, stable `CON-*` IDs, roles, source keys/roles, relationships, status vocabularies and governance; [`docs/PRODUCT_BRIEF.md`](../PRODUCT_BRIEF.md) owns product scope and principles. This draft owns detailed Family 02 exposition only within Catalog scope and must not redefine the Catalog.  
-> **Date:** 2026-12-28  
+> **Authority relationship:** [`docs/README.md`](../README.md) is the documentation index; [`docs/PROPAGATION_CATALOG.md`](../PROPAGATION_CATALOG.md) (Catalog v1.0) remains authoritative for taxonomy, dimensions, stable `CON-*` IDs, roles, source keys/roles, relationships, status vocabularies and governance; [`docs/PRODUCT_BRIEF.md`](../PRODUCT_BRIEF.md) owns product scope and principles. This document owns detailed Family 02 exposition only within Catalog scope and must not redefine the Catalog.  
+> **Date:** 2026-12-28 (v0.2)  
 > **Source task:** `PD-F02-001` — Family 02 document development; execution output and QA record `docs/drafts/PD-F02-001_FAMILY02_DRAFT_EXECUTION_REPORT.md`. Uses the approved Family 01 skeleton/template conventions (`PD-F01-002`, `PD-F01-012`) without copying Family 01 scientific content.  
-> **Basis:** Catalog v1.0 (§2.3, §4, §5, §6.2, §8, §10.1–§10.4, §11, §12, §13.2–§13.4); `PD-F01-002` template/QA conventions; Family 01 handoff `PD-F01-012`; Product Brief §4.3/§4.4.  
-> **Verification and review limitations:** `PD-F02-001` is an authoring task based on Catalog v1.0 and its registered source metadata; primary texts for the 20 Family 02 source keys were not independently retrieved/verified in this task. Source scope/limitations are carried from Catalog §12 and Phase 2.3.5–2.3.8 limitations. All 24×8 capability cells remain `EVIDENCE-NOT-ASSESSED`. Amateur/regional band-plan applicability is not verified. No scientific validation, prediction suitability for amateur use, provider integration or implementation status is claimed. Open gaps and questions remain visible in §8; independent review `PD-F02-002` and Product Owner acceptance remain pending.
+> **Basis:** Catalog v1.0 (§2.3, §4, §5, §6.2, §8, §10.1–§10.4, §11, §12, §13.2–§13.4); `PD-F01-002` template/QA conventions; Family 01 handoff `PD-F01-012`; Product Brief §4.3/§4.4; independent review `PD-F02-002` (APPROVED WITH MINOR FINDINGS); Product Owner acceptance of v0.1 and authorized editorial cleanup.  
+> **Verification and review limitations:** `PD-F02-001` is an authoring task based on Catalog v1.0 and its registered source metadata; primary texts for the 20 Family 02 source keys were not independently retrieved/verified. Source scope/limitations are carried from Catalog §12 and Phase 2.3.5–2.3.8 limitations. All 24×8 capability cells remain `EVIDENCE-NOT-ASSESSED`. Amateur/regional band-plan applicability is not verified. No scientific validation, prediction suitability for amateur use, provider integration or implementation status is claimed. Open gaps and questions remain visible in §8; independent review `PD-F02-002` completed with verdict APPROVED WITH MINOR FINDINGS; v0.2 applies only the authorized editorial cleanup and is pending Product Owner acceptance.
 
 ## 1. Front matter, scope and reading conventions
 
@@ -93,7 +93,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established** (definition/terminology scope only; no prediction accuracy or validation claim).
 - **Education notes:** *Plain language:* the air around us near the ground, where weather and bending of radio paths happen. *Accessible science:* neutral air has density, temperature, pressure and water vapour that vary in space/time, changing radio refractive index. *Technical layer:* distinguish neutral atmosphere from ionosphere and free-space baseline. *Misconception:* “atmosphere effects are the same at all frequencies and paths”; effects are concept- and frequency/path-specific. *Accessibility:* use a text table separating medium, weather drivers and effects; do not rely on color.
 - **Open questions:** (1) Which Family 02 concept entries depend on which atmospheric profile variables? (2) Coordinate Family 03 boundary (ionosphere) and Family 05 Earth-space scope. (3) Establish source-text verification for P.310-11 C1 under future authorized source verification.
-- **Review metadata:** Drafted by OpenCode 2026-12-28 for `PD-F02-001` (v0.1); status draft for review; no independent review (`PD-F02-002` not started); no Product Owner acceptance; source verification limited to Catalog register metadata; residual source/annex verification open.
+- **Review metadata:** Drafted by OpenCode 2026-12-28 for `PD-F02-001` (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; source verification limited to Catalog register metadata; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed; no implementation, provider integration or runtime status inferred.
 
 <a id="con-radio-refractivity"></a>
@@ -120,7 +120,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established**; climatological/statistical map limitations; no link-level validation or local real-time accuracy claim.
 - **Education notes:** *Plain language:* a number describing how much air bends/changes radio waves. *Accessible science:* temperature, pressure and water vapour change the refractive index; modified refractivity helps describe vertical layering. *Technical layer:* separate formula/terminology (`direct`) from climatological maps/profiles (`model`). *Misconception:* “one global profile represents every location/time.” *Accessibility:* describe with a simple vertical-profile diagram in alternative text/table.
 - **Open questions:** (1) Which vertical profile inputs define ducting gradients for Family 02 examples? (2) Document map resolution/limitations only if verified in authorized full-text pass. (3) Coordinate with Family 03 for ionospheric refractivity distinction.
-- **Review metadata:** Drafted OpenCode 2026-12-28 under `PD-F02-001`; draft for review; no independent review/acceptance; metadata-only source verification.
+- **Review metadata:** Drafted OpenCode 2026-12-28 under `PD-F02-001` (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-atmospheric-refraction"></a>
@@ -147,7 +147,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established**; large-scale refraction model scope; not turbulence/duct prediction; no accuracy/validation claim.
 - **Education notes:** *Plain language:* air bends radio rays a little, changing apparent horizon and path. *Accessible science:* gradients in refractive index curve ray paths; stronger structure can lead to super-/sub-refraction and ducts. *Technical layer:* mechanism vs regimes (`CON-SUB-REFRACTION`, `CON-SUPER-REFRACTION`) vs duct structures. *Misconception:* “refraction is the same as reflection from a layer.” *Accessibility:* describe bending with a labeled text diagram/alt-text.
 - **Open questions:** (1) Link Family 01 geometric effective-Earth-radius concepts without redefining them; (2) document model inputs/elevation limits only after full-text verification; (3) separate turbulence/scintillation from mean refraction.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-sub-refraction"></a>
@@ -174,7 +174,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established** (terminological regime definition; no forecast/validation claim).
 - **Education notes:** *Plain language:* air bends radio paths less than usual, so paths may reach a bit differently. *Accessible science:* vertical refractivity gradient determines ray curvature; sub-refraction is one regime. *Technical layer:* distinguish phenomenon/regime from mechanism (`CON-ATMOSPHERIC-REFRACTION`) and from super-refraction. *Misconception:* “sub-refraction is a duct.” *Accessibility:* use a comparison table standard/sub/super/duct.
 - **Open questions:** (1) Identify direct observation/criteria sources for operational detection; (2) quantify occurrence/climatology only with verified sources; (3) coordinate with Family 01 radio-horizon/effective-radius entries.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-super-refraction"></a>
@@ -201,7 +201,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established**; terminology/regime only; no forecast or link prediction claim.
 - **Education notes:** *Plain language:* air bends radio paths more than usual, sometimes extending range. *Accessible science:* stronger negative refractivity gradient increases downward curvature; a duct additionally traps energy. *Technical layer:* super-refraction vs `CON-TROPOSPHERIC-RADIO-DUCT`/`CON-TROPOSPHERIC-DUCTED`. *Misconception:* “all super-refraction is ducting.” *Accessibility:* comparison table/text diagram.
 - **Open questions:** (1) Define evidence-based distinction criteria between super-refraction and ducting from verified sources; (2) regional occurrence data; (3) coordinate with Family 01 horizon/radius concepts.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-water-vapour"></a>
@@ -228,7 +228,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established**; statistical/climatological map scope; no local real-time accuracy claim.
 - **Education notes:** *Plain language:* invisible water vapour in air affects how radio waves travel and are absorbed. *Accessible science:* water vapour contributes to refractive index and gaseous absorption; atmospheric columns vary by region/season. *Technical layer:* distinct from `CON-RAIN` (liquid precipitation) and `CON-CLOUD-FOG` (liquid droplets). *Misconception:* “humidity matters only for weather forecasts.” *Accessibility:* simple table of medium vs process vs effect.
 - **Open questions:** (1) Determine which gas-attenuation computation inputs come from P.835-7 vs P.836-6; (2) document spatial/temporal resolution limits after full-text verification; (3) coordinate Family 05 Earth-space attenuation scope.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-weather-state"></a>
@@ -255,7 +255,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established**; meteorological variable definitions only; not a propagation prediction/validation claim.
 - **Education notes:** *Plain language:* the weather variables that describe the air around a radio path. *Accessible science:* temperature/pressure/humidity/wind/precipitation influence refraction, absorption, scattering and attenuation. *Technical layer:* distinguish observation/classification (WMO) from propagation models. *Misconception:* “weather state is a propagation model.” *Accessibility:* table mapping weather variable → related Family 02 concept.
 - **Open questions:** (1) Which variables are mandatory inputs for each Family 02 model? (2) Identify forecast vs climatology use boundaries; (3) coordinate regional/seasonal applicability and data sources outside registered sources.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 ### 3.2 Ducts, layers, trans-horizon propagation and troposcatter
@@ -284,7 +284,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established; prediction-limited**; local profile/forecast limits; BABIN-1997 scope is evaporation duct not universal ducts.
 - **Education notes:** *Plain language:* a layer of air that can trap radio waves and carry them farther than usual. *Accessible science:* sharp vertical refractivity gradients can form surface- or elevated-duct structures; evaporation ducts are a marine subtype. *Technical layer:* distinguish duct medium/structure from ducted propagation mode; not every super-refraction is a duct. *Misconception:* “ducts guarantee reliable long-range communication everywhere.” *Accessibility:* labeled cross-section diagram with text explanation.
 - **Open questions:** (1) Determine frequency/threshold conditions for confinement only from verified primary sources; (2) local profile data requirements and mesoscale prediction limits; (3) coordinate duct/refraction definitions with Family 01 horizon/radius concepts; (4) map evaporation-duct model scope/inputs.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-tropospheric-ducted"></a>
@@ -311,7 +311,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established; forecast-limited**; mode terminology/definition; no operational prediction accuracy claim.
 - **Education notes:** *Plain language:* radio waves can become trapped in an atmospheric layer and travel beyond the normal horizon. *Accessible science:* a duct acts like a natural waveguide for sufficiently high frequencies under certain profiles. *Technical layer:* distinguish duct medium (`CON-TROPOSPHERIC-RADIO-DUCT`) from guided mode and from trans-horizon diffraction/scatter. *Misconception:* “ducting is a type of tropospheric scatter.” *Accessibility:* text/table comparing ducted vs trans-horizon.
 - **Open questions:** (1) Identify verified frequency/geometry conditions for ducted mode; (2) how to characterize ducted paths without inventing a model; (3) coordinate with Family 06 effects. (4) no observation/validation evidence registered.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-tropospheric-layer-reflection"></a>
@@ -336,9 +336,9 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Capability assessment cells:** all 8 `CAP-*` **`EVIDENCE-NOT-ASSESSED`**.
 - **Source references and role labels:** `direct: ITU-P.310-11 (C26); context: ITU-P.617-6`. Match Catalog; metadata-only.
 - **Knowledge status and limitations:** **Established; scope-limited**; definition-level support only.
-- **Education notes:** *Plain language:* a weak reflection from a layer of air can return some radio energy beyond the horizon. *Accessible science:* sharp atmospheric layers can partially reflect waves; separate from scattering and ducting. *Technical layer:* `realizes_by` reflection; specializes trans-horizon mode; distinct from `CON-TROPOSCATTER` (scattering) and `CON-TROPOSPHERIC-DUCTED`. *Misconception:* “layer reflection is the same as ducting.” *Accessibility:* labeled path diagram/text.
+- **Education notes:** *Plain language:* a weak reflection from a layer of air can return some radio energy beyond the horizon. *Accessible science:* sharp atmospheric layers can partially reflect waves; separate from scattering and ducting. *Technical layer:* `realized_by` reflection; specializes trans-horizon mode; distinct from `CON-TROPOSCATTER` (scattering) and `CON-TROPOSPHERIC-DUCTED`. *Misconception:* “layer reflection is the same as ducting.” *Accessibility:* labeled path diagram/text.
 - **Open questions:** (1) Verify layer formation/visibility conditions from primary sources; (2) relation to P.617-6 model scope; (3) distinguish from anomalous propagation terms.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-trans-horizon-propagation"></a>
@@ -353,7 +353,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
   1. **Physical frequency applicability:** not established as a single frequency boundary.
   2. **Typical operating frequency ranges:** not established in verified sources.
   3. **Amateur allocations and regional/national band plans:** not verified.
-  4. **Model validity/applicability ranges and limitations:** P.310-11 C26 direct; P.617-6 model for fixed trans-horizon radio-relay with climate/geometry assumptions; not direct amateur link forecast; no full-text verification.
+  4. **Model validity/applicability ranges and limitations:** P.310-11 C26 direct; P.617-6 model for fixed trans-horizon radio-relay design with climate/geometry assumptions; intended for fixed trans-horizon design, not direct amateur link forecast; no full-text verification.
 - **Geographic, geomagnetic, temporal and environmental conditions:** climate/path geometry and atmospheric conditions matter; P.617-6 climate assumptions; geomagnetic not intrinsic.
 - **Media and environmental drivers:** `CON-ATMOSPHERE`, `CON-WEATHER-STATE`, `CON-RADIO-REFRACTIVITY`; mechanisms `CON-DIFFRACTION`, `CON-SCATTERING`, `CON-REFLECTION`.
 - **Observables and signatures:** no `SIG-*` assigned.
@@ -365,7 +365,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established**; umbrella mode; excludes ducting; service model assumptions; no validation claim.
 - **Education notes:** *Plain language:* radio paths reaching beyond the normal horizon without relying on ducts. *Accessible science:* diffraction, scattering and layer reflection can redistribute energy beyond the horizon. *Technical layer:* umbrella excludes ducting; children are troposcatter and layer reflection. *Misconception:* “trans-horizon means any long-distance HF propagation.” *Accessibility:* hierarchy table/text.
 - **Open questions:** (1) Separate mechanisms/boundaries in Family 02 documentation; (2) possible mixed modes; (3) source-clause verification of P.310-11 C26/P.617-6 scope.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-troposcatter"></a>
@@ -392,7 +392,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established; service-model limits**; parameterization/prediction limits; no validation claim.
 - **Education notes:** *Plain language:* radio waves weakly scatter off turbulent air to reach beyond the horizon. *Accessible science:* refractive-index inhomogeneities scatter a small fraction forward; requires suitable geometry/antennas. *Technical layer:* troposcatter is mode/application realized by general scattering; not layer reflection or ducting. *Misconception:* “troposcatter is just diffraction.” *Accessibility:* path geometry text/diagram.
 - **Open questions:** (1) Need direct definition/physics source for atmospheric turbulence; (2) P.617-6 scope/assumptions versus amateur systems; (3) identify observation/validation evidence if claimed later.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 ### 3.3 Turbulence, hydrometeors and precipitation media
@@ -421,7 +421,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Research-pending; `research_pending` (parameterization-limited; direct source required)**; not a capability verdict; context sources cannot be relabeled direct without governance.
 - **Education notes:** *Plain language:* turbulent air has small eddies that disturb radio waves. *Accessible science:* refractive-index variations at small scales scatter/scintillate signals; still a research gap for direct definitional support in this Catalog. *Technical layer:* distinguish medium/driver from effects `CON-TROPOSCATTER`/`CON-TROPOSPHERIC-SCINTILLATION`. *Misconception:* “context model references prove the full turbulence definition.” *Accessibility:* simple eddy diagram in alt text/text.
 - **Open questions:** (1) Identify and register a direct definition/physics source via Catalog governance; (2) define applicable scales/inputs only from verified sources; (3) coordinate with Family 05 Earth-space scintillation and Family 06 effects. (4) Do not relabel context as direct.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only; research-pending status preserved.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only; research-pending status preserved.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-hydrometeors"></a>
@@ -448,7 +448,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established** (terminology/medium category); solid/mixed-phase gap carried by `CON-SOLID-PRECIPITATION`.
 - **Education notes:** *Plain language:* water and ice particles in the air. *Accessible science:* rain, cloud droplets, fog droplets, snow and hail interact with radio waves differently depending on state/size/frequency. *Technical layer:* hydrometeors are medium; scattering/absorption/attenuation are mechanisms/effects. *Misconception:* “all hydrometeors act like rain attenuation.” *Accessibility:* table hydrometeor type → related concepts and limitations.
 - **Open questions:** (1) Distinguish particle populations and solid-phase parameterization gaps; (2) link observations/models only after verification; (3) coordinate with Family 02 effects entries and Family 06.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-rain"></a>
@@ -475,7 +475,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established; climatology-limited**; drop-size distribution gap; local variability limits.
 - **Education notes:** *Plain language:* rain rate and rain height are key ingredients for estimating rain effects on radio links. *Accessible science:* climatological rain statistics summarize how often/strongly it rains; actual storms vary locally. *Technical layer:* `CON-RAIN` medium/inputs vs `CON-RAIN-SCATTER`/`CON-RAIN-ATTENUATION` effects. *Misconception:* “climatological rain maps give exact local storm conditions.” *Accessibility:* text explanation + table of inputs; no color-only distinction.
 - **Open questions:** (1) Drop-size distribution source gap; (2) local/extreme statistics representation; (3) integration time conversions/limits; (4) coordinate model inputs with `CON-RAIN-ATTENUATION` and `CON-RAIN-SCATTER`.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-cloud-fog"></a>
@@ -490,7 +490,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
   1. **Physical frequency applicability:** no physical boundary established; cloud/fog effects frequency-dependent in models.
   2. **Typical operating frequency ranges:** not established.
   3. **Amateur allocations and regional/national band plans:** not verified.
-  4. **Model validity/applicability ranges and limitations:** P.840-9 direct for cloud/fog propagation medium and model; model applicability 1–200 GHz (per row), requires cloud liquid water content, statistical/climatological; WMO-CLOUD-ATLAS context only (not propagation model). Model range not physical boundary.
+  4. **Model validity/applicability ranges and limitations:** P.840-9 direct for cloud/fog propagation medium and model; model applicability 1–200 GHz (P.840-9 / `CON-CLOUD-FOG-ATTENUATION` model scope in Catalog §12), requires cloud liquid water content, statistical/climatological; WMO-CLOUD-ATLAS context only (not propagation model). Model range not physical boundary.
 - **Geographic, geomagnetic, temporal and environmental conditions:** regional/seasonal/weather/altitude-dependent cloud/fog occurrence and liquid water; climatology-limited; geomagnetic not intrinsic.
 - **Media and environmental drivers:** `CON-HYDROMETEORS`, `CON-WEATHER-STATE`, `CON-ATMOSPHERE`; `CON-WATER-VAPOUR` related but distinct.
 - **Observables and signatures:** no `SIG-*` assigned; cloud/fog meteorological observations context only.
@@ -502,7 +502,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established**; requires cloud liquid water; statistical/climatological model limits; no validation claim.
 - **Education notes:** *Plain language:* tiny water droplets in cloud/fog can absorb and scatter radio waves. *Accessible science:* cloud/fog attenuation depends on liquid water content and frequency; meteorological classification is separate from propagation modeling. *Technical layer:* `CON-CLOUD-FOG` medium vs `CON-CLOUD-FOG-ATTENUATION` effect. *Misconception:* “cloud and fog are radio-identical to rain.” *Accessibility:* text/table comparing cloud/fog/rain.
 - **Open questions:** (1) Liquid water content inputs and climatology limits; (2) frequency/model scope from verified full text; (3) coordinate with Family 05 Earth-space impairments. (4) Observation/validation evidence absent.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-solid-precipitation"></a>
@@ -529,7 +529,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Provisional; `research_pending` (solid/mixed-phase parameterization gap)**; not a capability verdict; no direct source yet.
 - **Education notes:** *Plain language:* snow, hail and mixed precipitation can affect radio signals, but standard rain models do not cover them uniformly. *Accessible science:* particle phase/shape/size change scattering/absorption and depolarization; research gap remains. *Technical layer:* distinguish from `CON-RAIN`; do not treat rain attenuation model as validated for solid/mixed precipitation. *Misconception:* “rain attenuation formulas apply equally to snow and hail.” *Accessibility:* table rain vs solid/mixed phase and evidence status.
 - **Open questions:** (1) Identify/register direct solid/mixed-phase parameterization source via Catalog governance; (2) frequency/region/phase dependence; (3) observation/validation needs; (4) coordinate with Family 05 Earth-space and Family 06 effects. (5) Preserve provisional status pending evidence.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only; provisional/research_pending status preserved.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only; provisional/research_pending status preserved.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 ### 3.4 Scattering, attenuation effects and tropospheric scintillation
@@ -558,7 +558,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established; scope-limited**; mechanism definition; no universal hydrometeor scatter model/validation claim.
 - **Education notes:** *Plain language:* raindrops and other particles scatter some radio energy in different directions. *Accessible science:* scattering redistributes energy; absorption converts energy to heat; combined rain loss includes both. *Technical layer:* distinguish mechanism from `CON-PRECIPITATION-SCATTER`/`CON-RAIN-SCATTER` modes and from `CON-RAIN-ATTENUATION` effect. *Misconception:* “scattering and attenuation are synonyms.” *Accessibility:* text/diagram showing incident/scattered/absorbed energy.
 - **Open questions:** (1) Particle-size/frequency dependencies only with verified sources; (2) solid-phase scattering gap; (3) coordinate with Family 06 effects/metrics and Family 04 rain scatter architecture.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-precipitation-scatter"></a>
@@ -585,7 +585,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established; scope-limited**; umbrella concept; rain-specific child `CON-RAIN-SCATTER`; no amateur prediction validation.
 - **Education notes:** *Plain language:* precipitation can scatter radio signals so they reach places off the direct path. *Accessible science:* hydrometeors scatter energy; it is not the same as signal loss along the path. *Technical layer:* umbrella `CON-PRECIPITATION-SCATTER` vs specialized `CON-RAIN-SCATTER`; contrasts with `CON-RAIN-ATTENUATION`; realized by scattering mechanism. *Misconception:* “rain scatter and rain fade are the same.” *Accessibility:* path diagram with text description.
 - **Open questions:** (1) Separate precipitation scatter from attenuation in education/applicability; (2) P.452-18/P.620-7 scope limits vs amateur usage; (3) coordinate with Family 04 passive/volume-scatter path architecture; (4) observation evidence absent.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-rain-scatter"></a>
@@ -612,7 +612,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established phenomenon; amateur prediction limited**; volume scatter, not attenuation; service/coordination model limits; solid-phase gap remains.
 - **Education notes:** *Plain language:* heavy rain can scatter radio waves so they arrive from a different direction/path. *Accessible science:* raindrops scatter energy in forward/side/back directions; same storm may also attenuate direct path. *Technical layer:* `CON-RAIN-SCATTER` specializes precipitation scatter, realized by hydrometeor scattering, occurs in rain, contrasts with attenuation. *Misconception:* “rain scatter is a reliable replacement for direct path” / “rain scatter equals rain fade.” *Accessibility:* text/diagram of scatter geometry.
 - **Open questions:** (1) Amateur-use prediction/validation evidence not identified in Catalog; (2) relation to Family 04 volume-scatter architecture; (3) solid-phase contribution; (4) coordinate with effects/metrics Family 06.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-atmospheric-gas-attenuation"></a>
@@ -639,7 +639,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established; scope-limited**; model range/profile requirements/uncertainty; not all frequency/path predictions validated.
 - **Education notes:** *Plain language:* air gases absorb and emit a little radio energy, especially at some microwave frequencies. *Accessible science:* oxygen and water vapour absorb/emit; attenuation depends on frequency, pressure, temperature, humidity and path. *Technical layer:* gas attenuation/effects vs cloud/fog/rain attenuation vs ionospheric absorption. *Misconception:* “air absorption is negligible at every frequency” or “P.676 range is a physical cutoff.” *Accessibility:* table of effect vs medium; text description of spectrum dependence.
 - **Open questions:** (1) Verify details/equations/annex scope in authorized full-text pass; (2) input data source boundaries (P.835-7/P.836-6); (3) coordinate Family 05 Earth-space and Family 06 noise/effects; (4) amateur band-specific applicability unverified.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-cloud-fog-attenuation"></a>
@@ -666,7 +666,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established; climatology-limited**; cloud liquid water input required; model scope not physical boundary; no validation claim.
 - **Education notes:** *Plain language:* cloud and fog droplets can weaken radio signals, especially at higher frequencies. *Accessible science:* absorption plus scattering removes energy; attenuation depends on droplet liquid water content/path length/frequency. *Technical layer:* `CON-CLOUD-FOG` medium vs `CON-CLOUD-FOG-ATTENUATION` effect; model range 1–200 GHz is not physical cutoff. *Misconception:* “the model range is where clouds physically affect radio.” *Accessibility:* text/table; no color-only information.
 - **Open questions:** (1) Cloud liquid water climatology/local data requirements; (2) P.840-9 model details from verified full text; (3) coordinate with `CON-CLOUD-FOG`, `CON-RAIN-ATTENUATION`, Family 05; (4) amateur applicability unverified.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-rain-attenuation"></a>
@@ -693,7 +693,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established; service/scope-limited**; combined effect; requires rain statistics/model inputs; solid/mixed precipitation gap; no validation claim.
 - **Education notes:** *Plain language:* rain weakens radio signals along a path by absorbing and scattering energy. *Accessible science:* rain attenuation combines absorption and scattering; amount depends on rain rate, path length, frequency and geometry. *Technical layer:* `CON-RAIN-ATTENUATION` effect uses absorption/scattering and contrasts with `CON-RAIN-SCATTER`; distinct from `CON-RAIN` medium. *Misconception:* “rain scatter and rain attenuation are the same thing.” *Accessibility:* diagram/text of direct path loss vs scattered path.
 - **Open questions:** (1) Amateur applicability/validation unverified; (2) worst-month/annual statistics scope; (3) solid-phase contribution; (4) coordinate with Family 05/06; (5) rain drop-size distribution gap.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 <a id="con-tropospheric-scintillation"></a>
@@ -720,7 +720,7 @@ Each entry follows the approved Family 01 per-concept template: Catalog identity
 - **Knowledge status and limitations:** **Established; prediction-limited**; neutral atmosphere vs ionospheric scintillation distinction; model scope/service limitations; turbulence parameterization gap.
 - **Education notes:** *Plain language:* turbulent air can make a signal rapidly flutter in strength and phase. *Accessible science:* refractive-index irregularities cause amplitude/phase scintillation; different from ionospheric scintillation. *Technical layer:* SHF/EHF low-elevation Earth-space context is model applicability context, not a physical boundary. *Misconception:* “all scintillation is caused by the ionosphere” / “frequency range is a hard cutoff.” *Accessibility:* text description + table comparing tropospheric vs ionospheric scintillation.
 - **Open questions:** (1) Quantify frequency/elevation dependence only from verified sources; (2) identify direct turbulence physics source (shared with `CON-ATMOSPHERIC-TURBULENCE`); (3) distinguish observation methods/provenance if later registered; (4) coordinate with Family 05 Earth-space and Family 06 fading/metrics; (5) amateur applicability unverified.
-- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28; draft for review; no independent review/acceptance; metadata-only.
+- **Review metadata:** Drafted under `PD-F02-001` 2026-12-28 (v0.1); independent review `PD-F02-002` verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 editorial cleanup applied (R-01/IN-02/IN-03), pending Product Owner acceptance; metadata-only source verification; residual source/annex verification open.
 - **Implementation/provider/runtime fields (separate):** not assessed.
 
 ## 4. Cross-concept relationships and boundaries
@@ -915,19 +915,20 @@ All 20 source keys are canonical Catalog §12 keys used by Family 02 rows; no ne
 
 | Version | Date | Status | Change | Basis |
 | --- | --- | --- | --- | --- |
-| 0.1 | 2026-12-28 | Draft for review | Initial complete Family 02 draft for all 24 canonical concepts, template fields, four-way applicability, 20 registered source keys, capability matrix (192 `EVIDENCE-NOT-ASSESSED`), gap register F02-G-01–F02-G-14 and education notes; no Catalog/taxonomy/source/status changes | `PD-F02-001`; `PD-F01-002` conventions; Catalog v1.0 |
+| 0.1 | 2026-12-28 | Draft for review; accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking | Initial complete Family 02 draft for all 24 canonical concepts, template fields, four-way applicability, 20 registered source keys, capability matrix (192 `EVIDENCE-NOT-ASSESSED`), gap register F02-G-01–F02-G-14 and education notes; no Catalog/taxonomy/source/status changes; independent review `PD-F02-002` verdict `APPROVED WITH MINOR FINDINGS` (minor R-01, no Critical/Major; IN-01–IN-05 informational) | `PD-F02-001`; `PD-F01-002` conventions; Catalog v1.0; `PD-F02-002`; Product Owner acceptance 2026-12-28 |
+| 0.2 | 2026-12-28 | Editorial revision — submitted for Product Owner acceptance | Applied authorized editorial cleanup: R-01 (`realizes_by`→`realized_by` in `CON-TROPOSPHERIC-LAYER-REFLECTION` education note); IN-02 alignment of P.617-6 limitation wording in `CON-TRANS-HORIZON-PROPAGATION`; IN-03 clarification of P.840-9 model-range reference in `CON-CLOUD-FOG`; updated front matter/review metadata/§11 status; no IDs, roles, definitions, knowledge statuses, source strings, capability cells or gap statuses changed; no Catalog/Product Brief changes; v0.2 not independently re-reviewed | `PD-F02-002` review R-01/IN-02/IN-03; Product Owner authorized editorial cleanup 2026-12-28 |
 
 ### 11.2 Review and approval record
 
 | Stage | Task | Status | Notes |
 | --- | --- | --- | --- |
-| Draft development | `PD-F02-001` | Execution completed 2026-12-28 — draft submitted in `REVIEW`; not accepted | Initial v0.1 draft and execution/QA report `docs/drafts/PD-F02-001_FAMILY02_DRAFT_EXECUTION_REPORT.md` |
-| Independent review | `PD-F02-002` | `BACKLOG` — not started | Reviewer must be independent; Product Owner commissions; report path to be authorized |
-| Product Owner acceptance | `PD-F02-001`/`PD-F02-002` path | Pending | Only Product Owner accepts; no acceptance recorded |
+| Draft development | `PD-F02-001` | `ACCEPTED` (Product Owner, 2026-12-28) | Initial v0.1 draft and execution/QA report `docs/drafts/PD-F02-001_FAMILY02_DRAFT_EXECUTION_REPORT.md`; accepted with R-01 recorded non-blocking |
+| Independent review | `PD-F02-002` | Completed 2026-12-28 — verdict `APPROVED WITH MINOR FINDINGS`; accepted by Product Owner 2026-12-28 | Report `docs/drafts/PD-F02-002_FAMILY02_INDEPENDENT_REVIEW_REPORT_OPENCODE.md`; minor R-01, IN-01–IN-05; no Critical/Major; reviewer not author |
+| Editorial cleanup | `PD-F02-001`/v0.2 | Submitted 2026-12-28 — pending Product Owner acceptance | Applies R-01/IN-02/IN-03 to accepted v0.1; editorial-only diff; no scientific validation/capability changes; no independent re-review performed |
 
-Open questions/limitations are recorded in §8 (F02-G-01–F02-G-14). Draft is not authoritative over the Catalog and is not accepted; changes require traceable version entries and preserve stable IDs/source governance.
+Open questions/limitations are recorded in §8 (F02-G-01–F02-G-14). Family 02 v0.1 was accepted by the Product Owner with R-01 recorded as non-blocking; v0.2 applies the authorized editorial cleanup and awaits explicit Product Owner acceptance. The document is not authoritative over the Catalog; changes require traceable version entries and preserve stable IDs/source governance.
 
-## Appendix A — Coverage and QA verification for this draft
+## Appendix A — Coverage and QA verification for this document
 
 | Check | Result |
 | --- | --- |
@@ -942,4 +943,4 @@ Open questions/limitations are recorded in §8 (F02-G-01–F02-G-14). Draft is n
 | Markdown structure/links | Tables/headings/local anchors verified; no broken local link |
 | Known limitations | Source texts not full-text verified; all gaps F02-G-01–F02-G-14 visible; no validation or amateur-suitability claim |
 
-*End of Family 02 draft (v0.1, `PD-F02-001`). Independent review `PD-F02-002` and Product Owner acceptance remain pending; all 192 capability cells remain EVIDENCE-NOT-ASSESSED; no Catalog changes.*
+*End of Family 02 document (v0.2 editorial revision of accepted v0.1, `PD-F02-001`). Independent review `PD-F02-002` completed with verdict APPROVED WITH MINOR FINDINGS; v0.1 accepted by Product Owner 2026-12-28 with R-01 recorded non-blocking; v0.2 applies the authorized editorial cleanup and awaits Product Owner acceptance; all 192 capability cells remain EVIDENCE-NOT-ASSESSED; no Catalog changes.*
