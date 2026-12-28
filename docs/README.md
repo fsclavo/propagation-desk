@@ -22,7 +22,10 @@ document v0.1 exists at
 2026-12-28 following independent review `PD-F02-002`, verdict `APPROVED WITH
 MINOR FINDINGS` with minor R-01 recorded non-blocking and not applied; open
 limitations F02-G-01–F02-G-14); and the remaining family documents
-(Families 03–07) are planned and not yet created.
+(Families 03–07) are planned and not yet created. The Scientific Evidence and
+Validation Framework draft v0.1 exists at
+`docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` (`PD-EVID-002` in `REVIEW`; not
+accepted; `PD-EVID-003` independent review pending).
 
 ## Document status labels
 
@@ -109,7 +112,9 @@ provider, legal or user evidence).
 | **PD-F01-012 Frozen Review Package** | `docs/drafts/PD-F01-012_REVIEW_PACKAGE.md` | Frozen package (2026-12-28) for the OpenCode-default independent review of the `PD-F01-012` acceptance/handoff deliverable in a separate session: manifest/SHA-256, integrity/traceability scope, verification limits, findings/verdict expectations and self-contained prompt. Review report path `docs/drafts/PD-F01-012_INDEPENDENT_REVIEW_REPORT_OPENCODE.md`; review executed 2026-12-28; not acceptance. | Existing — **Frozen review package (PD-F01-012 ACCEPTED)** |
 | **PD-F01-012 Independent Review Report (OpenCode)** | `docs/drafts/PD-F01-012_INDEPENDENT_REVIEW_REPORT_OPENCODE.md` | Independent OpenCode review of the `PD-F01-012` acceptance/handoff deliverable in a separate session (reviewer model Grok 4.7, not the author; author model DeepSeek V4.1 Flash 1214): verdict **`APPROVED WITH MINOR FINDINGS`**; hashes matched; R-01/R-02 resolved; 30 concepts/IDs/roles, 26 source keys and 240 capability states preserved; G-01–G-13 open; minor non-blocking IR-01/IR-02; no Critical/Major. Report is not itself Product Owner acceptance; `PD-F01-012` was accepted 2026-12-28 with IR-01/IR-02 recorded; not new scientific acceptance of Family 01. | Existing — **Independent review report (ACCEPTED as part of PD-F01-012 2026-12-28)** |
 | **PD-F02-001 Execution Report** | `docs/drafts/PD-F02-001_FAMILY02_DRAFT_EXECUTION_REPORT.md` | Execution and QA record for Family 02 draft v0.1 (`docs/catalog/02-troposphere-and-atmosphere.md`): task scope, 24/24 ID/name/role/status/source checks, 20 source keys, 192 `EVIDENCE-NOT-ASSESSED` capability cells, gap register F02-G-01–F02-G-14, SHA-256 record, limitations and next gates. Task accepted by Product Owner 2026-12-28 following independent review `PD-F02-002` (`APPROVED WITH MINOR FINDINGS`; R-01 minor recorded non-blocking, not applied). | Existing — **Task execution output (ACCEPTED 2026-12-28)** |
-| **PD-EVID-001 Discovery Outline** | `docs/drafts/PD-EVID-001_EVIDENCE_FRAMEWORK_DISCOVERY_OUTLINE.md` | Evidence framework discovery/outline/gap analysis (EVID-G-01–EVID-G-13) and drafting plan for planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md`; scope cross-check against Product Brief/README/Catalog; no framework document or final rules created. Outline approved and task accepted by Product Owner 2026-12-28; `PD-EVID-002` remains `BACKLOG` pending explicit authorization. | Existing — **Task execution output (ACCEPTED 2026-12-28)** |
+| **PD-EVID-001 Discovery Outline** | `docs/drafts/PD-EVID-001_EVIDENCE_FRAMEWORK_DISCOVERY_OUTLINE.md` | Evidence framework discovery/outline/gap analysis (EVID-G-01–EVID-G-13) and drafting plan for `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md`; scope cross-check against Product Brief/README/Catalog. Outline approved and task accepted by Product Owner 2026-12-28; `PD-EVID-002` executed draft and is in `REVIEW`. | Existing — **Task execution output (ACCEPTED 2026-12-28)** |
+| **Scientific Evidence Framework Draft** | `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` | Draft v0.1 under `PD-EVID-002` for evidence vocabulary, validation claim scope/evidence levels/statuses, verification scope, citation/review/claim-approval workflow, uncertainty/quality/comparison rules, validation metric definitions (distinct from Catalog `MET`), capability application and presentation requirements. Proposed vocabularies marked [Proposed]; not independently reviewed or accepted; `PD-EVID-002` in `REVIEW`; `PD-EVID-003` pending authorization. | Existing — **Draft for review (v0.1; not accepted)** |
+| **PD-EVID-002 Execution Report** | `docs/drafts/PD-EVID-002_EVIDENCE_FRAMEWORK_DRAFT_EXECUTION_REPORT.md` | Execution and QA record for `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` draft v0.1: scope/QA checks, SHA-256 record, limitations, proposed decisions/next gates (`PD-EVID-003` independent review not started). | Existing — **Task execution output (REVIEW)** |
 | **PD-F02-002 Family 02 Review Package** | `docs/drafts/PD-F02-002_FAMILY02_REVIEW_PACKAGE.md` | Frozen package (2026-12-28) for the independent review of Family 02 draft v0.1 in a separate OpenCode session: manifest/SHA-256, review scope/checklist, verification limits, findings/verdict expectations and self-contained prompt. Review executed 2026-12-28; report indexed below; not acceptance. | Existing — **Frozen review package (PD-F02-002 ACCEPTED)** |
 | **PD-F02-002 Independent Review Report (OpenCode)** | `docs/drafts/PD-F02-002_FAMILY02_INDEPENDENT_REVIEW_REPORT_OPENCODE.md` | Independent OpenCode review of Family 02 draft v0.1 in a separate session (reviewer model Grok 4.7, not the author; author model DeepSeek V4.1 Flash 1214): verdict **`APPROVED WITH MINOR FINDINGS`**; all manifest hashes matched; 24/24 concepts, 20 source keys, 192 `EVIDENCE-NOT-ASSESSED` capability cells and F02-G-01–F02-G-14 verified; minor non-blocking R-01 (`realizes_by` vs `realized_by` in one education note; not applied); no Critical/Major; IN-01–IN-05 informational. Report is not itself Product Owner acceptance; `PD-F02-002` and Family 02 v0.1 were accepted 2026-12-28 with R-01 recorded as non-blocking. | Existing — **Independent review report (ACCEPTED as part of PD-F02-002 2026-12-28)** |
 | **Research source pack note** | `docs/drafts/README.md` | Note describing the two required research source reports for Phase 2.3. | Existing — **Historical research** |
@@ -127,7 +132,7 @@ provider, legal or user evidence).
 | Detailed per-concept scientific research, applicability, evidence, capability assessment cells and educational notes for each propagation family | Family 01: `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` (final accepted v0.4); Family 02: `docs/catalog/02-troposphere-and-atmosphere.md` (accepted v0.1, R-01 minor recorded not applied); remaining planned `docs/catalog/` family documents (Families 03–07, see below) | Existing (Family 01 and Family 02 accepted); Families 03–07 planned — not yet created |
 | Detailed capability behavior, user flows, views, states, error/degraded behavior, accessibility, export/report behavior, acceptance criteria | `docs/FUNCTIONAL_SPECIFICATION.md` | Planned — not yet created |
 | Provider categories, contract expectations, lifecycle, capability declaration, provenance, licensing/attribution, caching/offline policy, health/error semantics, evaluation, extension model | `docs/PROVIDER_INTEGRATION.md` | Planned — not yet created |
-| Scientific evidence vocabulary, validation scope, method/data quality rules, uncertainty/confidence semantics, comparison criteria, review and citation policy, detailed validation procedures, validation metric definitions and claim-approval governance | `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` | Planned — not yet created |
+| Scientific evidence vocabulary, validation scope, method/data quality rules, uncertainty/confidence semantics, comparison criteria, review and citation policy, detailed validation procedures, evidence levels, validation metric definitions and claim-approval governance | `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` | Existing — Draft v0.1 for review (`PD-EVID-002` in `REVIEW`; not accepted; independent review `PD-EVID-003` pending) |
 | Technical and provider discovery findings, feasibility analysis and evidence supporting MVP/architecture decisions | `docs/TECHNICAL_DISCOVERY.md` | Planned — not yet created |
 | Software architecture once decided | `docs/ARCHITECTURE.md` and `docs/adr/` | Planned — not yet created |
 | Significant architecture and technology decisions | `docs/adr/` (ADRs) | Planned — not yet created |
@@ -155,8 +160,8 @@ The remaining family-specific documents listed below are planned under
 detailed concept entries (definitions, applicability, observations, models,
 capability assessments, evidence and education) within the taxonomy, IDs and
 rules defined by `docs/PROPAGATION_CATALOG.md`. They must not duplicate or
-contradict the main catalog; detailed validation governance remains the future
-authority of planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
+contradict the main catalog; detailed validation governance is owned by the
+`docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` draft (for review; not yet accepted).
 
 | Planned document | Intended scope | Status |
 | --- | --- | --- |
@@ -164,7 +169,7 @@ authority of planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
 | `docs/catalog/04-transient-and-object-assisted.md` | Meteor scatter/trail/flux/forward-backscatter; meteor-burst application context (not propagation architecture); aircraft passive object-assisted paths and RCS/tracking caveats; rain/precipitation scatter cross-links; explicit terrain/building exclusion from passive-object architecture; scatter geometry. | Planned — not yet created |
 | `docs/catalog/05-space-and-astronomical-paths.md` | Path architecture classes; direct Earth-space; satellite relay/active relay; airborne/HAPS; EME/astronomical-body; lunar-surface propagation and P.2170-0 method limits; Moon/lunar regolith/lunar reflection; orbital objects/geometry/moving/time-dependent properties; mixed/hybrid path composition. | Planned — not yet created |
 | `docs/catalog/06-effects-impairments-and-metrics.md` | `EFF` concepts (basic transmission loss, multipath, Doppler shift and Doppler spread, fading/enhancement, depolarization, noise, interference, beam spreading/coupling, clutter/building/vegetation attenuation) and `MET` metric catalog (transmission/system loss, received signal level, SNR/C/N/SINAD/BER, RSSI/S-meter, reliability/availability, fade margin, polarization mismatch loss); field-strength boundary; category-5 operational reports vs metrics. | Planned — not yet created |
-| `docs/catalog/07-observations-models-and-evidence.md` | `SIG`, `OBS`, `MOD`, `EVD`, `MET` and `CAP-*` records; five provenance categories; ionogram/processing lineage; GOES vs L1/SOLAR-1/ACE/DSCOVR history; observation network bias; model scope/validity; source versions and scoped validation claims; coordinate with planned `SCIENTIFIC_EVIDENCE_FRAMEWORK.md`. | Planned — not yet created |
+| `docs/catalog/07-observations-models-and-evidence.md` | `SIG`, `OBS`, `MOD`, `EVD`, `MET` and `CAP-*` records; five provenance categories; ionogram/processing lineage; GOES vs L1/SOLAR-1/ACE/DSCOVR history; observation network bias; model scope/validity; source versions and scoped validation claims; coordinate with `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` (draft for review; not yet accepted). | Planned — not yet created |
 
 ### `docs/FUNCTIONAL_SPECIFICATION.md` — Functional Specification (planned)
 
@@ -185,24 +190,6 @@ model. Includes candidate provider dossiers and provider-by-provider
 terms/coverage assessment once researched. Must not declare a provider
 supported before due diligence. Provider integration status is separate from
 provider multiplicity/coverage and from runtime availability/freshness.
-
-### `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` — Scientific Evidence and Validation Framework (planned)
-
-The framework document is planned and not yet created. A discovery/outline and
-drafting plan exists at
-`docs/drafts/PD-EVID-001_EVIDENCE_FRAMEWORK_DISCOVERY_OUTLINE.md` (`PD-EVID-001`
-accepted by the Product Owner 2026-12-28; not the framework itself; drafting
-`PD-EVID-002` remains `BACKLOG` pending explicit authorization).
-
-Authoritative for evidence vocabulary, validation scope, method and data
-quality rules, uncertainty/confidence semantics, comparison criteria,
-scientific review and citation policy, detailed validation procedures,
-evidence levels, validation metric definitions, review workflow and
-claim-approval rules. Validation metric definitions here are distinct from the
-`MET` metric definitions/boundaries owned by `docs/PROPAGATION_CATALOG.md`.
-Validation claims must be scoped to a specified claim, method/provider, scope
-and date. The main catalog defines `EVD` records and minimal status
-methodology; this framework owns detailed validation governance.
 
 ### `docs/TECHNICAL_DISCOVERY.md` — Technical Discovery (planned)
 
@@ -251,7 +238,8 @@ Subordinate to `docs/PROJECT_BACKLOG.md` (the project work-management source of 
   cross-family index and source/version register. Family documents own detailed
   per-family concept entries once created and accepted; the Family 01 document
   v0.4 is accepted (2026-12-28) with G-01–G-13 open. Detailed validation governance, including validation metric
-  definitions, belongs to planned `SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
+  definitions, belongs to `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` (draft v0.1
+  for review; not yet accepted).
 - **Distinguish existing from planned.** Never present a planned document or
   its content as available. Never create empty placeholder documents.
 - **Update this index** whenever a document is created, moved or changes
