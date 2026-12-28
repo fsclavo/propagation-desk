@@ -1,11 +1,11 @@
 # Propagation Desk — Scientific Evidence and Validation Framework
 
-> **Status:** Draft for review (v0.1) — initial draft under `PD-EVID-002`; not independently reviewed and not accepted. Proposed vocabularies/rules marked **[Proposed]** require Product Owner approval before they become authoritative decisions.  
+> **Status:** Final framework document (v0.2) — accepted by the Product Owner on 2026-12-28; incorporates `PD-EVID-003` minor findings R-01–R-04 and the Product Owner's approval of the §14.1 evidence/validation vocabularies and decisions (2026-12-28). Acceptance is not scientific validation or closure of R2/R5/R8/open research topics.  
 > **Authority relationship:** This document, once accepted, owns detailed evidence vocabulary, validation scope, method and data quality rules, uncertainty/confidence semantics, comparison criteria, scientific review and citation policy, detailed validation procedures, evidence levels, validation metric definitions (distinct from Catalog `MET` metric definitions), review workflow and claim-approval rules. `docs/PROPAGATION_CATALOG.md` owns taxonomy, stable `CON-*` IDs, linked entity definitions (`SIG`, `OBS`, `MOD`, `EVD`, `MET`), `CAP-*` capability identifiers, minimal evidence/status methodology, status vocabularies and source/version governance; `docs/PRODUCT_BRIEF.md` owns product definition/requirements; `docs/README.md` is the documentation index. This draft must not redefine those sources.  
-> **Date:** 2026-12-28  
-> **Source tasks:** `PD-EVID-001` approved outline (`docs/drafts/PD-EVID-001_EVIDENCE_FRAMEWORK_DISCOVERY_OUTLINE.md`); `PD-EVID-002` drafting task (execution/QA record `docs/drafts/PD-EVID-002_EVIDENCE_FRAMEWORK_DRAFT_EXECUTION_REPORT.md`).  
-> **Basis:** Product Brief §4.4, §8, §15 (R2, R5, R8, OD7); Catalog v1.0 §1.3, §4.1–4.4, §7, §8, §9, §11–§13; Family 01/02 pilot learnings (`PD-F01-012`, `PD-F02-001`/`PD-F02-002`); Phase 2.3.5–2.3.8 source-verification limitations; `AGENTS.md`; `docs/PROJECT_BACKLOG.md` §D.6.  
-> **Review and verification limitations:** This draft defines proposed governance only; it creates no validation results, no `EVD`/`MOD`/`SIG`/`OBS`/`MET` instance records and no capability assessment cells. No external scientific sources were newly retrieved or verified for this task. Independent review `PD-EVID-003` and explicit Product Owner acceptance remain pending; open decisions are recorded in §14.
+> **Date:** 2026-12-28 (v0.2)  
+> **Source tasks:** `PD-EVID-001` approved outline (`docs/drafts/PD-EVID-001_EVIDENCE_FRAMEWORK_DISCOVERY_OUTLINE.md`); `PD-EVID-002` drafting task (execution/QA record `docs/drafts/PD-EVID-002_EVIDENCE_FRAMEWORK_DRAFT_EXECUTION_REPORT.md`); `PD-EVID-003` independent review (`docs/drafts/PD-EVID-003_INDEPENDENT_REVIEW_REPORT_OPENCODE.md`); v0.2 editorial revision authorized by Product Owner 2026-12-28.  
+> **Basis:** Product Brief §4.4, §8, §15 (R2, R5, R8, OD7); Catalog v1.0 §1.3, §4.1–4.4, §6, §7, §8, §9, §11–§13; Family 01/02 pilot learnings (`PD-F01-012`, `PD-F02-001`/`PD-F02-002`); Phase 2.3.5–2.3.7 source-verification limitations (no separate Phase 2.3.8 file in repository); `AGENTS.md`; `docs/PROJECT_BACKLOG.md` §D.6; `PD-EVID-003` independent review report.  
+> **Review and verification limitations:** This document defines evidence/validation governance only; it creates no validation results, no `EVD`/`MOD`/`SIG`/`OBS`/`MET` instance records and no capability assessment cells. No external scientific sources were newly retrieved or verified. Independent review `PD-EVID-003` completed with verdict `APPROVED WITH MINOR FINDINGS`; v0.2 applies the authorized editorial clarifications R-01–R-04 and records the Product Owner's approval of the §14.1 vocabularies/decisions; it has not been independently re-reviewed after those editorial changes. R2, R5, R8, OD7 tracking in the Product Brief and open research topics remain as recorded (§14.2); framework acceptance is not scientific validation or provider/implementation support.
 
 ## 1. Purpose, authority, scope and boundaries
 
@@ -63,11 +63,11 @@ These classes are never silently converted into one another; a validation claim 
 - **Method/model:** a documented calculation, empirical/statistical/climatological method, nowcast/forecast procedure or physical model; see `MOD` record expectations in Catalog §4.3.
 - **Validation:** the documented, scoped assessment of a claim against independent evidence; never a property of a concept in general.
 - **Verification:** confirmation of source/document identity, hashes, values, clauses or consistency; distinct from validation of a claim.
-- **Verification scope (proposed controlled labels):** describes how deeply a source/document was inspected; it does not by itself confer scientific validation.
-  - **[Proposed] `VERIFY-METADATA-ONLY`** — source identity/version/status/URL/scope checked from Catalog register or metadata only.
-  - **[Proposed] `VERIFY-TARGETED-CLAUSE`** — specific clauses/annexes/scope sections inspected; record exact clause list and boundaries; do not label as exhaustive.
-  - **[Proposed] `VERIFY-EXHAUSTIVE`** — complete inspection of the explicitly named document/edition/clauses/annexes/equations; record exclusions; never inferred from targeted inspection.
-  - **[Proposed] `VERIFY-NOT-PERFORMED`** — no source-text verification performed or verification unavailable.
+- **Verification scope (approved controlled labels, 2026-12-28):** describes how deeply a source/document was inspected; it does not by itself confer scientific validation.
+  - `VERIFY-METADATA-ONLY` — source identity/version/status/URL/scope checked from Catalog register or metadata only.
+  - `VERIFY-TARGETED-CLAUSE` — specific clauses/annexes/scope sections inspected; record exact clause list and boundaries; do not label as exhaustive.
+  - `VERIFY-EXHAUSTIVE` — complete inspection of the explicitly named document/edition/clauses/annexes/equations; record exclusions; never inferred from targeted inspection.
+  - `VERIFY-NOT-PERFORMED` — no source-text verification performed or verification unavailable.
 - **Uncertainty, confidence, quality, freshness, coverage:** separate attributes defined in §6; none is a substitute for another.
 - **Independent evidence:** evidence produced/reported by a source not controlled by the method author/proposer and not merely the same dataset/model re-labelled; independence is assessed per claim and recorded (see §4.4/§10).
 - **Provenance category:** one of the five Catalog §7 value-origin/evidence classes (direct measurement; scaled/interpreted measurement parameter; derived quantity; model-generated estimate; reported/decoded operational observation).
@@ -96,7 +96,7 @@ Every validation claim must carry, at minimum:
 Every claim must explicitly state applicability or "not established/not applicable" for:
 
 1. **Frequency/bands:** physical band/frequency range or discrete frequencies; model frequency range vs physical validity distinction.
-2. **Path architecture/geometry:** direct/LOS, ground-wave, skywave/single/multi-hop, trans-horizon, scatter, Earth-space, active relay, passive object, astronomical-body, mixed/hybrid; segment/whole path; endpoints fixed/moving; geometry conditions.
+2. **Path architecture/geometry (Catalog §6):** record the Catalog §6 path architecture `CON-PATH-*` class separately from the mode(s)/mechanism(s)/geometry. Examples of architecture classes are `CON-PATH-DIRECT`, `CON-PATH-MULTI-SEGMENT`, `CON-PATH-ACTIVE-RELAY`, `CON-PATH-PASSIVE-OBJECT`, `CON-PATH-VOLUME-SCATTER`, `CON-PATH-ASTRONOMICAL-BODY` and `CON-PATH-MIXED-HYBRID`; modes/geometries/mechanisms such as `CON-LINE-OF-SIGHT`, ground wave, skywave single/multi-hop, trans-horizon, scatter, direct Earth-space or ducted paths are not peer architecture classes (Catalog §6.1/§6.4). Also state segment/whole-path scope, intermediate actor/volume/body role, endpoints fixed/moving, geometry and motion/time dependence.
 3. **Region/geomagnetic/climate:** geographic/geomagnetic latitude sector, regional/climatic zone, terrain/sea/urban or other environment context.
 4. **Time:** epoch/date of evidence; time horizon (nowcast/forecast/climatology); time-of-day/seasonal; temporal resolution and window; lead time for forecasts.
 5. **Environment/conditions:** weather, space weather, hydrometeors, atmosphere/ionosphere conditions, noise/interference context as applicable.
@@ -139,11 +139,11 @@ Each cited source/citation entry must record: canonical key (if registered) or f
 
 ## 5. Evidence levels, validation claim statuses and `EVD` governance
 
-### 5.1 Proposed evidence levels [Proposed — requires Product Owner approval]
+### 5.1 Evidence levels (approved 2026-12-28)
 
 Evidence levels describe the strength/type of evidence for a **scoped claim**, not a global rank of a concept or provider:
 
-| Proposed level | Meaning (for the specified claim/scope) | Minimum considerations |
+| Level | Meaning (for the specified claim/scope) | Minimum considerations |
 | --- | --- | --- |
 | `EV-0` | No usable evidence or only undocumented/anecdotal assertion | Record gap; cannot support approval |
 | `EV-1` | Documented method/model/theory or operational reports/claims without independent verification | State limitations; category-5/operational reports alone cannot claim calibrated validation |
@@ -151,9 +151,9 @@ Evidence levels describe the strength/type of evidence for a **scoped claim**, n
 | `EV-3` | Independent observation/experiment comparison for the declared scope (single independent source/design) within stated uncertainty | Record design, scope, limitations and independence |
 | `EV-4` | Multiple independent evidence sources/designs/methods agreeing for the declared scope, with disagreements reconciled or explicitly bounded | Independence and limits recorded; no universal transfer outside scope |
 
-Levels are ordinal evidence descriptors, not probability/confidence percentages, and never replace `EVIDENCE-*` capability status or become a global badge. Disagreement or sparse/biased evidence cannot be accumulated into EV-4 without meeting independence and coverage requirements. The exact criteria/names are open for Product Owner approval.
+Levels are ordinal evidence descriptors, not probability/confidence percentages, and never replace `EVIDENCE-*` capability status or become a global badge. Disagreement or sparse/biased evidence cannot be accumulated into EV-4 without meeting independence and coverage requirements. The names/criteria were approved by the Product Owner on 2026-12-28; refinements follow the framework change-control process (§10/§14.1).
 
-### 5.2 Proposed validation-claim status vocabulary [Proposed]
+### 5.2 Validation-claim status vocabulary (approved 2026-12-28)
 
 Distinct from Catalog capability status `EVIDENCE-*` and from `IMPL-*`/`INTEGRATION-*`/`RUNTIME-*`:
 
@@ -181,7 +181,7 @@ Rules:
 
 ## 6. Uncertainty, confidence, quality, freshness and coverage semantics
 
-- **Availability:** whether a value/evidence/source/method exists/is reachable; absence shown as unavailable/not assessed/not supplied, never zero/none/good.
+- **Availability:** whether a value/evidence/source/method exists/is reachable; distinguish reachability/runtime failure (`unavailable`, e.g. Catalog `RUNTIME-UNAVAILABLE`) from capability-cell absence, which is `EVIDENCE-NOT-ASSESSED`/not assessed, not “unavailable”; absence of supplied data shown as not supplied/not assessed, never zero/none/good.
 - **Freshness:** age/latency relative to observation/retrieval/issue/valid time; live/cached/stale/partial/failed/unavailable runtime states (Catalog §9.4) remain separate.
 - **Coverage:** spatial/temporal/band/path scope and completeness of data/evidence; sparse coverage/incomplete sampling explicitly stated.
 - **Quality:** calibration, lineage, processing, station/instrument/software factors, known bias, error sources; qualitative or quantitative only when supported.
@@ -256,6 +256,7 @@ Every approved/conditional claim records a next-review/revalidation date or expl
 - Each assessed capability cell records: `concept_id`, `capability_id`, scope dimensions (§3.2), `EVIDENCE-*` status, method/source IDs (`MOD`/`OBS`/`SIG`/`EVD` with version/date), evidence type/independence/metrics/limitations, reviewer/date/next review.
 - Default remains `EVIDENCE-NOT-ASSESSED`; absence of review is never "unavailable". `EVIDENCE-RESEARCH-ONLY`, `EVIDENCE-PARTIAL`, `EVIDENCE-SUPPORTED`, `EVIDENCE-NONE-IDENTIFIED` (documented search required), `EVIDENCE-NOT-APPLICABLE` (explanation required) retain Catalog §9.1 meanings.
 - `CAP-VALIDATION` links to scoped `EVD`/claim statuses; approval of a claim does not auto-populate other cells or imply amateur suitability/implementation/provider/runtime status. `CAP-EDUCATION` links reviewed content (version/reviewer/date) distinct from predictions/validation.
+- **Status non-inference:** proposed `CLAIM-*` statuses, `EV-0`–`EV-4` levels and `VERIFY-*` labels do not change Catalog knowledge status (`Established`, `Research-pending`, `Provisional`, `pending`, `research_pending`), and no `EV-*` level implies or assigns an `EVIDENCE-*` capability status. The mapping between `EV-*` evidence levels and `EVIDENCE-*` capability status remains undecided and requires explicit Product Owner decision; it must not be inferred.
 - Implementation maturity (`IMPL-*`), Provider Integration Status (`INTEGRATION-*`), provider multiplicity/coverage and runtime freshness (`RUNTIME-*`) remain separate per Catalog §9; no inference across vocabularies.
 - No numeric aggregation/universal score of capability cells; provider/model disagreement shown, not averaged away.
 
@@ -277,16 +278,16 @@ Every approved/conditional claim records a next-review/revalidation date or expl
 - **`docs/FUNCTIONAL_SPECIFICATION.md`, Architecture/ADR/Roadmap (planned):** consume framework requirements; framework does not choose implementation/UI/stack.
 - **`docs/PRODUCT_BRIEF.md`:** owns six facets/product requirements; framework implements detailed governance within them without altering product scope/principles.
 
-## 14. Open questions, proposed decisions and research register
+## 14. Decisions and research register
 
-### 14.1 Decisions proposed for Product Owner approval
+### 14.1 Decisions approved by the Product Owner (2026-12-28)
 
-1. Adoption of verification-scope vocabulary (§2.2), proposed `EV-0`–`EV-4` evidence levels (§5.1), and `CLAIM-*` validation statuses (§5.2); exact names/criteria may be refined before acceptance.
-2. How `EVD` workflow/status fields are represented operationally within Catalog `EVD` fields and Family 07 coordination (without changing Catalog definitions).
-3. Validation metric register naming/ownership and required protocol/threshold approval rules (§9).
-4. Review cadence/revalidation policy: claim-specific next-review date mandatory? default maximum period or event-based trigger? (No invented fixed period in this draft.)
-5. Whether/how validation claims may rely on category-5 operational reports as supporting (not sole) evidence and required bias disclosure.
-6. Framework approval and change-control process: how framework amendments are proposed, independently reviewed and approved (and relation to OD7).
+1. **Approved:** verification-scope vocabulary (§2.2), `EV-0`–`EV-4` evidence levels (§5.1) and `CLAIM-*` validation statuses (§5.2). Explicitly recorded condition: `CLAIM-*`/`EV-*`/`VERIFY-*` do not change Catalog knowledge status, and no `EV-*` level implies or assigns an `EVIDENCE-*` capability status; the mapping between `EV-*` and `EVIDENCE-*` remains undecided and requires a separate Product Owner decision (§11).
+2. **Approved approach:** `EVD` workflow/status fields are represented operationally within Catalog §4.1 `EVD` fields and coordinated with Family 07; no Catalog definitions are changed by this framework. Any detailed operational schema belongs to Family 07/future framework amendment under change control.
+3. **Approved:** validation metric register is framework-owned; metric definitions/protocols and any thresholds are claim-specific, documented before interpretation and subject to independent review/Product Owner approval; no universal thresholds or `MET-*` redefinition. Naming conventions may be established under framework change control.
+4. **Approved:** every `CLAIM-APPROVED-SCOPED`/`CLAIM-CONDITIONAL` claim records a claim-specific next-review/revalidation date or an explicit event-based trigger (e.g. source/model version change); no fixed default maximum period is invented in this framework.
+5. **Approved:** category-5 operational reports (WSPR/RBN/PSK Reporter/operator/RST/QSO logs) may be used only as supporting evidence, never as the sole basis for validation, with required bias/caveat disclosure under §4/§7.
+6. **Approved:** framework amendments are proposed with rationale/scope, independently reviewed under the OpenCode-default review workflow (`AGENTS.md`/backlog §D.6; external review optional only at Product Owner request), and explicitly approved by the Product Owner; Catalog source/taxonomy changes still follow Catalog §13 governance. Product Brief OD7 tracking remains external to this document; its evidence vocabulary/validation policy proposals are approved here as recorded in the backlog.
 
 ### 14.2 Research/open topics
 
@@ -330,8 +331,18 @@ Every approved/conditional claim records a next-review/revalidation date or expl
 ## Appendix C — References
 
 - `docs/PRODUCT_BRIEF.md` §4.4, §8, §15.
-- `docs/PROPAGATION_CATALOG.md` §1.3, §4.1–4.4, §7, §8, §9, §11–§13.
+- `docs/PROPAGATION_CATALOG.md` §1.3, §4.1–4.4, §6, §7, §8, §9, §11–§13.
 - `docs/PROJECT_BACKLOG.md` §D.6, §F (`PD-EVID-001`–`PD-EVID-003`).
 - `docs/INDEPENDENT_REVIEW_TEMPLATE.md`; `AGENTS.md`.
 - `docs/drafts/PD-EVID-001_EVIDENCE_FRAMEWORK_DISCOVERY_OUTLINE.md`.
-- `docs/drafts/PD-F01-002_FAMILY01_TEMPLATE_AND_QA_CONVENTIONS.md`; Family 01 v0.4; Family 02 v0.1; `PD-F02-002` review report; Phase 2.3.5–2.3.8 historical audit/remediation records.
+- `docs/drafts/PD-EVID-002_EVIDENCE_FRAMEWORK_DRAFT_EXECUTION_REPORT.md`.
+- `docs/drafts/PD-EVID-003_REVIEW_PACKAGE.md`; `docs/drafts/PD-EVID-003_INDEPENDENT_REVIEW_REPORT_OPENCODE.md`.
+- `docs/drafts/PD-F01-002_FAMILY01_TEMPLATE_AND_QA_CONVENTIONS.md`; `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` (Family 01 v0.4); `docs/catalog/02-troposphere-and-atmosphere.md` (Family 02 v0.2); `docs/drafts/PD-F02-002_FAMILY02_INDEPENDENT_REVIEW_REPORT_OPENCODE.md`.
+- Historical Phase 2.3 audit/remediation records: `docs/drafts/PHASE_2_3_5_INDEPENDENT_FINAL_CATALOG_AUDIT.md`, `docs/drafts/PHASE_2_3_6_REMEDIATION_REPORT.md`, `docs/drafts/PHASE_2_3_7_FINAL_CATALOG_CLOSURE_AUDIT.md` (no separate Phase 2.3.8 file exists in the repository; Phase 2.3.8 cleanup is recorded in Catalog/backlog documentation).
+
+## Appendix D — Document revision history
+
+| Version | Date | Status | Change | Basis |
+| --- | --- | --- | --- | --- |
+| 0.1 | 2026-12-28 | Draft for review | Initial Scientific Evidence Framework draft under `PD-EVID-002`; proposed vocabularies/rules marked [Proposed]; no validation results or instance records | `PD-EVID-001` approved outline; `PD-EVID-002`; Product Brief/Catalog |
+| 0.2 | 2026-12-28 | Final framework document — accepted by Product Owner 2026-12-28 | Applied `PD-EVID-003` minor findings: R-01 path-architecture/`CON-PATH-*` separation in §3.2; R-02 status non-inference rule in §11/§14.1; R-03 availability vs `EVIDENCE-NOT-ASSESSED` clarification in §6; R-04 reference corrections in Appendix C; added revision history; recorded Product Owner approval of the §14.1 vocabularies/decisions (VERIFY labels, EV levels, CLAIM statuses, EVD/metric register/cadence/category-5/change-control decisions) and removed pending-[Proposed] labels accordingly; no validation results, no Catalog/Product Brief changes | `PD-EVID-003` independent review report; Product Owner authorization for v0.2 editorial revision and approval of §14.1 decisions 2026-12-28 |
