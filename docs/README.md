@@ -16,8 +16,12 @@ selected. The canonical taxonomy and cross-family concept index exist as
 documentation in `docs/PROPAGATION_CATALOG.md`; the Family 01 final document v0.4
 (accepted by the Product Owner 2026-12-28 under `PD-F01-012`, with open research
 limitations G-01–G-13) exists at
-`docs/catalog/01-fundamentals-terrestrial-and-built-environment.md`, and the
-remaining family documents (Families 02–07) are planned and not yet created.
+`docs/catalog/01-fundamentals-terrestrial-and-built-environment.md`; the Family 02
+draft v0.1 exists for review at
+`docs/catalog/02-troposphere-and-atmosphere.md` (`PD-F02-001` in `REVIEW`, not
+accepted; `PD-F02-002` independent review `IN_PROGRESS`; open limitations
+F02-G-01–F02-G-14); and the remaining family documents (Families 03–07) are
+planned and not yet created.
 
 ## Document status labels
 
@@ -73,6 +77,7 @@ provider, legal or user evidence).
 | **Documentation Index** | `docs/README.md` | Documentation map, source-of-truth ownership per topic, existing-vs-planned status, and documentation governance rules. | Existing |
 | **Propagation Catalog v1** | `docs/PROPAGATION_CATALOG.md` | Six conceptual dimensions and classification boundaries; stable concept identifiers (`CON-*`); linked entities (`SIG`, `OBS`, `MOD`, `EVD`, `MET`); capability identifiers (`CAP-*`); typed relationships; communication path architectures; five observation provenance categories; capability assessment methodology; independent status vocabularies; cross-family concept index; scientific uncertainties; bibliography/source-version register; review/governance rules; planned family-document scopes. | Existing — **Canonical catalog baseline (v1.0)** |
 | **Family 01 Document** | `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` | Detailed Family 01 document for 30 canonical concepts (geometry, guided waves/mechanisms, ground/terrain/vegetation, built environment/shielding/obstacles, sea surface/coupling/beam) with applicability, source references/limitations, capability cells, education notes and open questions. v0.2 (author-QA baseline accepted 2026-12-23, `PD-F01-010`) was reviewed by `PD-F01-011` (verdict `REQUIRES CORRECTIONS`, unchanged); v0.3 applied `PD-F01-013` remediation (accepted by Product Owner 2026-12-28 after independent review verdict `APPROVED WITH MINOR FINDINGS`; 26 official ITU-R PDFs retrieved with targeted clause inspection recorded in §5.1); v0.4 applies R-01/R-02 editorial cleanup and is the **final Family 01 Document accepted by the Product Owner 2026-12-28 under `PD-F01-012`**. G-01–G-13 remain open; acceptance is not scientific validation or capability assessment. | Existing — **Family document (accepted, v0.4)** |
+| **Family 02 Draft** | `docs/catalog/02-troposphere-and-atmosphere.md` | Family 02 draft v0.1 for 24 canonical troposphere/atmosphere concepts (atmosphere/refractivity/refraction/weather; ducts/layers/trans-horizon/troposcatter; turbulence/water vapour/hydrometeors/rain/cloud/fog/solid precipitation; hydrometeor/precipitation/rain scattering, gas/cloud/rain attenuation and tropospheric scintillation). 24/24 IDs, 20 source keys, 24×8 `EVIDENCE-NOT-ASSESSED` capability cells, F02-G-01–F02-G-14 open, no Catalog changes. Draft for review; independent review `PD-F02-002` `IN_PROGRESS` (package prepared, reviewer report pending) and Product Owner acceptance pending. | Existing — **Family document draft (review, v0.1)** |
 | **Project Backlog** | `docs/PROJECT_BACKLOG.md` | Authoritative project work-management source of truth: epics, stable task IDs, statuses, priorities, dependencies, deliverables, acceptance criteria and execution governance. Tracks work, not product requirements, taxonomy or scientific definitions. | Existing — **Project work-management source of truth** |
 | **Independent Review Template** | `docs/INDEPENDENT_REVIEW_TEMPLATE.md` | Reusable template for frozen independent-review packages, reviewer identity/independence declarations, SHA-256 artifact manifests, scope/evidence/limits, findings and verdict vocabulary (`APPROVED`, `APPROVED WITH MINOR FINDINGS`, `REQUIRES CORRECTIONS`; never `ACCEPTED`), and the self-contained prompt for a second OpenCode session. Supports the OpenCode-default review cycle in `AGENTS.md` and backlog §D.6; not a review report or acceptance record. | Existing — **Governance template** |
 | **Product Brief Proposal** | `docs/drafts/PRODUCT_BRIEF_PROPOSAL.md` | Historical discovery record: the reviewed Phase 1 Product Brief proposal used as the authoritative input for the canonical Product Brief. Retained unchanged. Not current guidance and not authoritative for new decisions. | Existing — **Historical** |
@@ -102,6 +107,9 @@ provider, legal or user evidence).
 | **PD-F01-012 Acceptance and Template Handoff** | `docs/drafts/PD-F01-012_FAMILY01_ACCEPTANCE_AND_TEMPLATE_HANDOFF.md` | Recorded Product Owner decision accepting Family 01 v0.4 as final Family Document, applied R-01/R-02 editorial cleanup, approved pilot template handoff notes/checklist for Families 02–07, integrity record (v0.3 baseline/v0.4 final SHA-256), QA and residual items. Task accepted by Product Owner 2026-12-28 following independent OpenCode review (verdict `APPROVED WITH MINOR FINDINGS`; IR-01/IR-02 recorded as non-blocking). | Existing — **Task execution output (ACCEPTED 2026-12-28)** |
 | **PD-F01-012 Frozen Review Package** | `docs/drafts/PD-F01-012_REVIEW_PACKAGE.md` | Frozen package (2026-12-28) for the OpenCode-default independent review of the `PD-F01-012` acceptance/handoff deliverable in a separate session: manifest/SHA-256, integrity/traceability scope, verification limits, findings/verdict expectations and self-contained prompt. Review report path `docs/drafts/PD-F01-012_INDEPENDENT_REVIEW_REPORT_OPENCODE.md`; review executed 2026-12-28; not acceptance. | Existing — **Frozen review package (PD-F01-012 ACCEPTED)** |
 | **PD-F01-012 Independent Review Report (OpenCode)** | `docs/drafts/PD-F01-012_INDEPENDENT_REVIEW_REPORT_OPENCODE.md` | Independent OpenCode review of the `PD-F01-012` acceptance/handoff deliverable in a separate session (reviewer model Grok 4.7, not the author; author model DeepSeek V4.1 Flash 1214): verdict **`APPROVED WITH MINOR FINDINGS`**; hashes matched; R-01/R-02 resolved; 30 concepts/IDs/roles, 26 source keys and 240 capability states preserved; G-01–G-13 open; minor non-blocking IR-01/IR-02; no Critical/Major. Report is not itself Product Owner acceptance; `PD-F01-012` was accepted 2026-12-28 with IR-01/IR-02 recorded; not new scientific acceptance of Family 01. | Existing — **Independent review report (ACCEPTED as part of PD-F01-012 2026-12-28)** |
+| **PD-F02-001 Execution Report** | `docs/drafts/PD-F02-001_FAMILY02_DRAFT_EXECUTION_REPORT.md` | Execution and QA record for Family 02 draft v0.1 (`docs/catalog/02-troposphere-and-atmosphere.md`): task scope, 24/24 ID/name/role/status/source checks, 20 source keys, 192 `EVIDENCE-NOT-ASSESSED` capability cells, gap register F02-G-01–F02-G-14, SHA-256 record, limitations and next gates. Task submitted in `REVIEW`, not accepted; no independent review yet. | Existing — **Task execution output (REVIEW)** |
+| **PD-EVID-001 Discovery Outline** | `docs/drafts/PD-EVID-001_EVIDENCE_FRAMEWORK_DISCOVERY_OUTLINE.md` | Evidence framework discovery/outline/gap analysis (EVID-G-01–EVID-G-13) and drafting plan for planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md`; scope cross-check against Product Brief/README/Catalog; no framework document or final rules created. Outline approved and task accepted by Product Owner 2026-12-28; `PD-EVID-002` remains `BACKLOG` pending explicit authorization. | Existing — **Task execution output (ACCEPTED 2026-12-28)** |
+| **PD-F02-002 Family 02 Review Package** | `docs/drafts/PD-F02-002_FAMILY02_REVIEW_PACKAGE.md` | Frozen package (2026-12-28) for the independent review of Family 02 draft v0.1 in a separate OpenCode session: manifest/SHA-256, review scope/checklist, verification limits, findings/verdict expectations and self-contained prompt. Authorized report path `docs/drafts/PD-F02-002_FAMILY02_INDEPENDENT_REVIEW_REPORT_OPENCODE.md`; reviewer session/report pending; not acceptance. | Existing — **Frozen review package (PD-F02-002 IN_PROGRESS)** |
 | **Research source pack note** | `docs/drafts/README.md` | Note describing the two required research source reports for Phase 2.3. | Existing — **Historical research** |
 
 ## Source of truth by topic
@@ -114,7 +122,7 @@ provider, legal or user evidence).
 | Project work planning and tracking: epics, task IDs, statuses, priorities, dependencies, deliverables, acceptance criteria, execution governance | `docs/PROJECT_BACKLOG.md` | Existing (project work-management source of truth) |
 | Independent-review package structure, reviewer prompt and review-report format | `docs/INDEPENDENT_REVIEW_TEMPLATE.md` | Existing (reusable governance template) |
 | Authoring, QA and independent-review operative rules; OpenCode-default cycle; optional external review policy | `AGENTS.md` ("Authoring, QA and independent review") and `docs/PROJECT_BACKLOG.md` §D.6 | Existing (agent instructions; work-management and governance rules) |
-| Detailed per-concept scientific research, applicability, evidence, capability assessment cells and educational notes for each propagation family | Family 01: `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` (final accepted v0.4); remaining planned `docs/catalog/` family documents (Families 02–07, see below) | Existing (Family 01 accepted); Families 02–07 planned — not yet created |
+| Detailed per-concept scientific research, applicability, evidence, capability assessment cells and educational notes for each propagation family | Family 01: `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` (final accepted v0.4); Family 02: `docs/catalog/02-troposphere-and-atmosphere.md` (draft v0.1 for review); remaining planned `docs/catalog/` family documents (Families 03–07, see below) | Existing (Family 01 accepted; Family 02 draft in review); Families 03–07 planned — not yet created |
 | Detailed capability behavior, user flows, views, states, error/degraded behavior, accessibility, export/report behavior, acceptance criteria | `docs/FUNCTIONAL_SPECIFICATION.md` | Planned — not yet created |
 | Provider categories, contract expectations, lifecycle, capability declaration, provenance, licensing/attribution, caching/offline policy, health/error semantics, evaluation, extension model | `docs/PROVIDER_INTEGRATION.md` | Planned — not yet created |
 | Scientific evidence vocabulary, validation scope, method/data quality rules, uncertainty/confidence semantics, comparison criteria, review and citation policy, detailed validation procedures, validation metric definitions and claim-approval governance | `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` | Planned — not yet created |
@@ -134,12 +142,14 @@ None of the documents in this section has been created. Do not create empty
 placeholder files for them; each should be written when its phase and evidence
 are ready.
 
-### Remaining planned catalog family documents (Families 02–07)
+### Remaining planned catalog family documents (Families 03–07)
 
-The final Family 01 document v0.4 now exists at
-`docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` (see
-"Existing documents"). The remaining family-specific documents listed below
-are planned under `docs/catalog/` and are not yet created. They will own
+The final Family 01 document v0.4 exists at
+`docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` and the
+Family 02 draft v0.1 exists at
+`docs/catalog/02-troposphere-and-atmosphere.md` (see "Existing documents").
+The remaining family-specific documents listed below are planned under
+`docs/catalog/` and are not yet created. They will own
 detailed concept entries (definitions, applicability, observations, models,
 capability assessments, evidence and education) within the taxonomy, IDs and
 rules defined by `docs/PROPAGATION_CATALOG.md`. They must not duplicate or
@@ -148,7 +158,6 @@ authority of planned `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md`.
 
 | Planned document | Intended scope | Status |
 | --- | --- | --- |
-| `docs/catalog/02-troposphere-and-atmosphere.md` | Atmospheric refractivity/refraction; sub/super-refraction; tropospheric radio-ducts/ducting/layer reflection; trans-horizon/troposcatter; atmosphere/water vapour/hydrometeors/rain/cloud/fog/solid precipitation research; hydrometeor/precipitation/rain scattering vs rain attenuation; gas/cloud/fog/rain attenuation; tropospheric scintillation; weather-state drivers. | Planned — not yet created |
 | `docs/catalog/03-ionosphere.md` | Ionosphere/regions/topside/plasmasphere; solar/geomagnetic drivers/activity; ionospheric refraction/absorption; skywave single/multi-hop, high-angle/NVIS, chordal, ionospheric ducting; short/long/round-the-world path, greyline, skip zone; Es, TEP, aurora scatter/absorption, SID, PCA, storms, TID, ESF/EPB, FAI, ionospheric scatter/backscatter/scintillation; equatorial HF scattering; magneto-ionic/Faraday/group delay/Doppler; horizontal gradients; LDE. | Planned — not yet created |
 | `docs/catalog/04-transient-and-object-assisted.md` | Meteor scatter/trail/flux/forward-backscatter; meteor-burst application context (not propagation architecture); aircraft passive object-assisted paths and RCS/tracking caveats; rain/precipitation scatter cross-links; explicit terrain/building exclusion from passive-object architecture; scatter geometry. | Planned — not yet created |
 | `docs/catalog/05-space-and-astronomical-paths.md` | Path architecture classes; direct Earth-space; satellite relay/active relay; airborne/HAPS; EME/astronomical-body; lunar-surface propagation and P.2170-0 method limits; Moon/lunar regolith/lunar reflection; orbital objects/geometry/moving/time-dependent properties; mixed/hybrid path composition. | Planned — not yet created |
@@ -176,6 +185,12 @@ supported before due diligence. Provider integration status is separate from
 provider multiplicity/coverage and from runtime availability/freshness.
 
 ### `docs/SCIENTIFIC_EVIDENCE_FRAMEWORK.md` — Scientific Evidence and Validation Framework (planned)
+
+The framework document is planned and not yet created. A discovery/outline and
+drafting plan exists at
+`docs/drafts/PD-EVID-001_EVIDENCE_FRAMEWORK_DISCOVERY_OUTLINE.md` (`PD-EVID-001`
+accepted by the Product Owner 2026-12-28; not the framework itself; drafting
+`PD-EVID-002` remains `BACKLOG` pending explicit authorization).
 
 Authoritative for evidence vocabulary, validation scope, method and data
 quality rules, uncertainty/confidence semantics, comparison criteria,
