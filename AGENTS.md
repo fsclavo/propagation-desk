@@ -15,11 +15,17 @@ confirmed MVP or approved software architecture.
 - `docs/PROPAGATION_CATALOG.md` — existing canonical Propagation Catalog v1
   baseline: six conceptual dimensions, stable `CON-*` identifiers, linked
   entities, capability methodology, status vocabularies, cross-family concept
-  index, scientific uncertainties and source/version governance. Detailed
-  `docs/catalog/` family documents remain planned and are not yet created.
+  index, scientific uncertainties and source/version governance. The Family 01
+  final document v0.4 exists at
+  `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md`;
+  remaining `docs/catalog/` family documents (Families 02–07) are planned and
+  not yet created.
 - `docs/README.md` — documentation index and single source of truth for each
   topic. It distinguishes existing documents from planned ones.
 - `AGENTS.md` — these instructions.
+- `docs/INDEPENDENT_REVIEW_TEMPLATE.md` — reusable template for frozen
+  independent-review packages, self-contained reviewer prompts and review
+  reports.
 - `docs/drafts/PRODUCT_BRIEF_PROPOSAL.md` — historical discovery material
   only. Never treat it as current guidance and never edit it to reflect new
   decisions.
@@ -210,8 +216,11 @@ approved** — do not restate them as confirmed requirements.
   them as if available and do not create empty placeholder documents. When a
   planned document is created, update `docs/README.md` with its status and
   authoritative scope in the same change.
-- Historical material (`docs/drafts/`, archives if any) is never current
-  guidance.
+- Historical material (for example `docs/drafts/PRODUCT_BRIEF_PROPOSAL.md`,
+  the Phase 2.1/2.2.1 research reports and archives, if any) is never current
+  guidance. Task execution and review outputs under `docs/drafts/` are work
+  products governed by their backlog task status and scope; they are not
+  authoritative over the Catalog, Product Brief or other current documents.
 - Record significant architecture or technology decisions in ADRs once that
   phase begins. Use statuses honestly (proposed/accepted); never record an
   undecided matter as accepted.
@@ -258,6 +267,52 @@ approved** — do not restate them as confirmed requirements.
 - Update affected documentation whenever behavior, scope, concepts or statuses
   change; documentation drift is a defect.
 
+## Authoring, QA and independent review
+
+OpenCode is the default environment for authoring, QA and independent review.
+The normal work cycle for deliverables that require review is:
+
+1. Authoring by an author agent.
+2. QA and automated or structural validations.
+3. Preparation of a frozen review package.
+4. Independent review in a separate OpenCode session.
+5. Recording of findings and corrections.
+6. Preparation of the acceptance package.
+7. Explicit Product Owner decision.
+8. Backlog update.
+
+Independent review must satisfy all of the following:
+
+- It runs in a session separate from the authoring session.
+- The reviewer does not use the author's conversation, private notes or
+  conclusions not included in the review package.
+- It uses a frozen, self-sufficient review package with a SHA-256 manifest.
+- A different model from the author is preferred. If this is not possible,
+  record that limitation explicitly.
+- The reviewer verifies the evidence directly and does not merely trust the
+  author's QA.
+- The reviewer must not modify the reviewed deliverables.
+- The reviewer may write only the review report at the authorized output path.
+- The reviewer cannot accept tasks or documents on behalf of the Product
+  Owner.
+
+If OpenCode Desktop cannot coordinate another session automatically, the author
+agent must prepare the frozen package and a self-contained prompt for the
+Product Owner to run manually in a second session. A subagent or self-review
+within the same session does not count as independent review unless effective
+session and context separation exists and that separation is documented.
+
+ChatGPT may be used only when the Product Owner expressly requests it for a
+second external opinion, a critical audit or a transversal evaluation. No
+future task depends on ChatGPT as mandatory reviewer unless the Product Owner
+expressly designates it.
+
+Use `docs/INDEPENDENT_REVIEW_TEMPLATE.md` for package structure, reviewer prompt
+and report format. Backlog applicability, traceability and state transitions
+are governed by `docs/PROJECT_BACKLOG.md` §D.6. The Product Owner remains the
+only authority for acceptance; reviewer verdicts are never Product Owner
+acceptance.
+
 ## Workflow
 
 1. Read `docs/PRODUCT_BRIEF.md`, `docs/README.md`, this file, and any relevant
@@ -273,9 +328,12 @@ approved** — do not restate them as confirmed requirements.
 6. Verify cross-references, planned-vs-existing claims, terminology, license
    references and consistency across documents.
 7. Update `docs/README.md` when documents are added, moved or change status.
-8. Report created/modified files, verification performed, and any issues or
+8. For tasks requiring independent review, follow “Authoring, QA and
+   independent review” and record review/acceptance states per
+   `docs/PROJECT_BACKLOG.md` §D.6; never self-accept.
+9. Report created/modified files, verification performed, and any issues or
    decisions still requiring Product Owner approval.
-9. Do not commit or push unless explicitly asked.
+10. Do not commit or push unless explicitly asked.
 
 ## Related reference project
 

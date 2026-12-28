@@ -62,7 +62,7 @@ provider, legal or user evidence).
 | Document | Location | Purpose and scope | Status |
 | --- | --- | --- | --- |
 | **Repository README** | `README.md` | Public project overview: vision, objectives, planned capabilities, full-domain ambition, education, provider philosophy, current development status, documentation entry point and license. Not authoritative for detailed requirements. | Existing |
-| **Agent Instructions** | `AGENTS.md` | Project-wide instructions for OpenCode agents: current-stage rules, confirmed principles, evidence-class separation, provider isolation, scientific integrity, documentation governance, research requirements and workflow. | Existing |
+| **Agent Instructions** | `AGENTS.md` | Project-wide instructions for OpenCode agents: current-stage rules, confirmed principles, evidence-class separation, provider isolation, scientific integrity, documentation governance, research requirements, authoring/QA/independent review cycle and workflow. | Existing |
 | **License** | `LICENSE` | GNU General Public License v3.0 license text. Legal source for project licensing. Do not modify. | Existing |
 
 ### Product and catalog documentation
@@ -74,6 +74,7 @@ provider, legal or user evidence).
 | **Propagation Catalog v1** | `docs/PROPAGATION_CATALOG.md` | Six conceptual dimensions and classification boundaries; stable concept identifiers (`CON-*`); linked entities (`SIG`, `OBS`, `MOD`, `EVD`, `MET`); capability identifiers (`CAP-*`); typed relationships; communication path architectures; five observation provenance categories; capability assessment methodology; independent status vocabularies; cross-family concept index; scientific uncertainties; bibliography/source-version register; review/governance rules; planned family-document scopes. | Existing — **Canonical catalog baseline (v1.0)** |
 | **Family 01 Document** | `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` | Detailed Family 01 document for 30 canonical concepts (geometry, guided waves/mechanisms, ground/terrain/vegetation, built environment/shielding/obstacles, sea surface/coupling/beam) with applicability, source references/limitations, capability cells, education notes and open questions. v0.2 (author-QA baseline accepted 2026-12-23, `PD-F01-010`) was reviewed by `PD-F01-011` (verdict `REQUIRES CORRECTIONS`, unchanged); v0.3 applied `PD-F01-013` remediation (accepted by Product Owner 2026-12-28 after independent review verdict `APPROVED WITH MINOR FINDINGS`; 26 official ITU-R PDFs retrieved with targeted clause inspection recorded in §5.1); v0.4 applies R-01/R-02 editorial cleanup and is the **final Family 01 Document accepted by the Product Owner 2026-12-28 under `PD-F01-012`**. G-01–G-13 remain open; acceptance is not scientific validation or capability assessment. | Existing — **Family document (accepted, v0.4)** |
 | **Project Backlog** | `docs/PROJECT_BACKLOG.md` | Authoritative project work-management source of truth: epics, stable task IDs, statuses, priorities, dependencies, deliverables, acceptance criteria and execution governance. Tracks work, not product requirements, taxonomy or scientific definitions. | Existing — **Project work-management source of truth** |
+| **Independent Review Template** | `docs/INDEPENDENT_REVIEW_TEMPLATE.md` | Reusable template for frozen independent-review packages, reviewer identity/independence declarations, SHA-256 artifact manifests, scope/evidence/limits, findings and verdict vocabulary (`APPROVED`, `APPROVED WITH MINOR FINDINGS`, `REQUIRES CORRECTIONS`; never `ACCEPTED`), and the self-contained prompt for a second OpenCode session. Supports the OpenCode-default review cycle in `AGENTS.md` and backlog §D.6; not a review report or acceptance record. | Existing — **Governance template** |
 | **Product Brief Proposal** | `docs/drafts/PRODUCT_BRIEF_PROPOSAL.md` | Historical discovery record: the reviewed Phase 1 Product Brief proposal used as the authoritative input for the canonical Product Brief. Retained unchanged. Not current guidance and not authoritative for new decisions. | Existing — **Historical** |
 | **Phase 2.1 Taxonomy Discovery** | `docs/drafts/PHASE_2_1_TAXONOMY_DISCOVERY.md` | Historical research record: broad propagation taxonomy discovery, concept inventory, preliminary capability exploration, bibliography and uncertainties that informed the approved taxonomy. Retained unchanged; not current catalog authority. | Existing — **Historical research** |
 | **Phase 2.2.1 Final Taxonomy Reconciliation** | `docs/drafts/PHASE_2_2_1_FINAL_TAXONOMY_RECONCILIATION.md` | Historical research record: approved consolidated taxonomy reconciliation preserving the substantive findings of Phases 2.1 and 2.2. Retained unchanged; used as the approved basis for `PROPAGATION_CATALOG.md`. | Existing — **Historical research** |
@@ -109,6 +110,8 @@ provider, legal or user evidence).
 | Product-level open decisions, assumptions and research questions | `docs/PRODUCT_BRIEF.md` §15 | Existing (Draft for Product Owner Approval) |
 | Propagation taxonomy: six dimensions, classification rules, `CON-*` identifiers, linked entity definitions, `CAP-*` capability IDs, relationships, path architecture model, observation provenance, capability assessment methodology, independent status vocabularies, cross-family concept index, scientific uncertainties, source/version register, governance | `docs/PROPAGATION_CATALOG.md` | Existing (Canonical catalog baseline v1.0) |
 | Project work planning and tracking: epics, task IDs, statuses, priorities, dependencies, deliverables, acceptance criteria, execution governance | `docs/PROJECT_BACKLOG.md` | Existing (project work-management source of truth) |
+| Independent-review package structure, reviewer prompt and review-report format | `docs/INDEPENDENT_REVIEW_TEMPLATE.md` | Existing (reusable governance template) |
+| Authoring, QA and independent-review operative rules; OpenCode-default cycle; optional external review policy | `AGENTS.md` ("Authoring, QA and independent review") and `docs/PROJECT_BACKLOG.md` §D.6 | Existing (agent instructions; work-management and governance rules) |
 | Detailed per-concept scientific research, applicability, evidence, capability assessment cells and educational notes for each propagation family | Family 01: `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` (final accepted v0.4); remaining planned `docs/catalog/` family documents (Families 02–07, see below) | Existing (Family 01 accepted); Families 02–07 planned — not yet created |
 | Detailed capability behavior, user flows, views, states, error/degraded behavior, accessibility, export/report behavior, acceptance criteria | `docs/FUNCTIONAL_SPECIFICATION.md` | Planned — not yet created |
 | Provider categories, contract expectations, lifecycle, capability declaration, provenance, licensing/attribution, caching/offline policy, health/error semantics, evaluation, extension model | `docs/PROVIDER_INTEGRATION.md` | Planned — not yet created |
@@ -257,6 +260,17 @@ Subordinate to `docs/PROJECT_BACKLOG.md` (the project work-management source of 
   competing roadmaps, trackers or status documents. Planned
   `docs/DEVELOPMENT_BACKLOG.md` is a future subordinate implementation-work
   breakdown once approved specs/architecture/roadmap exist.
+- **Independent review (OpenCode default).** OpenCode is the primary
+  environment for authoring, QA and independent review. The operative cycle
+  and reviewer-independence conditions are in `AGENTS.md` (“Authoring, QA and
+  independent review”); applicability, traceability and `REVIEW` state
+  transitions are in `docs/PROJECT_BACKLOG.md` §D.6; the frozen package,
+  prompt and report format are in `docs/INDEPENDENT_REVIEW_TEMPLATE.md`.
+  Reviewer verdicts are `APPROVED`, `APPROVED WITH MINOR FINDINGS` or
+  `REQUIRES CORRECTIONS` and never equal Product Owner acceptance. ChatGPT is
+  an optional external reviewer only when the Product Owner expressly requests
+  it; historical ChatGPT/Grok designations remain historical records and are
+  not the default for future tasks.
 - **Documented decisions.** Significant architecture and technology decisions
   belong in ADRs once that phase begins; unresolved matters must not be
   recorded as accepted.
