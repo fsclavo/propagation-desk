@@ -2,9 +2,10 @@
 
 > **Task:** `PD-F01-010` — Family 01 author QA and internal consistency review  
 > **Epic:** EPIC-01 — Propagation Family Documents  
-> **Status:** Execution completed — awaiting Product Owner review (`REVIEW`); OpenCode does not accept the task.  
+> **Status:** Execution completed 2026-12-23 — **ACCEPTED by Product Owner 2026-12-23** (recorded in `docs/PROJECT_BACKLOG.md`; OpenCode did not self-accept).  
 > **Date:** 2026-12-23  
 > **Authorization:** Product Owner instruction “commitea, pushea y continua” accepting `PD-F01-009` and authorizing `PD-F01-010`.  
+> **Acceptance note:** Product Owner accepted this report and Family 01 draft v0.2 as the review baseline on 2026-12-23. Final Family Document acceptance remains `PD-F01-012` after independent review `PD-F01-011`; gaps G-01–G-13 remain open. Statements below reflect execution-time QA status.  
 > **Basis:** `docs/catalog/01-fundamentals-terrestrial-and-built-environment.md` v0.1/v0.2; `docs/PROPAGATION_CATALOG.md` v1.0 (§2.3, §6.2, §10.1–§10.4, §11, §12, §13.2–§13.4); `docs/PRODUCT_BRIEF.md`; approved template `PD-F01-002`; accepted WPs `PD-F01-003`–`PD-F01-007`; integration matrix `PD-F01-008`; execution report `PD-F01-009`; `docs/README.md`; `docs/PROJECT_BACKLOG.md`.  
 > **Document class:** Author-side QA report and defect log for `PD-F01-010`. It is **not** the independent review (`PD-F01-011`), does not accept the Family Document (Product Owner only), and does not change Catalog taxonomy/IDs/statuses/sources.
 
@@ -60,7 +61,7 @@
 - **R-02 — Historical `PD-F01-008` G-07 wording:** Accepted integration report retains its original inaccurate G-07 sentence for traceability, with a dated author-QA correction note at the top pointing to corrected Family 01 draft §7.1/§8. Any future revision of the integration matrix should update G-07 text there.
 - **R-03 — Open gaps/decisions:** G-01–G-13 remain open; specifically source full-text verification (G-01/G-13), near-ground direct source (G-02), sea-surface/Family 02 boundary (G-04/G-10), general-mechanism scope (G-06), IARU/national band-plan applicability decision (G-07, now with accurate `IARU-BAND-PLANS` status), capability/evidence and linked-entity gaps (G-08/G-09), and service-vs-amateur caution (G-12). No status/taxonomy/source changes were made to resolve them.
 - **R-04 — Verification/capability limits:** Full primary-source texts were not verified; all capability cells remain `EVIDENCE-NOT-ASSESSED`; no linked `SIG`/`OBS`/`MOD`/`EVD`/`MET` records exist. This QA is not scientific validation and not the independent review `PD-F01-011`.
-- **R-05 — Next steps:** Product Owner review/acceptance of this report and corrected Family 01 draft v0.2; decision on open gap items; explicit authorization for independent review `PD-F01-011` and final acceptance/template handoff `PD-F01-012`. No independent reviewer sign-off is claimed.
+- **R-05 — Next steps:** This report and corrected Family 01 draft v0.2 were accepted by Product Owner 2026-12-23 as review baseline. Independent review `PD-F01-011` requires explicit Product Owner authorization/commissioning of a reviewer who is not the author; open gap decisions G-01/G-06/G-07/G-13 (and cross-family G-04/G-10) remain pending; final acceptance/template handoff `PD-F01-012` follows independent review. No independent reviewer sign-off is claimed.
 
 ## 6. Files changed for `PD-F01-010`
 
